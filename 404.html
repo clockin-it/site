@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <meta name="color-scheme" content="light">
+    <title>404 · ClockIn.IT</title>
+    <!-- Served for any missing path, at any depth: every URL here must be absolute. -->
+    <link rel="icon" href="/assets/images/clockin/iconsSVG/icone.svg" type="image/svg+xml">
+    <style>
+        :root {
+            --brand: #64bb46;
+            --text: #1f2a24;
+            --muted: #5d6b63;
+            --bg: #ffffff;
+            color-scheme: light;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            padding: 2rem 1.25rem;
+            box-sizing: border-box;
+            background: var(--bg);
+            color: var(--text);
+            font: 400 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            text-align: center;
+        }
+
+        img {
+            height: 30px;
+            width: auto;
+        }
+
+        .code {
+            margin: 2rem 0 0.25rem;
+            font-size: clamp(4rem, 18vw, 7rem);
+            font-weight: 800;
+            line-height: 1;
+            color: var(--brand);
+            letter-spacing: -0.04em;
+        }
+
+        h1 {
+            margin: 0 0 0.5rem;
+            font-size: 1.5rem;
+        }
+
+        p {
+            margin: 0 0 2rem;
+            color: var(--muted);
+        }
+
+        a.button {
+            display: inline-block;
+            padding: 0.7rem 1.5rem;
+            border-radius: 999px;
+            background: var(--brand);
+            color: #fff;
+            font-weight: 600;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <img src="/assets/images/clockin/iconsSVG/logo.svg" alt="ClockIn.IT" width="180" height="30">
+        <div class="code" aria-hidden="true">404</div>
+        <h1 id="title">Page not found</h1>
+        <p id="message">The page you are looking for does not exist or has moved.</p>
+        <a class="button" id="home" href="/">Go to the home page</a>
+    </main>
+    <script>
+        (function () {
+            var texts = {
+                pt: ['Página não encontrada', 'A página que você procura não existe ou mudou de endereço.', 'Ir para a página inicial', 'pt-BR'],
+                es: ['Página no encontrada', 'La página que busca no existe o cambió de dirección.', 'Ir a la página de inicio', 'es']
+            };
+            var lang = ((navigator.languages && navigator.languages[0]) || navigator.language || 'en').slice(0, 2).toLowerCase();
+            var t = texts[lang];
+            if (!t) return;
+            document.getElementById('title').textContent = t[0];
+            document.getElementById('message').textContent = t[1];
+            document.getElementById('home').textContent = t[2];
+            document.documentElement.lang = t[3];
+            document.title = '404 · ClockIn.IT';
+        })();
+    </script>
+</body>
+
+</html>

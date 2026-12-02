@@ -1,0 +1,319 @@
+/* Legal documents page: logo, language selector and the rendered markdown. */
+:root {
+    --brand: #64bb46;
+    --link: #3a7d26;
+    --text: #1f2a24;
+    --muted: #5d6b63;
+    --bg: #ffffff;
+    --surface: #f5f8f4;
+    --border: #e1e8df;
+    --quote-bg: #f1f8ee;
+    color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg);
+    color: var(--text);
+    font: 400 1.0625rem/1.7 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Header */
+.legal-header {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.875rem max(1.25rem, calc((100% - 760px) / 2));
+    background: color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+}
+
+.legal-logo {
+    display: block;
+    height: 26px;
+    width: auto;
+}
+
+/* Language menu: flag + code, like the main site's selector. */
+.legal-language {
+    position: relative;
+}
+
+.legal-language-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.4rem 0.6rem;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--brand);
+    font: inherit;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+}
+
+.legal-language-button:hover,
+.legal-language-button[aria-expanded="true"] {
+    background: var(--surface);
+    border-color: var(--border);
+}
+
+.legal-language-button:focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 2px;
+}
+
+.legal-chevron {
+    transition: transform 0.15s ease;
+}
+
+.legal-language-button[aria-expanded="true"] .legal-chevron {
+    transform: rotate(180deg);
+}
+
+.legal-flag {
+    flex: none;
+    display: block;
+    border-radius: 2px;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12);
+}
+
+.legal-language-list {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    min-width: 100%;
+    margin: 0;
+    padding: 0.3rem;
+    list-style: none;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(31, 42, 36, 0.12);
+    outline: none;
+}
+
+.legal-language-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.45rem 0.75rem;
+    border-radius: 6px;
+    color: var(--text);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.legal-language-list li:hover,
+.legal-language-list li.is-active {
+    background: var(--quote-bg);
+}
+
+.legal-language-list li[aria-selected="true"] {
+    color: var(--link);
+    font-weight: 700;
+}
+
+/* Main */
+.legal-main {
+    flex: 1;
+    width: 100%;
+    max-width: calc(760px + 2.5rem);
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 4rem;
+}
+
+.legal-status {
+    color: var(--muted);
+}
+
+.legal-retry {
+    font: inherit;
+    padding: 0.5rem 1.1rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--brand);
+    color: #fff;
+    cursor: pointer;
+}
+
+/* Rendered markdown */
+.legal-content {
+    overflow-wrap: break-word;
+}
+
+.legal-content > :first-child {
+    margin-top: 0;
+}
+
+.legal-content h1 {
+    margin: 0 0 0.5rem;
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+}
+
+/* "Last updated" line right below the title. */
+.legal-content h1 + p {
+    margin: 0 0 2.25rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.9375rem;
+}
+
+.legal-content h1 + p em {
+    font-style: normal;
+}
+
+.legal-content h2 {
+    margin: 2.75rem 0 0.75rem;
+    font-size: 1.3rem;
+    line-height: 1.35;
+    letter-spacing: 0.01em;
+}
+
+.legal-content h2::before {
+    content: "";
+    display: block;
+    width: 2rem;
+    height: 3px;
+    margin-bottom: 0.75rem;
+    border-radius: 3px;
+    background: var(--brand);
+}
+
+.legal-content h3 {
+    margin: 1.75rem 0 0.5rem;
+    font-size: 1.1rem;
+}
+
+.legal-content p,
+.legal-content ul,
+.legal-content ol {
+    margin: 0 0 1rem;
+}
+
+.legal-content ul,
+.legal-content ol {
+    padding-left: 1.4rem;
+}
+
+.legal-content li {
+    margin-bottom: 0.4rem;
+}
+
+.legal-content li::marker {
+    color: var(--brand);
+}
+
+.legal-content a {
+    color: var(--link);
+    text-underline-offset: 2px;
+}
+
+.legal-content strong {
+    font-weight: 650;
+}
+
+.legal-content blockquote {
+    margin: 1.25rem 0;
+    padding: 1rem 1.25rem;
+    border-left: 4px solid var(--brand);
+    border-radius: 0 10px 10px 0;
+    background: var(--quote-bg);
+}
+
+.legal-content blockquote > :last-child {
+    margin-bottom: 0;
+}
+
+.legal-table {
+    margin: 1.25rem 0 1.5rem;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.legal-content table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+}
+
+.legal-content th,
+.legal-content td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--border);
+}
+
+.legal-content th {
+    background: var(--surface);
+    font-weight: 650;
+}
+
+.legal-content tr:last-child td {
+    border-bottom: 0;
+}
+
+.legal-content img {
+    max-width: 100%;
+    height: auto;
+}
+
+.legal-content hr {
+    margin: 2rem 0;
+    border: 0;
+    border-top: 1px solid var(--border);
+}
+
+/* Footer */
+.legal-footer {
+    padding: 1.5rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.875rem;
+    text-align: center;
+}
+
+@media print {
+    .legal-header {
+        position: static;
+        backdrop-filter: none;
+    }
+
+    .legal-language,
+    .legal-home {
+    display: block;
+    border-radius: 4px;
+}
+
+.legal-home:focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 4px;
+}
