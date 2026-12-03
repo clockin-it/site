@@ -1,4 +1,4 @@
-# Termos de Uso ClockIn.IT REP-P
+# Termos de Uso ClockIn.IT
 
 *Última atualização: 20 de Dezembro de 2025 · Portaria nº 671/2021 MTP*
 
