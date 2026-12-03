@@ -1,4 +1,4 @@
-# Términos de Uso ClockIn.IT REP-P
+# Términos de Uso ClockIn.IT
 
 *Última actualización: 20 de Diciembre de 2025 · Ordenanza nº 671/2021 MTP*
 

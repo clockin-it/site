@@ -1,4 +1,4 @@
-# Política de Privacidade ClockIn.IT REP-P
+# Política de Privacidade ClockIn.IT
 
 *Última atualização: Janeiro de 2026 · Em conformidade com LGPD*
 

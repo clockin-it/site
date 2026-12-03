@@ -1,4 +1,4 @@
-# Terms of Use ClockIn.IT REP-P
+# Terms of Use ClockIn.IT
 
 *Last updated: December 20, 2025 · Ordinance No. 671/2021 MTP*
 
