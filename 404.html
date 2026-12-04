@@ -75,6 +75,12 @@
         <p id="message">The page you are looking for does not exist or has moved.</p>
         <a class="button" id="home" href="/">Go to the home page</a>
     </main>
+    <script type="module">
+        // Old privacy policy / terms of use addresses: go to the page in /legal/.
+        import { legacyRedirectTarget } from '/legal/legacy-redirects.js';
+        const target = legacyRedirectTarget(location.pathname, location.search, location.hash);
+        if (target) location.replace(target);
+    </script>
     <script>
         (function () {
             var texts = {
