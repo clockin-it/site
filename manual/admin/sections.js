@@ -64,12 +64,6 @@ export const SECTIONS = [
     icon: '<circle cx="128" cy="128" r="96" strokeMiterlimit="10"/><polyline points="128 72 128 128 184 128"/>',
   },
   {
-    id: 'punching-integration',
-    ready: false,
-    label: { pt: 'Integração do ponto', en: 'Punching integration', es: 'Integración del marcaje' },
-    icon: '<path d="M96,208H72A56,56,0,0,1,72,96a57.5,57.5,0,0,1,13.9,1.7"/><path d="M80,128a80,80,0,1,1,144,48"/><polyline points="118.1 161.9 152 128 185.9 161.9"/><line x1="152" y1="208" x2="152" y2="128"/>',
-  },
-  {
     id: 'punching-report',
     ready: false,
     label: { pt: 'Relatório de Ponto', en: 'Punching Report', es: 'Informe de Marcación' },
