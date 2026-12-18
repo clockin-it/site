@@ -127,7 +127,7 @@ To use it: on the device, tap the **logo**, then **Manage**, and type the code.
 
 ## Fraud report
 
-The Kiosk **always stops** the fraud, like using another person's photo. This option only says if it **tells** the system.
+The Kiosk **always stops** the fraud, like using another person's photo. This option only says if it **tells** the system. The reports appear in [Punching Fraud](#punching-fraud).
 
 - **Blue arrow (Inherit):** "this Kiosk doesn't answer". The system asks the next one.
 - **Pencil (Override):** "I answer". Choose **Off**, **On** or **On, with the position**.

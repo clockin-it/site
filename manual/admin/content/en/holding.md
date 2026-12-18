@@ -156,6 +156,6 @@ Fraud is trying to trick the system, like using another person's photo. The app 
 
 On the Kiosk, after the Holding the one that answers is the **device itself** (on the [Kiosk](#kiosk) screen), not the Employee.
 
-> To see these reports, open **Punching Fraud** in the menu on the left.
+> To see these reports, open [Punching Fraud](#punching-fraud) in the menu on the left.
 
 ![The Fraud report options](holding-fraud.png)

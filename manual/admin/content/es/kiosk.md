@@ -127,7 +127,7 @@ Para usarlo: en el dispositivo, toque el **logo**, después **Administrar**, y e
 
 ## Informe de fraude
 
-El Kiosk **siempre impide** el fraude, como usar la foto de otra persona. Esta opción solo dice si **avisa** al sistema.
+El Kiosk **siempre impide** el fraude, como usar la foto de otra persona. Esta opción solo dice si **avisa** al sistema. Los avisos aparecen en [Fraude de Marcación](#punching-fraud).
 
 - **Flecha azul (Heredar):** "este Kiosk no responde". El sistema le pregunta al siguiente.
 - **Lápiz (Sobrescribir):** "yo respondo". Elija **Desactivado**, **Activado** o **Activado, con la posición**.

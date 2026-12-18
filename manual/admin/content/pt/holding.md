@@ -156,6 +156,6 @@ Fraude é tentar enganar o sistema, como usar a foto de outra pessoa. O aplicati
 
 No Kiosk, depois do Grupo Empresarial quem responde é o **próprio aparelho** (na tela [Kiosk](#kiosk)), e não o Colaborador.
 
-> Para ver os avisos, abra **Fraude de Ponto** no menu da esquerda.
+> Para ver os avisos, abra [Fraude de Ponto](#punching-fraud) no menu da esquerda.
 
 ![As opções do Relatório de fraude](holding-fraud.png)

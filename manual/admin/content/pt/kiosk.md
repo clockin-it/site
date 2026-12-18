@@ -127,7 +127,7 @@ Para usar: no aparelho, toque no **logo**, depois em **Administrar**, e digite o
 
 ## Relatório de fraude
 
-O Kiosk **sempre impede** a fraude, como usar a foto de outra pessoa. Esta opção só diz se ele **avisa** o sistema.
+O Kiosk **sempre impede** a fraude, como usar a foto de outra pessoa. Esta opção só diz se ele **avisa** o sistema. Os avisos aparecem em [Fraude de Ponto](#punching-fraud).
 
 - **Seta azul (Herdar):** "este Kiosk não responde". O sistema pergunta para o próximo.
 - **Lápis (Sobrescrever):** "eu respondo". Escolha **Desligado**, **Ligado** ou **Ligado, com a posição**.
