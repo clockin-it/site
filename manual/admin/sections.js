@@ -11,7 +11,7 @@ export const SECTIONS = [
   },
   {
     id: 'holding',
-    ready: false,
+    ready: true,
     label: { pt: 'Grupo Empresarial', en: 'Holding', es: 'Grupo Empresarial' },
     icon: '<circle cx="128" cy="140" r="40"/><path d="M196,116a59.8,59.8,0,0,1,48,24"/><path d="M12,140a59.8,59.8,0,0,1,48-24"/><path d="M70.4,216a64.1,64.1,0,0,1,115.2,0"/><path d="M60,116A32,32,0,1,1,91.4,78"/><path d="M164.6,78A32,32,0,1,1,196,116"/>',
   },

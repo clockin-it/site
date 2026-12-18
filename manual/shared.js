@@ -1,17 +1,16 @@
 // Language handling shared by the manual pages.
-import { baseLang, normalizeLang } from '../legal/resolver.js';
+import { languageMenu } from '../legal/language-menu.js';
+import { baseLang, pickLang } from '../legal/resolver.js';
 
 export const LANGS = ['pt', 'en', 'es'];
-const NAMES = { pt: 'Português', en: 'English', es: 'Español' };
-const HTML_LANG = { pt: 'pt-BR', en: 'en', es: 'es' };
+const LABEL = { pt: 'Idioma', en: 'Language', es: 'Idioma' };
+/** The codes used in `<html lang>` and in the `lang` URL parameter, as in the legal pages. */
+export const LANG_CODE = { pt: 'pt-BR', en: 'en', es: 'es' };
 
-/** The `lang` URL parameter, else the first browser language the manual has, else English. */
+/** Same rule as the legal pages: the `lang` URL parameter, else the browser language; English when there is no manual in it. */
 export function pickManualLang(param, browserLangs = []) {
-  for (const candidate of [param, ...browserLangs]) {
-    const lang = normalizeLang(candidate);
-    if (lang && LANGS.includes(baseLang(lang))) return baseLang(lang);
-  }
-  return 'en';
+  const lang = baseLang(pickLang(param, browserLangs));
+  return LANGS.includes(lang) ? lang : 'en';
 }
 
 export function currentLang() {
@@ -21,27 +20,21 @@ export function currentLang() {
 /** Writes the language in the URL, keeping the open tab, so the link can be shared. */
 export function saveLang(lang) {
   const url = new URL(window.location.href);
-  url.searchParams.set('lang', lang);
+  url.searchParams.set('lang', LANG_CODE[lang]);
   window.history.replaceState(null, '', url);
 }
 
-/** Draws one button per language and marks the one in use. */
-export function setupLanguageButtons(root, lang, onChange) {
-  root.replaceChildren(...LANGS.map((code) => {
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.lang = HTML_LANG[code];
-    button.title = NAMES[code];
-    button.setAttribute('aria-label', NAMES[code]);
-    button.setAttribute('aria-pressed', String(code === lang));
-    button.innerHTML = `<span class="lang-long">${NAMES[code]}</span><span class="lang-short">${code.toUpperCase()}</span>`;
-    button.addEventListener('click', () => onChange(code));
-    return button;
-  }));
+/** The same language menu as the legal pages. `onChange` receives 'pt', 'en' or 'es'. */
+export function setupLanguageMenu(onChange) {
+  languageMenu.setup((code) => onChange(baseLang(code)));
+}
+
+export function showLanguage(lang) {
+  languageMenu.show(LANG_CODE[lang], LABEL[lang]);
 }
 
 /** Fills every `[data-t]` element and the page language. */
 export function applyTexts(texts, lang) {
-  document.documentElement.lang = HTML_LANG[lang];
+  document.documentElement.lang = LANG_CODE[lang];
   for (const element of document.querySelectorAll('[data-t]')) element.textContent = texts[element.dataset.t];
 }

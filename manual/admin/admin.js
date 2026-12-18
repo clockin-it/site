@@ -3,7 +3,7 @@
 import { marked } from '../../legal/vendor/marked.esm.js';
 import DOMPurify from '../../legal/vendor/purify.es.js';
 import { isMarkdownResponse } from '../../legal/resolver.js';
-import { applyTexts, currentLang, saveLang, setupLanguageButtons } from '../shared.js';
+import { LANG_CODE, applyTexts, currentLang, saveLang, setupLanguageMenu, showLanguage } from '../shared.js';
 import { SECTIONS } from './sections.js';
 
 const TEXTS = {
@@ -85,10 +85,20 @@ function renderMarkdown(markdown) {
     image.src = new URL(`images/${lang}/${image.getAttribute('src')}`, BASE).href;
     const figure = element('figure', { className: 'shot' });
     const paragraph = image.closest('p');
-    figure.append(image);
+    if (image.src.endsWith('-wide.png')) {
+      // Too small to read on a phone: a tap opens it full size.
+      const link = element('a', { href: image.src, target: '_blank', rel: 'noopener' });
+      link.append(image);
+      figure.append(link);
+    } else figure.append(image);
     if (image.title) figure.append(element('figcaption', { textContent: image.title }));
     image.removeAttribute('title');
     if (paragraph) paragraph.replaceWith(figure);
+  }
+  for (const table of source.querySelectorAll('table')) {
+    const wrapper = element('div', { className: 'table' });
+    table.replaceWith(wrapper);
+    wrapper.append(table);
   }
 
   const blocks = [element('section', { className: 'block block-intro' })];
@@ -99,11 +109,13 @@ function renderMarkdown(markdown) {
   for (const block of blocks) {
     const figures = [...block.querySelectorAll(':scope > .shot')];
     if (!figures.length) continue;
+    // A picture of a whole screen (…-wide.png) needs the full width.
+    const wide = figures.some((figure) => figure.querySelector('img').src.endsWith('-wide.png'));
     const text = element('div', { className: 'block-text' });
     text.append(...[...block.childNodes].filter((node) => !figures.includes(node)));
     const shots = element('div', { className: 'block-shots' });
     shots.append(...figures);
-    block.classList.add(figures.length > 1 ? 'block-with-shots' : 'block-with-shot');
+    block.classList.add(wide ? 'block-wide' : figures.length > 1 ? 'block-with-shots' : 'block-with-shot');
     block.replaceChildren(text, shots);
   }
   return blocks;
@@ -128,13 +140,9 @@ async function show() {
   const section = openSection();
   applyTexts(TEXTS[lang], lang);
   document.title = `${section.label[lang]} · ${TEXTS[lang].manual}`;
-  $('#back').href = `../?lang=${lang}`;
+  $('#back').href = `../?lang=${LANG_CODE[lang]}`;
   drawTabs(section);
-  setupLanguageButtons($('#lang'), lang, (next) => {
-    lang = next;
-    saveLang(next);
-    show();
-  });
+  showLanguage(lang);
 
   doc.setAttribute('aria-busy', 'true');
   let content;
@@ -149,6 +157,11 @@ async function show() {
   doc.removeAttribute('aria-busy');
 }
 
+setupLanguageMenu((next) => {
+  lang = next;
+  saveLang(next);
+  show();
+});
 toggle.addEventListener('click', () => setTabsOpen(toggle.getAttribute('aria-expanded') !== 'true'));
 // A tab click fires `hashchange`. "Back" to an address with another language only
 // fires `popstate`, and keeps the language the person chose since then.

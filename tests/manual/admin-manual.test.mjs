@@ -44,7 +44,9 @@ describe('manual language', () => {
   it('uses the URL first, then the browser, then English', () => {
     assert.equal(pickManualLang('es', ['pt-BR']), 'es');
     assert.equal(pickManualLang('pt_BR'), 'pt');
-    assert.equal(pickManualLang('fr', ['de', 'es-MX']), 'es');
+    assert.equal(pickManualLang('pt-BR', ['en']), 'pt');
+    assert.equal(pickManualLang(null, ['es-MX']), 'es');
+    assert.equal(pickManualLang('fr', ['pt-BR']), 'en');
     assert.equal(pickManualLang(null, ['fr']), 'en');
   });
 });

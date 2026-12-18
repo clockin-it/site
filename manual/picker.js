@@ -1,5 +1,5 @@
 // First page of the manual: the person chooses which app they want to learn.
-import { applyTexts, currentLang, saveLang, setupLanguageButtons } from './shared.js';
+import { LANG_CODE, applyTexts, currentLang, saveLang, setupLanguageMenu, showLanguage } from './shared.js';
 
 const TEXTS = {
   pt: {
@@ -70,7 +70,7 @@ function card(app, lang) {
   const item = document.createElement('li');
   const box = document.createElement(app.href ? 'a' : 'div');
   box.className = app.href ? 'card' : 'card card-soon';
-  if (app.href) box.href = `${app.href}?lang=${lang}`;
+  if (app.href) box.href = `${app.href}?lang=${LANG_CODE[lang]}`;
   box.innerHTML = `<svg class="card-icon" viewBox="0 0 24 24" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${app.icon}</svg>
     <strong class="card-name">${app.name[lang]}</strong>
     <span class="card-about">${app.about[lang]}</span>
@@ -83,11 +83,12 @@ function show(lang) {
   applyTexts(TEXTS[lang], lang);
   document.title = `${TEXTS[lang].page} · ClockIn.IT`;
   document.querySelector('#cards').replaceChildren(...APPS.map((app) => card(app, lang)));
-  setupLanguageButtons(document.querySelector('#lang'), lang, (next) => {
-    saveLang(next);
-    show(next);
-  });
+  showLanguage(lang);
 }
 
 document.querySelector('#year').textContent = String(new Date().getFullYear());
+setupLanguageMenu((lang) => {
+  saveLang(lang);
+  show(lang);
+});
 show(currentLang());

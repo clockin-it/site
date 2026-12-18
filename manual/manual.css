@@ -8,6 +8,7 @@
     --surface: #f5f8f4;
     --border: #e1e8df;
     --selected: #e6f4e0;
+    --quote-bg: #f1f8ee;
     --shot-bg: #0c0c0c;
     color-scheme: light;
 }
@@ -60,39 +61,6 @@ a {
     display: block;
     height: 26px;
     width: auto;
-}
-
-.lang {
-    display: flex;
-    gap: 0.25rem;
-    padding: 0.25rem;
-    border-radius: 12px;
-    background: var(--surface);
-}
-
-.lang button {
-    padding: 0.4rem 0.9rem;
-    border: 0;
-    border-radius: 9px;
-    background: transparent;
-    color: var(--muted);
-    font: inherit;
-    font-size: 1rem;
-    font-weight: 600;
-    cursor: pointer;
-}
-
-.lang button:hover {
-    color: var(--text);
-}
-
-.lang button[aria-pressed="true"] {
-    background: var(--link);
-    color: #fff;
-}
-
-.lang-short {
-    display: none;
 }
 
 .bottom {
@@ -344,9 +312,88 @@ a.card:hover {
     gap: 1rem;
 }
 
+/* A picture of a whole screen: full width, under the text. */
+.block-wide .block-shots {
+    margin-top: 1.25rem;
+}
+
+/* Who wins: the first step is the strongest. */
+.doc .ladder {
+    margin: 1.5rem 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: step;
+}
+
+.ladder li {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 0 0 0.6rem;
+    padding: 1rem 1.25rem;
+    border: 2px solid var(--border);
+    border-radius: 14px;
+    counter-increment: step;
+}
+
+.ladder li::before {
+    content: counter(step);
+    flex: none;
+    width: 2.5rem;
+    border-radius: 50%;
+    background: var(--link);
+    color: #fff;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 2.5rem;
+    text-align: center;
+}
+
+.ladder li:nth-child(2) {
+    margin-left: 1.5rem;
+}
+
+.ladder li:nth-child(3) {
+    margin-left: 3rem;
+}
+
+.ladder li:first-child {
+    border-color: var(--link);
+    background: var(--selected);
+}
+
+.table {
+    margin: 1rem 0;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+}
+
+.table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th,
+.table td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+}
+
+.table th {
+    background: var(--surface);
+}
+
+.table tr:last-child td {
+    border-bottom: 0;
+}
+
 /* Two pictures to compare: side by side, under the text. */
 .block-with-shots .block-shots {
-    grid-template-columns: repeat(auto-fit, minmax(220px, 300px));
+    max-width: 960px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     align-items: start;
     margin-top: 1.25rem;
 }
@@ -372,6 +419,11 @@ a.card:hover {
     height: auto;
     margin: 0 auto;
     border-radius: 10px;
+}
+
+.shot a {
+    display: block;
+    cursor: zoom-in;
 }
 
 .doc-soon {
@@ -441,18 +493,6 @@ a.card:hover {
 
     .block-shots {
         margin-top: 1.25rem;
-    }
-
-    .lang button {
-        padding: 0.4rem 0.7rem;
-    }
-
-    .lang-long {
-        display: none;
-    }
-
-    .lang-short {
-        display: inline;
     }
 }
 

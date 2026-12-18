@@ -9,13 +9,17 @@
     <title>Manual · ClockIn.IT</title>
     <link rel="icon" href="../assets/images/clockin/iconsSVG/icone.svg" type="image/svg+xml">
     <link rel="stylesheet" href="manual.css">
+    <link rel="stylesheet" href="../legal/language-menu.css">
     <script type="module" src="picker.js"></script>
 </head>
 
 <body>
     <header class="top">
         <a class="top-home" href="../" title="clockin.it"><img src="../assets/images/clockin/iconsSVG/logo.svg" alt="ClockIn.IT" width="148" height="25"></a>
-        <div class="lang" id="lang" role="group" aria-label="Idioma / Language"></div>
+        <div class="legal-language" id="legal-language">
+            <button type="button" class="legal-language-button" id="legal-language-button" aria-haspopup="listbox" aria-expanded="false" aria-controls="legal-language-list" aria-label="Language"></button>
+            <ul class="legal-language-list" id="legal-language-list" role="listbox" tabindex="-1" hidden></ul>
+        </div>
     </header>
 
     <main class="picker">
