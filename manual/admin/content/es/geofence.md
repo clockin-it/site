@@ -50,8 +50,6 @@ Después de dibujar, usted puede ajustar:
 2. **Insertar Coordenadas desde un Enlace:** abra el lugar en Google Maps, copie el enlace **de la barra de arriba del navegador** y péguelo aquí. El círculo aparece en el centro de ese mapa, con 100 metros. El enlace corto, del botón Compartir, no funciona.
 3. **Rediseñar:** cambia el círculo por otro, que usted dibuja de nuevo.
 
-> **No haga el círculo demasiado pequeño.** El celular puede equivocarse un poco de lugar. Deje un espacio extra alrededor del edificio.
-
 ![La valla dibujada en el mapa, con los números del 1 al 3](geofence-circle-wide.png)
 
 ## Creé la valla. ¿Ya funciona?

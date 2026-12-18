@@ -50,8 +50,6 @@ After drawing, you can adjust:
 2. **Insert Coordinates from a URL:** open the place on Google Maps, copy the link **from the bar at the top of the browser** and paste it here. The circle appears in the middle of that map, with 100 meters. The short link, from the Share button, does not work.
 3. **Redesign:** changes the circle for another one, which you draw again.
 
-> **Don't make the circle too small.** The phone can be a little wrong about the place. Leave some extra room around the building.
-
 ![The fence drawn on the map, with the numbers 1 to 3](geofence-circle-wide.png)
 
 ## I created the fence. Is it working now?

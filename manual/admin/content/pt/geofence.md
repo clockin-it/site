@@ -50,8 +50,6 @@ Depois do desenho, você pode acertar:
 2. **Inserir Coordenadas de um URL:** abra o lugar no Google Maps, copie o link **da barra de cima do navegador** e cole aqui. O círculo aparece no meio daquele mapa, com 100 metros. O link curto, do botão Compartilhar, não funciona.
 3. **Redesenhar:** troca o círculo por outro, que você desenha de novo.
 
-> **Não faça o círculo pequeno demais.** O celular pode errar um pouco o lugar. Deixe uma folga em volta do prédio.
-
 ![A cerca desenhada no mapa, com os números de 1 a 3](geofence-circle-wide.png)
 
 ## Criei a cerca. Já está valendo?
