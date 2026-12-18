@@ -94,7 +94,7 @@ No relatório, você pode escolher **uma pessoa** só. E em **Campos**, clique e
 1. Na lista, clique na **lixeira** da empresa.
 2. O sistema pergunta se você tem certeza. Clique em **Confirmar**.
 
-> O sistema **não deixa** apagar uma empresa que tem **Unidade Organizacional** ou [Kiosk](#kiosk). Nesse caso, mude o Status para **Inativo**.
+> O sistema **não deixa** apagar uma empresa que tem [Unidade Organizacional](#organizational-unit) ou [Kiosk](#kiosk). Nesse caso, mude o Status para **Inativo**.
 
 ![A janela que pergunta se você quer apagar a empresa](company-delete.png)
 

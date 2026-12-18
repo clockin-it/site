@@ -94,7 +94,7 @@ En el reporte, usted puede elegir **una sola persona**. Y en **Campos**, haga cl
 1. En la lista, haga clic en el **basurero** de la compañía.
 2. El sistema pregunta si está seguro. Haga clic en **Confirmar**.
 
-> El sistema **no deja** borrar una compañía que tiene **Unidad Organizacional** o [Kiosk](#kiosk). En ese caso, cambie el Status a **Inactivo**.
+> El sistema **no deja** borrar una compañía que tiene [Unidad Organizacional](#organizational-unit) o [Kiosk](#kiosk). En ese caso, cambie el Status a **Inactivo**.
 
 ![La ventana que pregunta si quiere borrar la compañía](company-delete.png)
 

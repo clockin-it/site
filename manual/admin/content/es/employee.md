@@ -34,7 +34,7 @@ Haga clic en **Crear** y llene los campos. Los que tienen **\*** son obligatorio
 4. **Identificación Nacional:** es el **CPF**. Solo aparece en Brasil.
 5. **Función de recursos humanos:** dice si la persona cuida de RR. HH. en el sistema.
 6. **Contratado En:** el día en que empezó. **Despedido En** es el último día de trabajo; déjelo vacío.
-7. **Compañía**, **Unidad Organizacional** y **Departamento:** dónde trabaja. Elija **en este orden**.
+7. **Compañía**, [Unidad Organizacional](#organizational-unit) y **Departamento:** dónde trabaja. Elija **en este orden**.
 8. **Gerente:** quién es su jefe.
 9. **Registro de marcaje:** dice si la persona marca.
 

@@ -29,7 +29,7 @@ export const SECTIONS = [
   },
   {
     id: 'organizational-unit',
-    ready: false,
+    ready: true,
     label: { pt: 'Unid. Organizacional', en: 'Organizational Unit', es: 'Unidad Organizacional' },
     icon: '<rect x="24" y="100" width="56" height="56" rx="8"/><rect x="160" y="40" width="64" height="64" rx="8"/><rect x="160" y="152" width="64" height="64" rx="8"/><line x1="80" y1="128" x2="120" y2="128"/><path d="M160,184H144a23.9,23.9,0,0,1-24-24V96a23.9,23.9,0,0,1,24-24h16"/>',
   },

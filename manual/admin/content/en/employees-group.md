@@ -39,7 +39,7 @@ Click **Create** and follow the numbers in the picture:
 
 - **Employees:** the people you choose, one by one.
 - **Managers:** the people who **have that manager**. The manager is not in it.
-- **Departments**, **Organizational Units**, **Companies** or **Brands:** everyone who works there.
+- **Departments**, [Organizational Units](#organizational-unit), **Companies** or **Brands:** everyone who works there.
 - **All Business Groups:** everyone. You don't need to choose anything else.
 - **Multiple:** mixes several types in the same group.
 

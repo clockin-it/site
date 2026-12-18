@@ -94,7 +94,7 @@ In the report, you can choose **just one person**. And in **Fields**, click **Ch
 1. In the list, click the company's **trash can**.
 2. The system asks if you are sure. Click **Confirm**.
 
-> The system **does not let you** delete a company that has an **Organizational Unit** or a [Kiosk](#kiosk). In that case, change the Status to **Inactive**.
+> The system **does not let you** delete a company that has an [Organizational Unit](#organizational-unit) or a [Kiosk](#kiosk). In that case, change the Status to **Inactive**.
 
 ![The window that asks if you want to delete the company](company-delete.png)
 
