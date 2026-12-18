@@ -80,6 +80,8 @@ Haga clic en el **ojo**, en la lista, para ver:
 
 ![La pantalla del Kiosk, con los números del 1 al 5](kiosk-view-wide.png)
 
+Al final de la pantalla están los **Eventos de push** de este Kiosk. Vea qué quieren decir en [Notificaciones](#notifications).
+
 ## ¿Quién puede marcar?
 
 Mire el **puntito** al lado del nombre, en **Colaboradores Vinculados**:

@@ -136,3 +136,5 @@ Apareceu o aviso **Agenda sincronizada com o WFS**? A escala dessa pessoa vem do
 ## Onde mais aparece
 
 A escala também fica na tela de cada pessoa. Abra em [Colaborador](#employee) e clique em **Escala**.
+
+Quer avisar as pessoas de que a escala mudou? Mande um aviso em [Notificações](#notifications).

@@ -80,6 +80,8 @@ Click the **eye**, in the list, to see:
 
 ![The Kiosk's screen, with the numbers 1 to 5](kiosk-view-wide.png)
 
+At the end of the screen are this Kiosk's **Push events**. See what they mean in [Notifications](#notifications).
+
 ## Who can clock in?
 
 Look at the **little dot** next to the name, in **Linked Employees**:

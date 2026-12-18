@@ -136,3 +136,5 @@ Do you see the message **Schedule synced with WFS**? That person's schedule come
 ## Where else it appears
 
 The schedule is also on each person's screen. Open it in [Employee](#employee) and click **Schedule**.
+
+Do you want to tell people that the schedule changed? Send a message in [Notifications](#notifications).

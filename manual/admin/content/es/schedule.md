@@ -136,3 +136,5 @@ Haga clic en **Limpiar la escala** y elija:
 ## Dónde más aparece
 
 La escala también está en la pantalla de cada persona. Ábrala en [Colaborador](#employee) y haga clic en **Escala**.
+
+¿Quiere avisar a las personas que la escala cambió? Envíe un aviso en [Notificaciones](#notifications).
