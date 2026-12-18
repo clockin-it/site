@@ -1,6 +1,6 @@
 # Unidad Organizacional
 
-La Unidad Organizacional es una **parte de la compañía**, como "Ventas" o "Almacén". Está dentro de una [Compañía](#company), y los **departamentos** están dentro de ella.
+La Unidad Organizacional es una **parte de la compañía**, como "Ventas" o "Almacén". Está dentro de una [Compañía](#company), y los [departamentos](#department) están dentro de ella.
 
 > Quien es **Admin. RR. HH.** puede cambiarla. Quien es **RR. HH.** solo puede mirar. ¿No encontró el botón? Cambie el Perfil a **Completo** en el [Menú del usuario](#user-menu).
 
@@ -80,7 +80,7 @@ Solo el **soporte de clockin.it** borra una unidad. Por eso, usted no ve el basu
 2. Anote su **compañía**.
 3. Hable con el soporte de clockin.it.
 
-> El sistema **no deja** borrar una unidad que tiene **departamentos**. En ese caso, cambie el Status a **Inactivo**.
+> El sistema **no deja** borrar una unidad que tiene [departamentos](#department). En ese caso, cambie el Status a **Inactivo**.
 
 ## Regla de marcaje para toda la unidad
 

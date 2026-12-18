@@ -1,6 +1,6 @@
 # Organizational Unit
 
-The Organizational Unit is a **part of the company**, like "Sales" or "Stockroom". It is inside a [Company](#company), and the **departments** are inside it.
+The Organizational Unit is a **part of the company**, like "Sales" or "Stockroom". It is inside a [Company](#company), and the [departments](#department) are inside it.
 
 > An **HR Admin** can change it. Someone in **HR** can only look. Can't find the button? Change the Profile to **Full** in the [User menu](#user-menu).
 
@@ -80,7 +80,7 @@ Only **clockin.it support** deletes a unit. That is why you don't see the trash 
 2. Write down its **company**.
 3. Talk to clockin.it support.
 
-> The system **does not let anyone** delete a unit that has **departments**. In that case, change the Status to **Inactive**.
+> The system **does not let anyone** delete a unit that has [departments](#department). In that case, change the Status to **Inactive**.
 
 ## A punching rule for the whole unit
 

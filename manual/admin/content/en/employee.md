@@ -34,7 +34,7 @@ Click **Create** and fill in the fields. The ones with **\*** are required. Foll
 4. **National Identification:** it is the **CPF**. It only appears in Brazil.
 5. **Human resources function:** says if the person takes care of HR in the system.
 6. **Hired At:** the day they started. **Dismissed At** is the last day of work; leave it empty.
-7. **Company**, [Organizational Unit](#organizational-unit) and **Department:** where they work. Choose **in this order**.
+7. **Company**, [Organizational Unit](#organizational-unit) and [Department](#department): where they work. Choose **in this order**.
 8. **Manager:** who their boss is.
 9. **Punching:** says if they clock in.
 

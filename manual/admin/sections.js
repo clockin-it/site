@@ -35,7 +35,7 @@ export const SECTIONS = [
   },
   {
     id: 'department',
-    ready: false,
+    ready: true,
     label: { pt: 'Departamento', en: 'Department', es: 'Departamento' },
     icon: '<rect x="32" y="72" width="192" height="144" rx="8"/><path d="M168,72V56a16,16,0,0,0-16-16H104A16,16,0,0,0,88,56V72"/><path d="M224,126.3A191.3,191.3,0,0,1,128,152a190.3,190.3,0,0,1-96-25.7"/><line x1="116" y1="120" x2="140" y2="120"/>',
   },
