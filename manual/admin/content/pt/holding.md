@@ -1,6 +1,6 @@
 # Grupo Empresarial
 
-O Grupo Empresarial é a **caixa maior**. Dentro dele ficam as [marcas](#brand), as empresas e as pessoas. Nesta tela você vê os dados dele e escolhe **as regras de ponto mais fortes do sistema**.
+O Grupo Empresarial é a **caixa maior**. Dentro dele ficam as [marcas](#brand), as [empresas](#company) e as pessoas. Nesta tela você vê os dados dele e escolhe **as regras de ponto mais fortes do sistema**.
 
 > Só quem é **Admin. de RH** usa esta tela. Você é e não achou o botão? Troque o Perfil para **Completo** no [Menu do usuário](#user-menu).
 

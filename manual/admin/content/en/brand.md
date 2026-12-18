@@ -51,7 +51,7 @@ The logo can be **PNG**, **WebP** or **JPEG**, up to **2 MB**. Didn't choose any
 It is the language of the **emails** the system sends. The system asks **from top to bottom** and obeys **the first one that answers**.
 
 <ol class="ladder">
-<li><span><strong>Company.</strong> Beats all the others.</span></li>
+<li><span><strong><a href="#company">Company.</a></strong> Beats all the others.</span></li>
 <li><span><strong>Brand</strong> (this screen). It is asked if the company did not choose.</span></li>
 <li><span><strong><a href="#holding">Holding.</a></strong> It is asked if the two above did not choose.</span></li>
 </ol>
@@ -85,7 +85,7 @@ Only **clockin.it support** changes a brand. That is why you don't see the penci
 1. In the list, click the brand's **trash can**.
 2. The system asks if you are sure. Click **Confirm**.
 
-> The system **does not let you** delete a brand that has **companies**.
+> The system **does not let you** delete a brand that has [companies](#company).
 
 ![The window that asks if you want to delete the brand](brand-delete.png)
 

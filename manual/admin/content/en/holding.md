@@ -1,6 +1,6 @@
 # Holding
 
-The Holding is the **biggest box**. Inside it are the [brands](#brand), the companies and the people. On this screen you see its details and choose **the strongest punching rules in the system**.
+The Holding is the **biggest box**. Inside it are the [brands](#brand), the [companies](#company) and the people. On this screen you see its details and choose **the strongest punching rules in the system**.
 
 > Only an **HR Admin** uses this screen. You are one and can't find the button? Change the Profile to **Full** in the [User menu](#user-menu).
 

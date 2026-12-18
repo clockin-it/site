@@ -51,7 +51,7 @@ El logo puede ser **PNG**, **WebP** o **JPEG**, de hasta **2 MB**. ¿No eligió 
 Es la lengua de los **correos** que envía el sistema. El sistema pregunta **de arriba hacia abajo** y obedece **al primero que responde**.
 
 <ol class="ladder">
-<li><span><strong>Empresa.</strong> Les gana a todos.</span></li>
+<li><span><strong><a href="#company">Compañía.</a></strong> Les gana a todos.</span></li>
 <li><span><strong>Marca</strong> (esta pantalla). Se le pregunta si la empresa no eligió.</span></li>
 <li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> Se le pregunta si las dos de arriba no eligieron.</span></li>
 </ol>
@@ -85,7 +85,7 @@ Solo el **soporte de clockin.it** cambia una marca. Por eso, usted no ve el láp
 1. En la lista, haga clic en el **basurero** de la marca.
 2. El sistema pregunta si está seguro. Haga clic en **Confirmar**.
 
-> El sistema **no deja** borrar una marca que tiene **empresas**.
+> El sistema **no deja** borrar una marca que tiene [compañías](#company).
 
 ![La ventana que pregunta si quiere borrar la marca](brand-delete.png)
 

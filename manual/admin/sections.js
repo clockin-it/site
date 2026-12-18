@@ -23,7 +23,7 @@ export const SECTIONS = [
   },
   {
     id: 'company',
-    ready: false,
+    ready: true,
     label: { pt: 'Empresa', en: 'Company', es: 'Compañía' },
     icon: '<line x1="16" y1="216" x2="240" y2="216"/><path d="M144,216V40a8,8,0,0,0-8-8H40a8,8,0,0,0-8,8V216"/><path d="M224,216V104a8,8,0,0,0-8-8H144"/><line x1="64" y1="72" x2="96" y2="72"/><line x1="80" y1="136" x2="112" y2="136"/><line x1="64" y1="176" x2="96" y2="176"/><line x1="176" y1="176" x2="192" y2="176"/><line x1="176" y1="136" x2="192" y2="136"/>',
   },

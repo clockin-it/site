@@ -51,7 +51,7 @@ O logo pode ser **PNG**, **WebP** ou **JPEG**, de até **2 MB**. Não escolheu n
 É a língua dos **e-mails** que o sistema manda. O sistema pergunta **de cima para baixo** e obedece **o primeiro que responder**.
 
 <ol class="ladder">
-<li><span><strong>Empresa.</strong> Ganha de todos.</span></li>
+<li><span><strong><a href="#company">Empresa.</a></strong> Ganha de todos.</span></li>
 <li><span><strong>Marca</strong> (esta tela). É ouvida se a empresa não escolheu.</span></li>
 <li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> É ouvido se as duas de cima não escolheram.</span></li>
 </ol>
@@ -85,7 +85,7 @@ Só o **suporte do clockin.it** muda uma marca. Por isso, você não vê o lápi
 1. Na lista, clique na **lixeira** da marca.
 2. O sistema pergunta se você tem certeza. Clique em **Confirmar**.
 
-> O sistema **não deixa** apagar uma marca que tem **empresas**.
+> O sistema **não deixa** apagar uma marca que tem [empresas](#company).
 
 ![A janela que pergunta se você quer apagar a marca](brand-delete.png)
 

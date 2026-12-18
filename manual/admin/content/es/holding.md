@@ -1,6 +1,6 @@
 # Grupo Empresarial
 
-El Grupo Empresarial es la **caja más grande**. Dentro de él están las [marcas](#brand), las empresas y las personas. En esta pantalla usted ve sus datos y elige **las reglas de marcaje más fuertes del sistema**.
+El Grupo Empresarial es la **caja más grande**. Dentro de él están las [marcas](#brand), las [empresas](#company) y las personas. En esta pantalla usted ve sus datos y elige **las reglas de marcaje más fuertes del sistema**.
 
 > Solo quien es **Admin. RR. HH.** usa esta pantalla. ¿Usted lo es y no encontró el botón? Cambie el Perfil a **Completo** en el [Menú del usuario](#user-menu).
 
