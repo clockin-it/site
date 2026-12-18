@@ -154,7 +154,7 @@ Fraud is trying to trick the system, like using another person's photo. The app 
 - **On:** stops it and tells.
 - **On, with the position:** stops it, tells and also says the place.
 
-On the Kiosk, after the Holding the one that answers is the **device itself** (on the Kiosk screen), not the Employee.
+On the Kiosk, after the Holding the one that answers is the **device itself** (on the [Kiosk](#kiosk) screen), not the Employee.
 
 > To see these reports, open **Punching Fraud** in the menu on the left.
 

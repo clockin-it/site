@@ -83,7 +83,7 @@ export const SECTIONS = [
   },
   {
     id: 'kiosk',
-    ready: false,
+    ready: true,
     label: { pt: 'Kiosk', en: 'Kiosk', es: 'Kiosk' },
     icon: '<rect x="48" y="48" width="64" height="64"/><rect x="144" y="48" width="64" height="64"/><rect x="48" y="144" width="64" height="64"/><rect x="144" y="144" width="64" height="64"/>',
   },

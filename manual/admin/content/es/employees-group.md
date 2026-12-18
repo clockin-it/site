@@ -112,4 +112,4 @@ Puede pasar: Juan está en el grupo de su departamento y también en el grupo de
 
 Las personas **no** se borran. Solo dejan de seguir las reglas de ese grupo.
 
-> **¡Cuidado!** El grupo también dice quién puede usar un **Kiosk**. Si un Kiosk usa el grupo borrado, quien estaba solo en él **ya no puede marcar** en ese Kiosk.
+> **¡Cuidado!** El grupo también dice quién puede usar un [Kiosk](#kiosk). Si un Kiosk usa el grupo borrado, quien estaba solo en él **ya no puede marcar** en ese Kiosk.

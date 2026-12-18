@@ -1,0 +1,162 @@
+# Kiosk
+
+The Kiosk is **one device that everyone uses** to clock in, like a tablet on the wall by the entrance. The person stands in front of it, and it recognizes their face. On this screen you create the Kiosks and say who can use each one.
+
+> An **HR Admin** or someone in **HR** can create, change and deactivate.
+
+## How to open it
+
+1. In the menu on the left, click **Register**.
+2. Click **Kiosk**.
+3. Done! The list of Kiosks is open.
+
+![The Kiosk button, in the menu on the left](kiosk-open.png)
+
+## The list of Kiosks
+
+1. **Name:** type here to look for a Kiosk.
+2. **Create:** makes a new Kiosk.
+3. **Pencil:** changes the Kiosk.
+4. **Eye:** shows everything about the Kiosk.
+
+![The list of Kiosks, with the numbers 1 to 4](kiosk-list-wide.png)
+
+The **Status** column says how the Kiosk is doing:
+
+- **Pairing:** it is waiting for you to type the code on the device.
+- **Expired:** the code is too old. You need a new one.
+- **Active:** it is ready to use.
+- **Inactive:** it was deactivated. Nobody can clock in on it anymore.
+
+## How to create a Kiosk
+
+Click **Create** and follow the numbers in the picture:
+
+1. **Name:** give it the name of the place, like "Front desk".
+2. **Company:** the company where the device is.
+3. **Employees Groups:** who can clock in on it.
+4. **Time Zone:** the time of the place. Leave **Use the company's** if the time is the same.
+5. **Fraud report:** leave it on the **blue arrow**. It is explained further down.
+6. **Save:** click here at the end. If you don't save, the Kiosk does not exist.
+
+> **Be careful!** Without any group, the Kiosk is created, but **nobody can clock in on it**. Don't have a group yet? See [Employees Group](#employees-group).
+
+![The screen to create a Kiosk, with the numbers 1 to 6](kiosk-create-wide.png)
+
+## How to connect the device to the Kiosk
+
+After you save, a **code** appears. It connects the device to the system. This is called **pairing**.
+
+1. On the device, open the Kiosk app.
+2. Type the **Company**, exactly as it is on the screen.
+3. Type the **Pairing code**.
+4. Wait. When the screen shows **Kiosk connected**, click **Done**.
+
+> Is the device far away? Click **Copy code** and send it to the person who has the device.
+
+![The window with the Company and the Pairing code](kiosk-pairing.png)
+
+## Did the code expire or disappear?
+
+The code works for **1 hour**, and it only appears in that window. If the window closed or the code expired, make another one:
+
+1. In the list, click the Kiosk's **eye**.
+2. Click **Generate new code**.
+3. Type the new code on the device.
+
+> The old code **stops working right away**. The button only appears while the Kiosk is **Pairing** or **Expired**.
+
+![The Generate new code button, on an Expired Kiosk](kiosk-expired-wide.png)
+
+## The Kiosk's screen
+
+Click the **eye**, in the list, to see:
+
+1. **Deactivate:** turns the Kiosk off forever.
+2. **Edit:** changes the name, the company, the groups, the time zone and the fraud report.
+3. **Basic Information:** the name, the device, the company and the groups.
+4. **Administrator code:** the code that opens the settings of the device.
+5. **Linked Employees:** the people in the groups of this Kiosk.
+
+![The Kiosk's screen, with the numbers 1 to 5](kiosk-view-wide.png)
+
+## Who can clock in?
+
+Look at the **little dot** next to the name, in **Linked Employees**:
+
+- **Green (Cleared):** can clock in on this Kiosk.
+- **Yellow (No facial biometrics):** their face is not registered yet.
+- **Red (Blocked):** some rule does not let them.
+
+> In the drawings of the **Situation** column, what is **crossed out** is what is missing. Put the mouse over it to read its name.
+
+![The people of the Kiosk: two green dots, one yellow and one red](kiosk-people-wide.png)
+
+## Someone can't clock in? Check this
+
+1. Are they in one of the Kiosk's **groups**? See [Employees Group](#employees-group).
+2. Is their **Punching** set to **Enabled**? See [Employee](#employee).
+3. Is **Kiosk Punch** on for them? The [Holding](#holding) answers first, then the Employee, then the group.
+4. Is their **face** registered? Look at the **Face AId** tab, on the [Employee](#employee) screen.
+5. Did you just fix it? On the device, tap the **logo** and then **Sync**. This way it gets the news.
+
+## Administrator code
+
+It is a password with **6 numbers**. It opens the menu and the settings **on the device**. Each Kiosk has its own.
+
+1. **Eye:** shows or hides the code.
+2. **Copy code:** copies it so you can paste it somewhere else.
+3. **Generate new administrator code:** changes the code.
+
+To use it: on the device, tap the **logo**, then **Manage**, and type the code.
+
+> **Don't mix them up!** The **Pairing code** connects the device to the system. The **Administrator code** opens the settings of the device. Only tell it to the people who take care of the Kiosk.
+
+![The Administrator code, with the numbers 1 to 3](kiosk-code-wide.png)
+
+## How to change the administrator code
+
+1. Click **Generate new administrator code**.
+2. Choose **No expiration** (it always works) or **Expires in** (it works for some time).
+3. Did you choose **Expires in**? Say how many **Hours** or **Days**.
+4. Click **Generate**. The new code appears.
+
+> The old code may still work **for a while**, until the device updates itself over the internet. With a term of **0**, the code is born expired and opens nothing.
+
+![The window to generate a new administrator code](kiosk-code-new.png)
+
+## Fraud report
+
+The Kiosk **always stops** the fraud, like using another person's photo. This option only says if it **tells** the system.
+
+- **Blue arrow (Inherit):** "this Kiosk doesn't answer". The system asks the next one.
+- **Pencil (Override):** "I answer". Choose **Off**, **On** or **On, with the position**.
+
+The system asks **from top to bottom** and obeys **the first one that answers**:
+
+<ol class="ladder">
+<li><span><strong><a href="#holding">Holding.</a></strong> Beats all the others.</span></li>
+<li><span><strong>Kiosk</strong> (this screen). It is asked if the Holding did not answer.</span></li>
+<li><span><strong>Groups linked to the Kiosk.</strong> If there are several, the <strong>most complete</strong> report counts.</span></li>
+<li><span>The group <strong><a href="#employees-group">All Business Groups.</a></strong> It is the weakest.</span></li>
+</ol>
+
+Nobody answered? Then it stays **off**.
+
+> In the list, **Inherit (on)** means: this Kiosk did not answer, and the answer that counts is "on".
+
+## The Kiosk does not use fences
+
+The Kiosk stays in its place. That is why the [Virtual Fence](#geofence) **does not count** here. The **Geolocation** option of the Kiosk Punch only says if the system keeps the place or not.
+
+## How to deactivate a Kiosk
+
+Use it when the device is broken, lost or will not be used anymore.
+
+1. Open the Kiosk with the **eye**.
+2. Click **Deactivate**.
+3. Read the warning and click **Deactivate** again.
+
+> **Be careful!** You can't activate it again. To use the device once more, **create a new Kiosk**. The punches already made are **not** deleted.
+
+![The window that asks if you want to deactivate the Kiosk](kiosk-off.png)

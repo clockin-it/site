@@ -112,4 +112,4 @@ Pode acontecer: o João está no grupo do departamento dele e também no grupo d
 
 As pessoas **não** são apagadas. Elas só deixam de seguir as regras daquele grupo.
 
-> **Cuidado!** O grupo também diz quem pode usar um **Kiosk**. Se um Kiosk usa o grupo apagado, quem estava só nele **não marca mais o ponto** naquele Kiosk.
+> **Cuidado!** O grupo também diz quem pode usar um [Kiosk](#kiosk). Se um Kiosk usa o grupo apagado, quem estava só nele **não marca mais o ponto** naquele Kiosk.

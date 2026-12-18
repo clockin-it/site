@@ -112,4 +112,4 @@ It can happen: John is in his department's group and also in his company's group
 
 The people are **not** deleted. They just stop following the rules of that group.
 
-> **Be careful!** The group also says who can use a **Kiosk**. If a Kiosk uses the deleted group, people who were only in it **can no longer clock in** on that Kiosk.
+> **Be careful!** The group also says who can use a [Kiosk](#kiosk). If a Kiosk uses the deleted group, people who were only in it **can no longer clock in** on that Kiosk.
