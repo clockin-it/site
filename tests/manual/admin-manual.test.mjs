@@ -1,0 +1,50 @@
+// Checks that every published tab of the admin manual is complete in all
+// languages. Run from the repository root:
+//   node --test tests/
+import { describe, it } from 'node:test';
+import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
+
+import { SECTIONS } from '../../manual/admin/sections.js';
+import { LANGS, pickManualLang } from '../../manual/shared.js';
+
+const ROOT = new URL('../../manual/admin/', import.meta.url);
+const read = (lang, id) => readFileSync(new URL(`content/${lang}/${id}.md`, ROOT), 'utf8');
+const images = (markdown) => [...markdown.matchAll(/!\[([^\]]*)\]\(([^)\s]+)/g)].map(([, alt, src]) => ({ alt, src }));
+
+describe('admin manual tabs', () => {
+  it('have unique ids and a label in every language', () => {
+    assert.equal(new Set(SECTIONS.map((s) => s.id)).size, SECTIONS.length);
+    for (const section of SECTIONS) for (const lang of LANGS) assert.ok(section.label[lang], `${section.id} ${lang}`);
+  });
+
+  for (const { id } of SECTIONS.filter((section) => section.ready)) {
+    it(`${id}: every image exists and is described, in every language`, () => {
+      for (const lang of LANGS) {
+        const found = images(read(lang, id));
+        assert.ok(found.length > 0, `${lang}: no images`);
+        for (const { alt, src } of found) {
+          assert.ok(alt.trim(), `${lang}/${src}: no description`);
+          assert.ok(existsSync(new URL(`images/${lang}/${src}`, ROOT)), `${lang}/${src}: missing file`);
+        }
+      }
+    });
+
+    it(`${id}: the languages have the same parts and the same images`, () => {
+      const shape = (lang) => {
+        const markdown = read(lang, id);
+        return { parts: markdown.match(/^## /gm)?.length, steps: markdown.match(/^\d+\. /gm)?.length, images: images(markdown).map((i) => i.src) };
+      };
+      for (const lang of LANGS) assert.deepEqual(shape(lang), shape('pt'), lang);
+    });
+  }
+});
+
+describe('manual language', () => {
+  it('uses the URL first, then the browser, then English', () => {
+    assert.equal(pickManualLang('es', ['pt-BR']), 'es');
+    assert.equal(pickManualLang('pt_BR'), 'pt');
+    assert.equal(pickManualLang('fr', ['de', 'es-MX']), 'es');
+    assert.equal(pickManualLang(null, ['fr']), 'en');
+  });
+});
