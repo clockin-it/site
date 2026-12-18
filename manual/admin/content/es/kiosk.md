@@ -145,7 +145,7 @@ El sistema pregunta **de arriba hacia abajo** y obedece **al primero que respond
 
 > En la lista, **Heredar (activado)** quiere decir: este Kiosk no respondió, y la respuesta que vale es "activado".
 
-## El Kiosk no usa cerca
+## El Kiosk no usa valla
 
 El Kiosk se queda quieto en su lugar. Por eso, la [Valla Virtual](#geofence) **no vale** aquí. La opción **Geolocalización** del Marcaje en Kiosk solo dice si el sistema guarda el lugar o no.
 

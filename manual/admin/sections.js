@@ -95,7 +95,7 @@ export const SECTIONS = [
   },
   {
     id: 'geofence',
-    ready: false,
+    ready: true,
     label: { pt: 'Cerca Virtual', en: 'Virtual Fence', es: 'Valla Virtual' },
     icon: '<line x1="56" y1="232" x2="200" y2="232"/><circle cx="128" cy="104" r="32"/><path d="M208,104c0,72-80,128-80,128S48,176,48,104a80,80,0,0,1,160,0Z"/>',
   },

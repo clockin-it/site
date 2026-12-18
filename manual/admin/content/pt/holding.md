@@ -111,7 +111,7 @@ Diz o que o aplicativo faz com o **lugar** onde a pessoa está.
 
 ## Cercas Virtuais
 
-A cerca é um **círculo no mapa**: dentro dele, pode marcar o ponto. Ela só funciona com o Modo de localização em **Avisar** ou **Bloquear fora da cerca**.
+A [cerca](#geofence) é um **círculo no mapa**: dentro dele, pode marcar o ponto. Ela só funciona com o Modo de localização em **Avisar** ou **Bloquear fora da cerca**.
 
 - **Herdar:** quem responde é o próximo.
 - **Nenhuma cerca:** nenhum lugar é permitido.

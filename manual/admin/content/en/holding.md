@@ -111,7 +111,7 @@ It says what the app does with the **place** where the person is.
 
 ## Geofences
 
-A geofence is a **circle on the map**: inside it, people can clock in. It only works when the Location mode is **Warn** or **Block outside the geofence**.
+A [geofence](#geofence) is a **circle on the map**: inside it, people can clock in. It only works when the Location mode is **Warn** or **Block outside the geofence**.
 
 - **Inherit:** the next one answers.
 - **No geofence:** no place is allowed.
