@@ -59,6 +59,8 @@ At the end of the screen, click **Save**.
 - **Enabled:** the person clocks in.
 - **Disabled:** the person **does not clock in anywhere**.
 
+Do you want to see who punched this month? See the [Punching Report](#punching-report).
+
 > **Disabled beats everything.** Even if the Punching Config says "yes", the person can't clock in.
 
 ## The person's screen

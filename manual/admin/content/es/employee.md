@@ -59,6 +59,8 @@ Al final de la pantalla, haga clic en **Guardar**.
 - **Habilitado:** la persona marca.
 - **Deshabilitado:** la persona **no marca en ningún lugar**.
 
+¿Quiere ver quién marcó en el mes? Vea el [Informe de Marcación](#punching-report).
+
 > **Deshabilitado les gana a todos.** Aunque la Configuración de Marcaje diga "sí", la persona no puede marcar.
 
 ## La pantalla de la persona

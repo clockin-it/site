@@ -147,4 +147,4 @@ Are there more than 1,000 punches? The system asks first if you want to filter o
 2. Was the device **without internet**? The punch only appears when it connects.
 3. **Can** the person clock in? See **Punching** in [Employee](#employee).
 
-> Do you want to know the time the person **should** start? That is in the [Schedule](#schedule).
+> Do you want to know the time the person **should** start? That is in the [Schedule](#schedule). Do you want to **count** the punches of each person? See the [Punching Report](#punching-report).

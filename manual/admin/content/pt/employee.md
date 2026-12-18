@@ -59,6 +59,8 @@ No fim da tela, clique em **Salvar**.
 - **Habilitado:** a pessoa marca o ponto.
 - **Desabilitado:** a pessoa **não marca o ponto em lugar nenhum**.
 
+Quer ver quem marcou no mês? Veja o [Relatório de Ponto](#punching-report).
+
 > **Desabilitado ganha de tudo.** Mesmo que a Configuração de Ponto diga "sim", a pessoa não consegue marcar.
 
 ## A tela da pessoa

@@ -65,7 +65,7 @@ export const SECTIONS = [
   },
   {
     id: 'punching-report',
-    ready: false,
+    ready: true,
     label: { pt: 'Relatório de Ponto', en: 'Punching Report', es: 'Informe de Marcación' },
     icon: '<line x1="96" y1="152" x2="160" y2="152"/><line x1="96" y1="120" x2="160" y2="120"/><path d="M160,40h40a8,8,0,0,1,8,8V216a8,8,0,0,1-8,8H56a8,8,0,0,1-8-8V48a8,8,0,0,1,8-8H96"/><path d="M88,72V64a40,40,0,0,1,80,0v8Z"/>',
   },

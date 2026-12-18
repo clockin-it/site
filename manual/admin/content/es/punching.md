@@ -147,4 +147,4 @@ Antes, filtre la lista: el archivo lleva **solo lo que está en el filtro**. Des
 2. ¿El dispositivo estaba **sin internet**? El marcaje solo aparece cuando se conecta.
 3. ¿La persona **puede** marcar? Vea el **Registro de marcaje** en [Colaborador](#employee).
 
-> ¿Quiere saber la hora en que la persona **debería** entrar? Eso está en la [Escala](#schedule).
+> ¿Quiere saber la hora en que la persona **debería** entrar? Eso está en la [Escala](#schedule). ¿Quiere **contar** los marcajes de cada persona? Vea el [Informe de Marcación](#punching-report).

@@ -147,4 +147,4 @@ São mais de 1.000 marcações? O sistema pergunta antes se você quer filtrar o
 2. O aparelho estava **sem internet**? A marcação só aparece quando ele se conecta.
 3. A pessoa **pode** marcar o ponto? Veja o **Registro de ponto** em [Colaborador](#employee).
 
-> Quer saber a hora em que a pessoa **deveria** entrar? Isso fica na [Escala](#schedule).
+> Quer saber a hora em que a pessoa **deveria** entrar? Isso fica na [Escala](#schedule). Quer **contar** as marcações de cada pessoa? Veja o [Relatório de Ponto](#punching-report).
