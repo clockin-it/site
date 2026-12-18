@@ -59,7 +59,7 @@ export const SECTIONS = [
   },
   {
     id: 'punching',
-    ready: false,
+    ready: true,
     label: { pt: 'Marcação de ponto', en: 'Time punches', es: 'Marcajes' },
     icon: '<circle cx="128" cy="128" r="96" strokeMiterlimit="10"/><polyline points="128 72 128 128 184 128"/>',
   },

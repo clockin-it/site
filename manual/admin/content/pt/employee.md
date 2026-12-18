@@ -112,4 +112,4 @@ Exemplo: o grupo do João **não** marca o ponto pela web, mas o João precisa.
 2. Em **Demitido Em**, coloque o último dia de trabalho.
 3. Clique em **Salvar**.
 
-> **Não apague** quem saiu: assim o histórico fica guardado. O sistema nem deixa apagar quem já tem registros, como marcações de ponto.
+> **Não apague** quem saiu: assim o histórico fica guardado. O sistema nem deixa apagar quem já tem registros, como [marcações de ponto](#punching).

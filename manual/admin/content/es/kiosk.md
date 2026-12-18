@@ -157,6 +157,6 @@ El Kiosk se queda quieto en su lugar. Por eso, la [Valla Virtual](#geofence) **n
 2. Haga clic en **Desactivar**.
 3. Lea el aviso y haga clic en **Desactivar** otra vez.
 
-> **¡Cuidado!** No se puede activar de nuevo. Para usar el dispositivo otra vez, **cree un Kiosk nuevo**. Los marcajes ya hechos **no** se borran.
+> **¡Cuidado!** No se puede activar de nuevo. Para usar el dispositivo otra vez, **cree un Kiosk nuevo**. Los [marcajes](#punching) ya hechos **no** se borran.
 
 ![La ventana que pregunta si quiere desactivar el Kiosk](kiosk-off.png)

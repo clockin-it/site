@@ -4,7 +4,7 @@ The Schedule shows **the days and the hours each person works**. The person sees
 
 Each block of hours is also called a **schedule**. Example: from 08:00 to 12:00 is one schedule. From 13:00 to 17:00 is another.
 
-> An **HR Admin** or someone in **HR** can do everything on this screen. The Schedule **does not stop** anyone from clocking in: it only shows the hours.
+> An **HR Admin** or someone in **HR** can do everything on this screen. The Schedule **does not stop** anyone from clocking in: it only shows the hours. The time the person really clocked in is in [Time punches](#punching).
 
 ## How to open it
 

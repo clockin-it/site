@@ -116,3 +116,7 @@ Use quando o lugar fechou, mas você quer guardar a cerca.
 ## E no Kiosk?
 
 O [Kiosk](#kiosk) **não usa cerca**: ele já fica parado no lugar certo. A cerca vale para o ponto marcado no **celular da pessoa** e na **web**.
+
+## Quem marcou fora da cerca?
+
+Veja em [Marcação de ponto](#punching): a coluna **Cerca geográfica** diz se cada pessoa marcou dentro ou fora.

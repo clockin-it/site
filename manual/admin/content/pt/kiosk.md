@@ -157,6 +157,6 @@ Use quando o aparelho quebrou, sumiu ou não vai mais ser usado.
 2. Clique em **Desativar**.
 3. Leia o aviso e clique em **Desativar** de novo.
 
-> **Cuidado!** Não dá para ativar de novo. Para usar o aparelho outra vez, **crie um Kiosk novo**. As marcações já feitas **não** são apagadas.
+> **Cuidado!** Não dá para ativar de novo. Para usar o aparelho outra vez, **crie um Kiosk novo**. As [marcações](#punching) já feitas **não** são apagadas.
 
 ![A janela que pergunta se você quer desativar o Kiosk](kiosk-off.png)

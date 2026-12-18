@@ -116,3 +116,7 @@ Use it when the place closed, but you want to keep the fence.
 ## What about the Kiosk?
 
 The [Kiosk](#kiosk) **does not use fences**: it already stays in the right place. The fence counts when people clock in on **their own phone** and on the **web**.
+
+## Who clocked in outside the fence?
+
+See [Time punches](#punching): the **Geofence** column says if each person was inside or outside.

@@ -4,7 +4,7 @@ A Escala mostra **os dias e as horas em que cada pessoa trabalha**. A pessoa vê
 
 Cada horário da escala se chama **agenda**. Exemplo: das 08:00 às 12:00 é uma agenda. Das 13:00 às 17:00 é outra.
 
-> Quem é **Admin. de RH** ou **RH** pode fazer tudo nesta tela. A Escala **não impede** ninguém de marcar o ponto: ela só mostra os horários.
+> Quem é **Admin. de RH** ou **RH** pode fazer tudo nesta tela. A Escala **não impede** ninguém de marcar o ponto: ela só mostra os horários. A hora em que a pessoa marcou fica em [Marcação de ponto](#punching).
 
 ## Como abrir
 

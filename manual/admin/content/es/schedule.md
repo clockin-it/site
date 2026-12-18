@@ -4,7 +4,7 @@ La Escala muestra **los días y las horas en que trabaja cada persona**. La pers
 
 Cada horario de la escala se llama **agenda**. Ejemplo: de 08:00 a 12:00 es una agenda. De 13:00 a 17:00 es otra.
 
-> Quien es **Admin. RR. HH.** o **RR. HH.** puede hacer todo en esta pantalla. La Escala **no impide** que alguien marque: solo muestra los horarios.
+> Quien es **Admin. RR. HH.** o **RR. HH.** puede hacer todo en esta pantalla. La Escala **no impide** que alguien marque: solo muestra los horarios. La hora en que la persona marcó está en [Marcajes](#punching).
 
 ## Cómo abrirla
 

@@ -116,3 +116,7 @@ Las vallas **no se suman**. Si el Colaborador tiene la valla "Tienda Centro" y e
 ## ¿Y en el Kiosk?
 
 El [Kiosk](#kiosk) **no usa valla**: ya se queda quieto en el lugar correcto. La valla vale para el marcaje en el **celular de la persona** y en la **web**.
+
+## ¿Quién marcó fuera de la valla?
+
+Vea [Marcajes](#punching): la columna **Geocerca** dice si cada persona marcó dentro o fuera.

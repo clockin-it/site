@@ -157,6 +157,6 @@ Use it when the device is broken, lost or will not be used anymore.
 2. Click **Deactivate**.
 3. Read the warning and click **Deactivate** again.
 
-> **Be careful!** You can't activate it again. To use the device once more, **create a new Kiosk**. The punches already made are **not** deleted.
+> **Be careful!** You can't activate it again. To use the device once more, **create a new Kiosk**. The [punches](#punching) already made are **not** deleted.
 
 ![The window that asks if you want to deactivate the Kiosk](kiosk-off.png)
