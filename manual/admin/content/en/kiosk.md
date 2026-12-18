@@ -64,7 +64,7 @@ The code works for **1 hour**, and it only appears in that window. If the window
 2. Click **Generate new code**.
 3. Type the new code on the device.
 
-> The old code **stops working right away**. The button only appears while the Kiosk is **Pairing** or **Expired**.
+> The old code **stops working right away**. The button only appears while the Kiosk is **Pairing** or **Expired**. If the Kiosk is **Pairing**, the system asks if you are sure: click **Generate new code** again.
 
 ![The Generate new code button, on an Expired Kiosk](kiosk-expired-wide.png)
 

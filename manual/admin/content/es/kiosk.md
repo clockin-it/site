@@ -64,7 +64,7 @@ El código vale por **1 hora**, y solo aparece en esa ventana. Si la ventana se 
 2. Haga clic en **Generar código nuevo**.
 3. Escriba el código nuevo en el dispositivo.
 
-> El código antiguo **deja de valer en ese momento**. El botón solo aparece mientras el Kiosk está **Emparejando** o **Vencido**.
+> El código antiguo **deja de valer en ese momento**. El botón solo aparece mientras el Kiosk está **Emparejando** o **Vencido**. Si el Kiosk está **Emparejando**, el sistema pregunta si está seguro: haga clic en **Generar código nuevo** otra vez.
 
 ![El botón Generar código nuevo, en un Kiosk Vencido](kiosk-expired-wide.png)
 

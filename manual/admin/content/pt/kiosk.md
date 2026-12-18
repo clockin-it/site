@@ -64,7 +64,7 @@ O código vale por **1 hora**, e só aparece nessa janela. Se ela fechou ou se o
 2. Clique em **Gerar novo código**.
 3. Digite o código novo no aparelho.
 
-> O código antigo **para de valer na hora**. O botão só aparece enquanto o Kiosk está **Pareando** ou **Expirado**.
+> O código antigo **para de valer na hora**. O botão só aparece enquanto o Kiosk está **Pareando** ou **Expirado**. Se o Kiosk está **Pareando**, o sistema pergunta se você tem certeza: clique em **Gerar novo código** de novo.
 
 ![O botão Gerar novo código, em um Kiosk Expirado](kiosk-expired-wide.png)
 
