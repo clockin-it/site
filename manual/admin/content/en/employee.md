@@ -65,7 +65,7 @@ At the end of the screen, click **Save**.
 
 1. **Data:** who they are and where they work.
 2. **Punching:** how they clock in.
-3. **Schedule:** the days and hours they work.
+3. [Schedule](#schedule): the days and hours they work.
 4. **Edit:** changes the details.
 5. **Delete:** deletes the person.
 6. **Generation of Proof:** makes the proof of their punches. It only appears for Brazil.

@@ -53,7 +53,7 @@ export const SECTIONS = [
   },
   {
     id: 'schedule',
-    ready: false,
+    ready: true,
     label: { pt: 'Escala', en: 'Schedule', es: 'Escala' },
     icon: '<rect x="40" y="40" width="176" height="176" rx="8"/><line x1="176" y1="24" x2="176" y2="56"/><line x1="80" y1="24" x2="80" y2="56"/><line x1="40" y1="88" x2="216" y2="88"/><polyline points="164 128 117.3 172 92 148"/>',
   },

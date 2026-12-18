@@ -65,7 +65,7 @@ Al final de la pantalla, haga clic en **Guardar**.
 
 1. **Datos:** quién es y dónde trabaja.
 2. **Marcaje:** cómo marca.
-3. **Escala:** los días y los horarios de trabajo.
+3. [Escala](#schedule): los días y los horarios de trabajo.
 4. **Editar:** cambia los datos.
 5. **Eliminar:** borra a la persona.
 6. **Generación de Justificante:** hace el comprobante de sus marcajes. Solo aparece para Brasil.

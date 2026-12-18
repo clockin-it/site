@@ -65,7 +65,7 @@ No fim da tela, clique em **Salvar**.
 
 1. **Dados:** quem ela é e onde trabalha.
 2. **Ponto:** como ela marca o ponto.
-3. **Escala:** os dias e os horários de trabalho.
+3. [Escala](#schedule): os dias e os horários de trabalho.
 4. **Alterar:** muda os dados.
 5. **Deletar:** apaga a pessoa.
 6. **Geração de Comprovante:** faz o comprovante das marcações dela. Só aparece para o Brasil.
