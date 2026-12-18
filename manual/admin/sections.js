@@ -41,13 +41,13 @@ export const SECTIONS = [
   },
   {
     id: 'employees-group',
-    ready: false,
+    ready: true,
     label: { pt: 'Grupo de Colaboradores', en: 'Employees Group', es: 'Grupo de Colaboradores' },
     icon: '<circle cx="80" cy="168" r="32"/><path d="M32,224a60,60,0,0,1,96,0"/><circle cx="80" cy="64" r="32"/><path d="M32,120a60,60,0,0,1,96,0"/><circle cx="176" cy="168" r="32"/><path d="M128,224a60,60,0,0,1,96,0"/><circle cx="176" cy="64" r="32"/><path d="M128,120a60,60,0,0,1,96,0"/>',
   },
   {
     id: 'employee',
-    ready: false,
+    ready: true,
     label: { pt: 'Colaborador', en: 'Employee', es: 'Colaborador' },
     icon: '<circle cx="128" cy="136" r="32"/><path d="M80,192a60,60,0,0,1,96,0"/><rect x="32" y="48" width="192" height="160" rx="8" transform="translate(256) rotate(90)"/><line x1="96" y1="64" x2="160" y2="64"/>',
   },

@@ -44,8 +44,8 @@ La Configuración de Marcaje aparece en **tres lugares**. Si cada uno dice una c
 
 <ol class="ladder">
 <li><span><strong>Grupo Empresarial</strong> (esta pantalla). Les gana a todos. Lo que usted elige aquí vale para <strong>todas las personas</strong>.</span></li>
-<li><span><strong>Colaborador.</strong> Vale solo para esa persona. Se le pregunta si el Grupo Empresarial no respondió.</span></li>
-<li><span><strong>Grupo de Colaboradores.</strong> Vale para las personas de ese grupo. Se le pregunta si los dos de arriba no respondieron.</span></li>
+<li><span><strong><a href="#employee">Colaborador.</a></strong> Vale solo para esa persona. Se le pregunta si el Grupo Empresarial no respondió.</span></li>
+<li><span><strong><a href="#employees-group">Grupo de Colaboradores.</a></strong> Vale para las personas de ese grupo. Se le pregunta si los dos de arriba no respondieron.</span></li>
 </ol>
 
 ¿Nadie respondió? Entonces queda **desactivado**.

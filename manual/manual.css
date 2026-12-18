@@ -362,6 +362,19 @@ a.card:hover {
     background: var(--selected);
 }
 
+/* A longer order, without the steps to the right. */
+.ladder-flat li,
+.ladder-flat li:nth-child(n) {
+    margin-left: 0;
+    padding: 0.5rem 1rem;
+}
+
+.ladder-flat li::before {
+    width: 2rem;
+    font-size: 1rem;
+    line-height: 2rem;
+}
+
 .table {
     margin: 1rem 0;
     overflow-x: auto;

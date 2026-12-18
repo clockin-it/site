@@ -44,8 +44,8 @@ A Configuração de Ponto aparece em **três lugares**. Se cada um disser uma co
 
 <ol class="ladder">
 <li><span><strong>Grupo Empresarial</strong> (esta tela). Ganha de todos. O que você escolhe aqui vale para <strong>todas as pessoas</strong>.</span></li>
-<li><span><strong>Colaborador.</strong> Vale só para aquela pessoa. É ouvido se o Grupo Empresarial não respondeu.</span></li>
-<li><span><strong>Grupo de Colaboradores.</strong> Vale para as pessoas daquele grupo. É ouvido se os dois de cima não responderam.</span></li>
+<li><span><strong><a href="#employee">Colaborador.</a></strong> Vale só para aquela pessoa. É ouvido se o Grupo Empresarial não respondeu.</span></li>
+<li><span><strong><a href="#employees-group">Grupo de Colaboradores.</a></strong> Vale para as pessoas daquele grupo. É ouvido se os dois de cima não responderam.</span></li>
 </ol>
 
 Ninguém respondeu? Então fica **desligado**.

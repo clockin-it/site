@@ -44,8 +44,8 @@ The Punching Config appears in **three places**. If each one says something diff
 
 <ol class="ladder">
 <li><span><strong>Holding</strong> (this screen). Beats all the others. What you choose here applies to <strong>everyone</strong>.</span></li>
-<li><span><strong>Employee.</strong> Applies only to that person. It is asked if the Holding did not answer.</span></li>
-<li><span><strong>Employees Group.</strong> Applies to the people in that group. It is asked if the two above did not answer.</span></li>
+<li><span><strong><a href="#employee">Employee.</a></strong> Applies only to that person. It is asked if the Holding did not answer.</span></li>
+<li><span><strong><a href="#employees-group">Employees Group.</a></strong> Applies to the people in that group. It is asked if the two above did not answer.</span></li>
 </ol>
 
 Nobody answered? Then it is **off**.
