@@ -24,7 +24,7 @@ export const SECTIONS = [
   },
   {
     id: 'timesheet',
-    ready: false,
+    ready: true,
     label: { pt: 'Registros', en: 'Timesheet', es: 'Registros' },
     icon: '<rect x="40" y="40" width="176" height="176" rx="8"/><line x1="112" y1="88" x2="176" y2="88"/><line x1="112" y1="128" x2="176" y2="128"/><line x1="112" y1="168" x2="176" y2="168"/><line x1="76" y1="88" x2="80" y2="88"/><line x1="76" y1="128" x2="80" y2="128"/><line x1="76" y1="168" x2="80" y2="168"/>',
   },
