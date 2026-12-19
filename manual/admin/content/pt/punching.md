@@ -2,7 +2,7 @@
 
 Cada vez que a pessoa entra ou sai, ela marca o ponto. Isso se chama **marcação**. Esta tela mostra **todas as marcações**: quem marcou, a que horas e onde.
 
-> Aqui só se olha: **ninguém muda nem apaga** uma marcação. Quem é **Admin. de RH** ou **RH** vê as marcações de todos. Quem é **Gerente** vê as da equipe e as dele.
+> Aqui só se olha: **ninguém muda nem apaga** uma marcação. Quem é **Admin. de RH** ou **RH** vê as marcações de todos. Quem é **Gerente** vê as da equipe e as dele. Veja em [Entrar no sistema](#sign-in).
 
 ## Como abrir
 

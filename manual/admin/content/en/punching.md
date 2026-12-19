@@ -2,7 +2,7 @@
 
 Each time people start or stop working, they clock in or out. Each one of these is called a **punch**. This screen shows **all the punches**: who punched, at what time and where.
 
-> Here you only look: **nobody changes or deletes** a punch. An **HR Admin** or someone in **HR** sees the punches of everyone. A **Manager** sees the ones of their team and their own.
+> Here you only look: **nobody changes or deletes** a punch. An **HR Admin** or someone in **HR** sees the punches of everyone. A **Manager** sees the ones of their team and their own. See [Signing in](#sign-in).
 
 ## How to open it
 

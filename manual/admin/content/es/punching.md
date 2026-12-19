@@ -2,7 +2,7 @@
 
 Cada vez que la persona entra o sale, marca. Eso se llama **marcaje**. Esta pantalla muestra **todos los marcajes**: quién marcó, a qué hora y dónde.
 
-> Aquí solo se mira: **nadie cambia ni borra** un marcaje. Quien es **Admin. RR. HH.** o **RR. HH.** ve los marcajes de todos. Quien es **Gerente** ve los de su equipo y los suyos.
+> Aquí solo se mira: **nadie cambia ni borra** un marcaje. Quien es **Admin. RR. HH.** o **RR. HH.** ve los marcajes de todos. Quien es **Gerente** ve los de su equipo y los suyos. Vea en [Entrar al sistema](#sign-in).
 
 ## Cómo abrirla
 

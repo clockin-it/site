@@ -2,7 +2,7 @@
 
 O **Admin Web** é o sistema de quem **cuida do ponto** da empresa. Nele você cadastra as pessoas, escolhe como cada uma marca o ponto e vê quem marcou. Para marcar o **seu** ponto, use o [App clockin.it](../app/?lang=pt-BR#sign-in).
 
-> Quem é **Admin. de RH**, **RH** ou **gestor** pode entrar. O gestor vê só a tela [Marcação de ponto](#punching).
+> Quem é **Admin. de RH**, **RH** ou **Gerente** pode entrar. O Gerente vê só a tela [Marcação de ponto](#punching).
 
 ## Como abrir
 
@@ -31,7 +31,7 @@ Embaixo, você também escolhe o **idioma** e as **cores** da tela.
 2. Espere um pouquinho. A lista aparece embaixo.
 3. Clique no nome da sua empresa.
 
-Escolheu a errada? Apague o nome e escreva de novo.
+Escolheu a errada? Clique no **X** e escolha de novo.
 
 ![A lista de empresas, embaixo do campo Empresa](sign-in-company.png)
 
@@ -85,7 +85,7 @@ Pronto, você entrou! Veja o que tem na tela:
 ## Não consegue entrar? Confira
 
 - **Não autorizado:** o e-mail, a matrícula ou a senha está errado. Escreva de novo, devagar.
-- **Não autorizado: este usuário não tem acesso ao painel:** a sua senha está certa, mas a sua conta não é de RH nem de gestor. Fale com o **Admin. de RH** da sua empresa.
+- **Não autorizado: este usuário não tem acesso ao painel:** a sua senha está certa, mas a sua conta não é de RH nem de gerente. Fale com o **Admin. de RH** da sua empresa.
 - **Empresa não encontrada:** o nome ou o código está errado. Escreva de novo e escolha na lista.
 - **Muitas tentativas:** espere um minuto e tente de novo.
 - **O servidor está indisponível no momento:** não é a sua senha. Espere um pouco e tente de novo.

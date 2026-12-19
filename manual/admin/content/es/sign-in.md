@@ -2,7 +2,7 @@
 
 El **Admin Web** es el sistema de quien **cuida los marcajes** de la empresa. En él usted registra a las personas, elige cómo marca cada una y ve quién marcó. Para hacer **su propio** marcaje, use el [App clockin.it](../app/?lang=es#sign-in).
 
-> Quien es **Admin. RR. HH.**, **RR. HH.** o **gestor** puede entrar. El gestor ve solo la pantalla [Marcajes](#punching).
+> Quien es **Admin. RR. HH.**, **RR. HH.** o **Gerente** puede entrar. El Gerente ve solo la pantalla [Marcajes](#punching).
 
 ## Cómo abrir
 
@@ -31,7 +31,7 @@ Abajo, usted también elige el **idioma** y los **colores** de la pantalla.
 2. Espere un poquito. La lista aparece abajo.
 3. Haga clic en el nombre de su empresa.
 
-¿Eligió la equivocada? Borre el nombre y escriba de nuevo.
+¿Eligió la equivocada? Haga clic en la **X** y elija de nuevo.
 
 ![La lista de empresas, debajo del campo Empresa](sign-in-company.png)
 
@@ -85,7 +85,7 @@ El código vale por **30 minutos**. ¿El correo no llegó? Mire también en la c
 ## ¿No puede entrar? Revise
 
 - **No autorizado:** el correo, la identificación o la contraseña está mal. Escriba de nuevo, despacio.
-- **No autorizado: este usuario no tiene acceso al panel:** su contraseña está bien, pero su cuenta no es de RR. HH. ni de gestor. Hable con el **Admin. RR. HH.** de su empresa.
+- **No autorizado: este usuario no tiene acceso al panel:** su contraseña está bien, pero su cuenta no es de RR. HH. ni de gerente. Hable con el **Admin. RR. HH.** de su empresa.
 - **Empresa no encontrada:** el nombre o el código está mal. Escriba de nuevo y elija en la lista.
 - **Demasiados intentos:** espere un minuto e intente de nuevo.
 - **El servidor no está disponible en este momento:** no es su contraseña. Espere un poco e intente de nuevo.

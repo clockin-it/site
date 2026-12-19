@@ -160,6 +160,7 @@ a.card:hover {
 /* Which manual this is: it takes the place of the header on top while the page scrolls */
 .top:has(+ .where) {
     position: relative;
+    padding-inline: max(1.25rem, calc((100% - 1160px) / 2));
 }
 
 .where {

@@ -2,7 +2,7 @@
 
 The **Web Admin** is the system for those who **take care of the punches** of the company. In it you register people, choose how each one punches and see who punched. To make **your own** punch, use the [clockin.it App](../app/?lang=en#sign-in).
 
-> An **HR Admin**, someone in **HR** or a **manager** can sign in. A manager sees only the [Time punches](#punching) screen.
+> An **HR Admin**, someone in **HR** or a **Manager** can sign in. A Manager sees only the [Time punches](#punching) screen.
 
 ## How to open
 
@@ -31,7 +31,7 @@ At the bottom, you can also choose the **language** and the **colors** of the sc
 2. Wait a little. The list appears below.
 3. Click the name of your company.
 
-Did you choose the wrong one? Erase the name and type again.
+Did you choose the wrong one? Click the **X** and choose again.
 
 ![The list of companies, below the Company field](sign-in-company.png)
 
