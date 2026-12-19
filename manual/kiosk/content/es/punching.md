@@ -45,13 +45,7 @@ El Kiosk solo pregunta si su empresa quiere saberlo. Si no pregunta, ya quedó m
 
 ![La pregunta Entrada o salida, con los números del 1 al 5](punching-ask.png)
 
-¡Responda antes de irse! Si usted se aparta, suena una **alarma**, y la pregunta se cierra sola. ¿No leyó **Marcación registrada**? Entonces no cuente con que marcó.
-
-## ¿La tableta está acostada?
-
-La pantalla es la misma, solo que más ancha. Los botones están en el mismo lugar.
-
-![La misma pregunta en una tableta acostada](punching-tablet-wide.png)
+¡Responda **antes** de irse! Si usted se aparta, la pregunta se cierra sola, casi siempre con una alarma. ¿No leyó **Marcación registrada**? Entonces no cuente con que marcó.
 
 ## ¡Funcionó!
 
@@ -123,6 +117,8 @@ En la figura, alguien mostró un celular con la foto de Ana. Las esquinas quedar
 - **Hay mucha gente junta:** el Kiosk solo mira el rostro **más grande**. Uno a la vez.
 - **Su rostro se registró hoy:** tal vez el dispositivo aún no lo recibió. Pida que lo [sincronicen](#sync).
 - **La pantalla está negra, con un reloj:** es la [Pantalla de espera](#screen). Tóquela.
+
+¿El dispositivo es nuevo, o muestra una pantalla que pide un código? Todavía no está conectado al sistema. Quien lo cuida puede ver qué hacer en [Conectar el dispositivo](#pairing).
 
 ¿No funcionó de ninguna manera? Avise a RR. HH. **en el momento** y diga a qué hora llegó o se fue.
 

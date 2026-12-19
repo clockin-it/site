@@ -90,3 +90,4 @@ Embaixo do botão, pode aparecer que algumas **batidas ainda não foram ao servi
 - Ensine todos a [marcar o ponto](#punching).
 - Guarde o [Código de administrador](#admin). É outro código: ele abre os ajustes do aparelho.
 - Alguém novo na empresa? Veja em [Sincronizar](#sync).
+- Quer mudar o idioma, o som ou a câmera? Veja em [Menu e configurações](#settings).

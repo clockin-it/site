@@ -90,3 +90,4 @@ Under the button, you may see that some **punches have not reached the server ye
 - Teach everyone how to [clock in](#punching).
 - Keep the [Administrator code](#admin). It is another code: it opens the settings of the device.
 - Someone new in the company? See [Sync](#sync).
+- Do you want to change the language, the sound or the camera? See [Menu and settings](#settings).

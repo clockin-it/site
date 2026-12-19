@@ -45,13 +45,7 @@ The Kiosk only asks if your company wants to know. If it doesn't ask, you have a
 
 ![The question Clocking in or out, with the numbers 1 to 5](punching-ask.png)
 
-Answer before you go! If you step away, an **alarm** sounds, and the question closes by itself. Didn't you read **Punch recorded**? Then don't count on it.
-
-## Is the tablet lying down?
-
-The screen is the same, only wider. The buttons are in the same place.
-
-![The same question on a tablet lying down](punching-tablet-wide.png)
+Answer **before** you go! If you step away, the question closes by itself, almost always with an alarm. Didn't you read **Punch recorded**? Then don't count on it.
 
 ## It worked!
 
@@ -123,6 +117,8 @@ In the picture, someone showed a phone with Ana's photo. The corners turned **re
 - **There are many people together:** the Kiosk only looks at the **biggest** face. One at a time.
 - **Your face was registered today:** the device may not have it yet. Ask someone to [sync](#sync).
 - **The screen is black, with a clock:** it is the [Waiting screen](#screen). Tap it.
+
+Is the device new, or does it show a screen that asks for a code? It is not connected to the system yet. The person who looks after it can see what to do in [Connecting the device](#pairing).
 
 Nothing worked? Tell HR **right away** and say what time you arrived or left.
 

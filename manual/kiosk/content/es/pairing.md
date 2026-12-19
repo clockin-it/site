@@ -90,3 +90,4 @@ Debajo del botón, puede aparecer que algunas **marcaciones aún no llegaron al 
 - Enséñeles a todos a [marcar](#punching).
 - Guarde el [Código de administrador](#admin). Es otro código: abre los ajustes del dispositivo.
 - ¿Alguien nuevo en la empresa? Vea [Sincronizar](#sync).
+- ¿Quiere cambiar el idioma, el sonido o la cámara? Vea [Menú y configuración](#settings).

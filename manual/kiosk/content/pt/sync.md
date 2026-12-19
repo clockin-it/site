@@ -26,7 +26,7 @@ Na primeira vez, o Kiosk faz isso sozinho, logo depois de [ligar o aparelho](#pa
 3. Espere. Com muita gente, pode demorar alguns minutos.
 4. Leu **Colaboradores sincronizados**? Toque em **Ok**.
 
-Enquanto a janela está aberta, **ninguém marca o ponto**. Escolha uma hora calma.
+Enquanto a janela está aberta, ninguém consegue [marcar o ponto](#punching). Escolha uma hora calma.
 
 ![O Kiosk busca as pessoas e os rostos](sync-running.png)
 
@@ -50,7 +50,7 @@ Alguém sincronizou há pouco. Sem o código, é preciso esperar **5 minutos** e
 
 ## Como sincronizar com o código
 
-Abra os ajustes com o [Código de administrador](#admin) e toque nos **três risquinhos**. O menu tem dois botões:
+Abra os ajustes com o [Código de administrador](#admin) e toque nos **três risquinhos**. O [menu](#settings) tem dois botões:
 
 - **Sincronizar Base FaceAIds:** busca as pessoas e os rostos. **FaceAId** é o rosto cadastrado.
 - **Sincronizar batidas:** manda agora os pontos guardados. **Batida** é o ponto que alguém marcou.

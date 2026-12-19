@@ -26,7 +26,7 @@ La primera vez, el Kiosk lo hace solo, justo después de [conectar el dispositiv
 3. Espere. Con mucha gente, puede tardar algunos minutos.
 4. ¿Leyó **Colaboradores sincronizados**? Toque **Ok**.
 
-Mientras la ventana está abierta, **nadie puede marcar**. Elija una hora tranquila.
+Mientras la ventana está abierta, nadie puede [marcar](#punching). Elija una hora tranquila.
 
 ![El Kiosk trae las personas y los rostros](sync-running.png)
 
@@ -50,7 +50,7 @@ Alguien sincronizó hace poco. Sin el código, hay que esperar **5 minutos** ent
 
 ## Cómo sincronizar con el código
 
-Abra los ajustes con el [Código de administrador](#admin) y toque las **tres rayitas**. El menú tiene dos botones:
+Abra los ajustes con el [Código de administrador](#admin) y toque las **tres rayitas**. El [menú](#settings) tiene dos botones:
 
 - **Sincronizar Base de Datos de FaceAIds:** trae las personas y los rostros. **FaceAId** es el rostro registrado.
 - **Sincronizar marcaciones:** envía ahora las marcaciones guardadas. Una **marcación** es cada vez que alguien marcó.

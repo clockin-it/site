@@ -26,7 +26,7 @@ The first time, the Kiosk does it by itself, right after [connecting the device]
 3. Wait. With many people, it can take a few minutes.
 4. Did you read **Employees synced**? Tap **OK**.
 
-While the window is open, **nobody can clock in**. Choose a quiet time.
+While the window is open, nobody can [clock in](#punching). Choose a quiet time.
 
 ![The Kiosk brings the people and the faces](sync-running.png)
 
@@ -50,7 +50,7 @@ Someone synced a short while ago. Without the code, you have to wait **5 minutes
 
 ## How to sync with the code
 
-Open the settings with the [Administrator code](#admin) and tap the **three little lines**. The menu has two buttons:
+Open the settings with the [Administrator code](#admin) and tap the **three little lines**. The [menu](#settings) has two buttons:
 
 - **Sync FaceAIds database:** brings the people and the faces. A **FaceAId** is a registered face.
 - **Sync punches:** sends the saved punches now. A **punch** is each time someone clocked in or out.

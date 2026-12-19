@@ -45,13 +45,7 @@ O Kiosk só pergunta se a sua empresa quer saber. Se ele não perguntar, o ponto
 
 ![A pergunta Entrada ou saída, com os números de 1 a 5](punching-ask.png)
 
-Responda antes de ir embora! Se você sair da frente, toca um **alarme**, e a pergunta fecha sozinha. Não leu **Ponto Registrado**? Então não conte que marcou.
-
-## O tablet está deitado?
-
-A tela é a mesma, só que mais larga. Os botões ficam no mesmo lugar.
-
-![A mesma pergunta em um tablet deitado](punching-tablet-wide.png)
+Responda **antes** de ir embora! Se você sair da frente, a pergunta fecha sozinha, quase sempre com um alarme. Não leu **Ponto Registrado**? Então não conte que marcou.
 
 ## Deu certo!
 
@@ -123,6 +117,8 @@ Na figura, alguém mostrou um celular com a foto da Ana. Os cantos ficaram **ver
 - **Tem muita gente junta:** o Kiosk olha só para o rosto **maior**. Um de cada vez.
 - **O cadastro é de hoje:** o aparelho pode não ter recebido ainda. Peça para [sincronizar](#sync).
 - **A tela está preta, com um relógio:** é a [Tela de espera](#screen). Toque nela.
+
+O aparelho é novo, ou mostra uma tela que pede um código? Ele ainda não está ligado ao sistema. Quem cuida dele vê o que fazer em [Ligar o aparelho](#pairing).
 
 Não deu certo de jeito nenhum? Avise o RH **na hora** e diga que horas você chegou ou saiu.
 
