@@ -317,6 +317,13 @@ a.card:hover {
     margin-top: 1.25rem;
 }
 
+/* A phone beside a picture of the computer: never wider than a phone. */
+.block-wide .shot:has(img[src$='-phone.png']) {
+    width: 100%;
+    max-width: 360px;
+    justify-self: center;
+}
+
 /* Who wins: the first step is the strongest. */
 .doc .ladder {
     margin: 1.5rem 0;

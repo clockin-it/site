@@ -6,13 +6,13 @@
 export const SECTIONS = [
   {
     id: 'sign-in',
-    ready: false,
+    ready: true,
     label: { pt: 'Entrar no aplicativo', en: 'Signing in', es: 'Entrar a la aplicación' },
     icon: '<polyline points="94 170 136 128 94 86"/><line x1="24" y1="128" x2="136" y2="128"/><path d="M136,40h56a8,8,0,0,1,8,8V208a8,8,0,0,1-8,8H136"/>',
   },
   {
     id: 'employees',
-    ready: false,
+    ready: true,
     label: { pt: 'Colaboradores', en: 'Employees', es: 'Colaboradores' },
     icon: '<circle cx="88" cy="108" r="52"/><path d="M155.4,57.9A54.5,54.5,0,0,1,169.5,56a52,52,0,0,1,0,104"/><path d="M16,197.4a88,88,0,0,1,144,0"/><path d="M169.5,160a87.9,87.9,0,0,1,72,37.4"/>',
   },

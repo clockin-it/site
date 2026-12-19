@@ -86,6 +86,8 @@ Done, you are in! See what is on the screen:
 
 ![The first screen on the computer, with the numbers 1 to 3](sign-in-home-wide.png)
 
+![The first screen on the phone, with the numbers 1 to 3](sign-in-home-phone.png)
+
 ## What each tab does
 
 - [Camera](#camera): takes the picture of the face right there. Only on the phone.

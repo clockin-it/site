@@ -2,7 +2,7 @@
 
 El **App Admin** es la aplicación de quien **cuida los marcajes** de los demás. Con ella usted registra el rostro de las personas, crea Kiosks y ve quién marcó. Para hacer **su propio** marcaje, la aplicación es otra: clockin.it.
 
-> Quien es **Admin. RR. HH.**, **RR. HH.** o **gerente** puede entrar. El gerente ve solo a **su equipo**, y no ve los Kiosks.
+> Quien es **Admin. RR. HH.**, **RR. HH.** o **gestor** puede entrar. El gestor ve solo a **su equipo**, y no ve los Kiosks.
 
 ## ¿En el celular o en la computadora?
 
@@ -86,19 +86,21 @@ Después de entrar, la aplicación pregunta: **¿Desea acceder por biometría en
 
 ![La primera pantalla en la computadora, con los números del 1 al 3](sign-in-home-wide.png)
 
+![La primera pantalla en el celular, con los números del 1 al 3](sign-in-home-phone.png)
+
 ## Qué hace cada pestaña
 
 - [Cámara](#camera): toma la foto del rostro en el momento. Solo en el celular.
 - [Foto](#photo): registra el rostro con una foto guardada.
 - [Múltiple](#multiple): registra muchos rostros de una vez.
-- [Kiosk](#kiosk): crea y cuida los dispositivos que todos usan. El gerente no ve esta pestaña.
+- [Kiosk](#kiosk): crea y cuida los dispositivos que todos usan. El gestor no ve esta pestaña.
 - [Marcajes](#punching): muestra quién marcó.
 
 ## ¿No puede entrar? Revise
 
 - **Usuario o contraseña inválidos:** escriba de nuevo, despacio. Si no funciona, use **¿Olvidaste tu contraseña?**.
 - **Empresa no encontrada:** el nombre o el código está mal. Pregunte a RR. HH.
-- **No autorizado:** su cuenta no es de RR. HH. ni de gerente. Hable con el **Admin. RR. HH.** de su empresa.
+- **No autorizado:** su cuenta no es de RR. HH. ni de gestor. Hable con el **Admin. RR. HH.** de su empresa.
 
 ## ¿Usó la computadora de otra persona?
 

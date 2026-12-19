@@ -86,6 +86,8 @@ Pronto, você entrou! Veja o que tem na tela:
 
 ![A primeira tela no computador, com os números de 1 a 3](sign-in-home-wide.png)
 
+![A primeira tela no celular, com os números de 1 a 3](sign-in-home-phone.png)
+
 ## O que cada aba faz
 
 - [Câmera](#camera): tira a foto do rosto na hora. Só no celular.
