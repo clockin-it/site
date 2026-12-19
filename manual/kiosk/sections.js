@@ -30,7 +30,7 @@ export const SECTIONS = [
   },
   {
     id: 'sync',
-    ready: false,
+    ready: true,
     label: { pt: 'Sincronizar', en: 'Sync', es: 'Sincronizar' },
     icon: '<polyline points="176 100 224 100 224 52"/><path d="M65.8,65.8a88,88,0,0,1,124.4,0L224,100"/><polyline points="80 156 32 156 32 204"/><path d="M190.2,190.2a88,88,0,0,1-124.4,0L32,156"/>',
   },
