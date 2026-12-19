@@ -12,7 +12,7 @@ export const SECTIONS = [
   },
   {
     id: 'home',
-    ready: false,
+    ready: true,
     label: { pt: 'Home', en: 'Home', es: 'Inicio' },
     icon: '<path d="M40,216V115.5a8,8,0,0,1,2.6-5.9l80-75.5a8,8,0,0,1,10.8,0l80,75.5a8,8,0,0,1,2.6,5.9V216a8,8,0,0,1-8,8H48A8,8,0,0,1,40,216Z"/><path d="M104,224V160h48v64"/>',
   },
