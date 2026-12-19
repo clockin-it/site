@@ -2,7 +2,7 @@
 
 The **Web Admin** is the system for those who **take care of the punches** of the company. In it you register people, choose how each one punches and see who punched. To make **your own** punch, use the [clockin.it App](../app/?lang=en#sign-in).
 
-> An **HR Admin**, someone in **HR** or a **Manager** can sign in. A Manager sees only the [Time punches](#punching) screen.
+> An **HR Admin**, someone in **HR** or a **Manager** can sign in.
 
 ## How to open
 

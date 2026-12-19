@@ -2,7 +2,7 @@
 
 El **Admin Web** es el sistema de quien **cuida los marcajes** de la empresa. En él usted registra a las personas, elige cómo marca cada una y ve quién marcó. Para hacer **su propio** marcaje, use el [App clockin.it](../app/?lang=es#sign-in).
 
-> Quien es **Admin. RR. HH.**, **RR. HH.** o **Gerente** puede entrar. El Gerente ve solo la pantalla [Marcajes](#punching).
+> Quien es **Admin. RR. HH.**, **RR. HH.** o **Gerente** puede entrar.
 
 ## Cómo abrir
 
