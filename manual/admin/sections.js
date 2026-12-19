@@ -4,6 +4,12 @@
 // To publish a tab: write content/<pt|en|es>/<id>.md and set `ready` to true.
 export const SECTIONS = [
   {
+    id: 'sign-in',
+    ready: true,
+    label: { pt: 'Entrar no sistema', en: 'Signing in', es: 'Entrar al sistema' },
+    icon: '<polyline points="94 170 136 128 94 86"/><line x1="24" y1="128" x2="136" y2="128"/><path d="M136,40h56a8,8,0,0,1,8,8V208a8,8,0,0,1-8,8H136"/>',
+  },
+  {
     id: 'user-menu',
     ready: true,
     label: { pt: 'Menu do usuário', en: 'User menu', es: 'Menú del usuario' },

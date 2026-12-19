@@ -87,6 +87,6 @@ Haga clic en Cerrar Sesión cuando termine, sobre todo si **otras personas usan 
 1. Haga clic en **Cerrar Sesión**, el botón rojo.
 2. ¡Listo! Aparece la pantalla de entrada.
 
-> Para volver, entre de nuevo con su correo electrónico (o su número de empleado) y su contraseña.
+> Para volver, entre de nuevo con su correo electrónico (o su número de empleado) y su contraseña. Vea en [Entrar al sistema](#sign-in).
 
 ![El botón Cerrar Sesión, al final del menú](user-menu-logout.png)

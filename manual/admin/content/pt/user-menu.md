@@ -87,6 +87,6 @@ Clique em Sair quando terminar, principalmente se **outras pessoas usam o mesmo 
 1. Clique em **Sair**, o botão vermelho.
 2. Pronto! A tela de entrada aparece.
 
-> Para voltar, entre de novo com o seu e-mail (ou a sua matrícula) e a sua senha.
+> Para voltar, entre de novo com o seu e-mail (ou a sua matrícula) e a sua senha. Veja em [Entrar no sistema](#sign-in).
 
 ![O botão Sair, no fim do menu](user-menu-logout.png)

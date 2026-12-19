@@ -87,6 +87,6 @@ Click Logout when you finish, especially if **other people use the same computer
 1. Click **Logout**, the red button.
 2. Done! The sign-in screen appears.
 
-> To come back, sign in again with your email (or your personal ID) and your password.
+> To come back, sign in again with your email (or your personal ID) and your password. See [Signing in](#sign-in).
 
 ![The Logout button, at the end of the menu](user-menu-logout.png)
