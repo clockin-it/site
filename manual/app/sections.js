@@ -30,7 +30,7 @@ export const SECTIONS = [
   },
   {
     id: 'schedule',
-    ready: false,
+    ready: true,
     label: { pt: 'Escala', en: 'Schedule', es: 'Horario' },
     icon: '<rect x="40" y="40" width="176" height="176" rx="8"/><line x1="176" y1="24" x2="176" y2="56"/><line x1="80" y1="24" x2="80" y2="56"/><line x1="40" y1="88" x2="216" y2="88"/><line x1="88" y1="132" x2="168" y2="132"/><line x1="88" y1="172" x2="168" y2="172"/>',
   },
