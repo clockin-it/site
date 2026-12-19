@@ -42,7 +42,7 @@ export const SECTIONS = [
   },
   {
     id: 'notifications',
-    ready: false,
+    ready: true,
     label: { pt: 'Notificações', en: 'Notifications', es: 'Notificaciones' },
     icon: '<path d="M96,192a32,32,0,0,0,64,0"/><path d="M56,104a72,72,0,0,1,144,0c0,35.8,8.3,64.6,14.9,76A8,8,0,0,1,208,192H48a8,8,0,0,1-6.9-12C47.7,168.6,56,139.8,56,104Z"/>',
   },
