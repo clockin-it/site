@@ -30,7 +30,7 @@ export const SECTIONS = [
   },
   {
     id: 'multiple',
-    ready: false,
+    ready: true,
     label: { pt: 'Múltiplo', en: 'Multiple', es: 'Múltiple' },
     icon: '<rect x="64" y="48" width="160" height="128" rx="8"/><path d="M192,176v24a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V88a8,8,0,0,1,8-8H64"/><path d="M64,140l36-36a8,8,0,0,1,11,0l66,66"/>',
   },
