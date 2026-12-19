@@ -36,7 +36,7 @@ export const SECTIONS = [
   },
   {
     id: 'vacation',
-    ready: false,
+    ready: true,
     label: { pt: 'Férias', en: 'Vacation', es: 'Vacaciones' },
     icon: '<path d="M24,136a104,104,0,0,1,208,0Z"/><line x1="128" y1="136" x2="128" y2="224"/><path d="M88,136c0-60,24-96,40-104c16,8,40,44,40,104"/>',
   },
