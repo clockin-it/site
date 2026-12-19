@@ -53,7 +53,7 @@ Click the **arrow** in the corner to see all the days in [Schedule](#schedule).
 ## Do you want to see if there is something new?
 
 - **On the phone:** pull the screen down with your finger and let go. **Updated** appears.
-- **On the computer:** press **F5** on the keyboard.
+- **On the computer:** open the [Menu](#menu) and click **Sync config**.
 
 ## Is there a notice in place of the button?
 

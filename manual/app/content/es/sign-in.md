@@ -25,7 +25,7 @@ Siga los números de la figura:
 
 ![La pantalla para entrar en la computadora, con los números del 1 al 5](sign-in-form.png)
 
-![La pantalla para entrar en el celular, con los números del 1 al 4](sign-in-form-phone.png)
+![La pantalla para entrar en el celular, con los números 1, 2, 3 y 5](sign-in-form-phone.png)
 
 ## En la computadora: ¿marco Mantente conectado?
 

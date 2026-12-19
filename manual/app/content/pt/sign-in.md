@@ -25,7 +25,7 @@ Siga os números da figura:
 
 ![A tela de entrar no computador, com os números de 1 a 5](sign-in-form.png)
 
-![A tela de entrar no celular, com os números de 1 a 4](sign-in-form-phone.png)
+![A tela de entrar no celular, com os números 1, 2, 3 e 5](sign-in-form-phone.png)
 
 ## No computador: marco o Continuar conectado?
 

@@ -25,7 +25,7 @@ Follow the numbers in the picture:
 
 ![The sign-in screen on the computer, with the numbers 1 to 5](sign-in-form.png)
 
-![The sign-in screen on the phone, with the numbers 1 to 4](sign-in-form-phone.png)
+![The sign-in screen on the phone, with the numbers 1, 2, 3 and 5](sign-in-form-phone.png)
 
 ## On the computer: do I check Stay connected?
 

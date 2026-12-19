@@ -53,7 +53,7 @@ Clique na **seta** do canto para ver todos os dias em [Escala](#schedule).
 ## Quer ver se tem novidade?
 
 - **No celular:** puxe a tela para baixo com o dedo e solte. Aparece **Atualizado**.
-- **No computador:** aperte **F5** no teclado.
+- **No computador:** abra o [Menu](#menu) e clique em **Sincronizar configurações**.
 
 ## Apareceu um aviso no lugar do botão?
 

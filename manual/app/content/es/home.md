@@ -53,7 +53,7 @@ Haga clic en la **flecha** de la esquina para ver todos los días en [Horario](#
 ## ¿Quiere ver si hay algo nuevo?
 
 - **En el celular:** jale la pantalla hacia abajo con el dedo y suelte. Aparece **Actualizado**.
-- **En la computadora:** presione **F5** en el teclado.
+- **En la computadora:** abra el [Menú](#menu) y haga clic en **Sincronizar configuración**.
 
 ## ¿Apareció un aviso en lugar del botón?
 
