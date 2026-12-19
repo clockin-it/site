@@ -54,6 +54,8 @@ Toda aba explica **os dois**, sem ponta solta:
 
 - **Nunca** aparece "STAGING", "DEV", "DEBUG" nem dado real. Só dados fictícios: Ana Souza, 12345, ana.souza@empresa.com,
   empresa. Rosto é desenho, nunca a foto de alguém.
+- Quem aparece logado nos manuais do RH é sempre um **Admin. de RH** (`hrAdmin`). O que o RH ou o gestor vê de diferente
+  vai no texto.
 - **Nunca** clique em Salvar, Enviar, Gerar, Confirmar, Excluir, Baixar ou Exportar durante a captura. Toda leitura é
   respondida com dado fictício, e todo o resto é recusado. Janela de confirmação se mostra sem confirmar.
 - Tema escuro. Um jogo de imagens **por idioma**, com datas e horas no formato dele.
