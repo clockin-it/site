@@ -22,6 +22,18 @@
         </div>
     </header>
 
+    <!-- Which manual this is. It stays on top while the page scrolls. -->
+    <div class="where">
+        <div class="where-in">
+            <span class="where-icon" id="where-icon"></span>
+            <p class="where-text"><span class="where-label" data-t="here">Você está no manual</span> <strong class="where-name" id="where-name">App Admin</strong></p>
+            <a class="back" id="back" href="../">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4"/></svg>
+                <span><span data-t="back">Trocar</span> <span class="back-more" data-t="backMore">de aplicativo</span></span>
+            </a>
+        </div>
+    </div>
+
     <div class="layout">
         <!-- Before the content in the document (first on phones); the CSS puts it on the right on wide screens. -->
         <aside class="side">
@@ -36,7 +48,6 @@
         </aside>
 
         <main class="page">
-            <a class="back" id="back" href="../"><span aria-hidden="true">←</span> <span data-t="back">Escolher outro aplicativo</span></a>
             <article class="doc" id="doc" aria-live="polite" aria-busy="true"></article>
         </main>
     </div>

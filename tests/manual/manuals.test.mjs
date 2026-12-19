@@ -9,6 +9,7 @@ import { SECTIONS as ADMIN } from '../../manual/admin/sections.js';
 import { SECTIONS as APP } from '../../manual/app/sections.js';
 import { SECTIONS as APP_ADMIN } from '../../manual/app-admin/sections.js';
 import { SECTIONS as KIOSK } from '../../manual/kiosk/sections.js';
+import { APPS } from '../../manual/apps.js';
 import { LANGS, pickManualLang } from '../../manual/shared.js';
 
 // A new manual goes here too.
@@ -47,6 +48,17 @@ for (const [manual, SECTIONS] of Object.entries(MANUALS)) {
     }
   });
 }
+
+describe('the name of the manual on top of the page', () => {
+  for (const manual of Object.keys(MANUALS)) {
+    it(`${manual}: is the app of its card, in every language`, () => {
+      const script = readFileSync(new URL(`../../manual/${manual}/${manual}.js`, import.meta.url), 'utf8');
+      const app = APPS.find(({ id }) => id === script.match(/app: '([^']+)'/)?.[1]);
+      assert.equal(app?.href, `${manual}/`);
+      for (const lang of LANGS) assert.ok(app.name[lang], lang);
+    });
+  }
+});
 
 describe('manual language', () => {
   it('uses the URL first, then the browser, then English', () => {

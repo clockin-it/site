@@ -5,12 +5,15 @@
 import { marked } from '../legal/vendor/marked.esm.js';
 import DOMPurify from '../legal/vendor/purify.es.js';
 import { isMarkdownResponse } from '../legal/resolver.js';
+import { APPS, appIcon } from './apps.js';
 import { LANG_CODE, applyTexts, currentLang, saveLang, setupLanguageMenu, showLanguage } from './shared.js';
 
 const TEXTS = {
   pt: {
     choose: 'Escolha a tela',
-    back: 'Escolher outro aplicativo',
+    here: 'Você está no manual',
+    back: 'Trocar',
+    backMore: 'de aplicativo',
     soon: 'Em breve',
     soonText: 'Ainda estamos escrevendo esta parte do manual. Volte em breve!',
     error: 'Não conseguimos abrir esta página. Espere um pouco e tente de novo.',
@@ -18,7 +21,9 @@ const TEXTS = {
   },
   en: {
     choose: 'Choose a screen',
-    back: 'Choose another app',
+    here: 'You are in the manual',
+    back: 'Switch',
+    backMore: 'app',
     soon: 'Coming soon',
     soonText: 'We are still writing this part of the manual. Come back soon!',
     error: 'We could not open this page. Wait a moment and try again.',
@@ -26,7 +31,9 @@ const TEXTS = {
   },
   es: {
     choose: 'Elija la pantalla',
-    back: 'Elegir otra aplicación',
+    here: 'Usted está en el manual',
+    back: 'Cambiar',
+    backMore: 'de aplicación',
     soon: 'Próximamente',
     soonText: 'Todavía estamos escribiendo esta parte del manual. ¡Vuelva pronto!',
     error: 'No pudimos abrir esta página. Espere un momento e inténtelo de nuevo.',
@@ -36,11 +43,13 @@ const TEXTS = {
 
 /**
  * Starts the manual of one app.
+ * @param app its `id` in `apps.js`, for the name and the icon on top
  * @param sections the tabs, in order (the `SECTIONS` of its `sections.js`)
  * @param title the name of the manual in each language, for the browser tab
  * @param base the address of its folder (`import.meta.url` of its own script)
  */
-export function startManual({ sections: SECTIONS, title, base }) {
+export function startManual({ app: appId, sections: SECTIONS, title, base }) {
+  const app = APPS.find(({ id }) => id === appId);
   const BASE = new URL('./', base);
   const $ = (selector) => document.querySelector(selector);
   const doc = $('#doc');
@@ -145,6 +154,7 @@ export function startManual({ sections: SECTIONS, title, base }) {
     const section = openSection();
     applyTexts(TEXTS[lang], lang);
     document.title = `${section.label[lang]} · ${title[lang]}`;
+    $('#where-name').textContent = app.name[lang];
     $('#back').href = `../?lang=${LANG_CODE[lang]}`;
     drawTabs(section);
     showLanguage(lang);
@@ -177,6 +187,7 @@ export function startManual({ sections: SECTIONS, title, base }) {
   }
   window.addEventListener('hashchange', onAddressChange);
   window.addEventListener('popstate', onAddressChange);
+  $('#where-icon').innerHTML = appIcon(app, 28, '');
   $('#year').textContent = String(new Date().getFullYear());
   show();
 }

@@ -67,7 +67,8 @@ Toda aba explica **os dois**, sem ponta solta:
 
 - `manual/manual.js`: o motor, um só para todos os manuais. Não copie: cada manual só o chama (veja `manual/admin/admin.js`).
 - `manual/<app>/sections.js`: as abas, na ordem; `content/<pt|en|es>/<id>.md`: o texto; `images/<pt|en|es>/<id>-….png`.
-- `manual/picker.js`: os cartões da primeira página. O cartão ganha `href` com a primeira aba publicada; as que faltam aparecem
+- `manual/apps.js`: os aplicativos, com o nome e o desenho. São os cartões da primeira página e a faixa verde no topo de cada
+  manual, que diz onde a pessoa está. O cartão ganha `href` com a primeira aba publicada; as que faltam aparecem
   como "Em breve".
 - Manual novo: entra também no `MANUALS` de `tests/manual/manuals.test.mjs`.
 - O kit de captura fica fora do git, na pasta `manual-capture`, ao lado deste repositório. Leia o `FLUXO.md` dela antes de
