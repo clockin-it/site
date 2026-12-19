@@ -38,12 +38,13 @@ const APPS = [
     },
   },
   {
+    href: 'app-admin/',
     icon: '<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M10 12l1.5 1.5L14.5 10M11 19h2"/>',
     name: { pt: 'App Admin', en: 'Admin App', es: 'App Admin' },
     about: {
-      pt: 'O aplicativo de celular do RH.',
-      en: 'The phone app for HR.',
-      es: 'La aplicación de celular de RR. HH.',
+      pt: 'O aplicativo do RH e do gestor, no celular ou no computador.',
+      en: 'The app for HR and managers, on the phone or on the computer.',
+      es: 'La aplicación de RR. HH. y del gestor, en el celular o en la computadora.',
     },
   },
   {
