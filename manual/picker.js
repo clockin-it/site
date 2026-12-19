@@ -48,12 +48,13 @@ const APPS = [
     },
   },
   {
+    href: 'app/',
     icon: '<rect x="7" y="2" width="10" height="20" rx="2"/><circle cx="12" cy="10" r="2"/><path d="M9.5 15c.5-1.3 1.4-2 2.5-2s2 .7 2.5 2M11 19h2"/>',
     name: { pt: 'App clockin.it', en: 'clockin.it App', es: 'App clockin.it' },
     about: {
-      pt: 'Cada pessoa marca o ponto no próprio celular.',
-      en: 'Each person clocks in on their own phone.',
-      es: 'Cada persona marca en su propio celular.',
+      pt: 'Cada pessoa marca o próprio ponto, no celular ou no computador.',
+      en: 'Each person clocks in and out by themselves, on the phone or on the computer.',
+      es: 'Cada persona marca su entrada y su salida, en el celular o en la computadora.',
     },
   },
   {
