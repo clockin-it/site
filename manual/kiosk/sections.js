@@ -18,7 +18,7 @@ export const SECTIONS = [
   },
   {
     id: 'screen',
-    ready: false,
+    ready: true,
     label: { pt: 'Tela de espera', en: 'Waiting screen', es: 'Pantalla de espera' },
     icon: '<path d="M216,112V56a16,16,0,0,0-16-16H56A16,16,0,0,0,40,56v56"/><path d="M40,144v24a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V144"/><line x1="96" y1="216" x2="160" y2="216"/><circle cx="128" cy="112" r="20"/>',
   },
