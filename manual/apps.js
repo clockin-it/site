@@ -37,7 +37,7 @@ export const APPS = [
   {
     id: 'kiosk',
     href: 'kiosk/',
-    icon: '<rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10" r="2.5"/><path d="M8 17c.6-2 2-3 4-3s3.4 1 4 3"/>',
+    icon: '<rect x="2" y="3" width="20" height="18" rx="2"/><circle cx="12" cy="9" r="2"/><path d="M8.8 16.5c.4-2.2 1.6-3.3 3.2-3.3s2.8 1.1 3.2 3.3"/><circle cx="6.5" cy="10" r="1.3"/><path d="M4.6 16.5c.1-1.9.8-3 1.9-3"/><circle cx="17.5" cy="10" r="1.3"/><path d="M19.4 16.5c-.1-1.9-.8-3-1.9-3"/>',
     name: { pt: 'Kiosk', en: 'Kiosk', es: 'Kiosk' },
     about: {
       pt: 'Um aparelho só, onde todos marcam o ponto.',
