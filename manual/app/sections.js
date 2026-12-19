@@ -18,7 +18,7 @@ export const SECTIONS = [
   },
   {
     id: 'punching',
-    ready: false,
+    ready: true,
     label: { pt: 'Marcar o ponto', en: 'Clocking in and out', es: 'Marcar entrada y salida' },
     icon: '<circle cx="128" cy="128" r="96"/><polyline points="128 72 128 128 184 128"/>',
   },
