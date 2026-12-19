@@ -36,7 +36,7 @@ export const SECTIONS = [
   },
   {
     id: 'settings',
-    ready: false,
+    ready: true,
     label: { pt: 'Menu e configurações', en: 'Menu and settings', es: 'Menú y configuración' },
     icon: '<line x1="40" y1="128" x2="216" y2="128"/><line x1="40" y1="64" x2="216" y2="64"/><line x1="40" y1="192" x2="216" y2="192"/>',
   },
