@@ -8,10 +8,11 @@ import { existsSync, readFileSync } from 'node:fs';
 import { SECTIONS as ADMIN } from '../../manual/admin/sections.js';
 import { SECTIONS as APP } from '../../manual/app/sections.js';
 import { SECTIONS as APP_ADMIN } from '../../manual/app-admin/sections.js';
+import { SECTIONS as KIOSK } from '../../manual/kiosk/sections.js';
 import { LANGS, pickManualLang } from '../../manual/shared.js';
 
 // A new manual goes here too.
-const MANUALS = { admin: ADMIN, 'app-admin': APP_ADMIN, app: APP };
+const MANUALS = { admin: ADMIN, 'app-admin': APP_ADMIN, app: APP, kiosk: KIOSK };
 const images = (markdown) => [...markdown.matchAll(/!\[([^\]]*)\]\(([^)\s]+)/g)].map(([, alt, src]) => ({ alt, src }));
 
 for (const [manual, SECTIONS] of Object.entries(MANUALS)) {
