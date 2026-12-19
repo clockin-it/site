@@ -24,7 +24,7 @@ export const SECTIONS = [
   },
   {
     id: 'photo',
-    ready: false,
+    ready: true,
     label: { pt: 'Foto', en: 'Photo', es: 'Foto' },
     icon: '<rect x="32" y="48" width="192" height="160" rx="8"/><path d="M32,168l50.3-50.3a8,8,0,0,1,11.4,0l44.6,44.6a8,8,0,0,0,11.4,0l20.6-20.6a8,8,0,0,1,11.4,0L224,184"/><circle cx="156" cy="100" r="12" fill="currentColor" stroke="none"/>',
   },
