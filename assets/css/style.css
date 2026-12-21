@@ -672,7 +672,8 @@ p {
 	padding: 0;
 }
 
-/* TSP logo, a thin line and the ClockIn.IT logo */
+/* TSP logo, a thin line and the ClockIn.IT logo.
+   The TSP logo is hidden for now: take `hidden` off .navbar-partner to show it again. */
 .navbar-brands {
 	display: flex;
 	align-items: center;
@@ -724,7 +725,7 @@ p {
 }
 
 @media (max-width: 359px) {
-	.navbar-brands .navbar-brand img {
+	.navbar-partner:not([hidden]) + .navbar-brand img {
 		width: 130px;
 	}
 }
@@ -735,7 +736,7 @@ p {
 		height: 48px;
 	}
 
-	.navbar-area:not(.sticky) .navbar-brand img {
+	.navbar-area:not(.sticky) .navbar-partner:not([hidden]) + .navbar-brand img {
 		width: 220px;
 	}
 }
@@ -1042,6 +1043,42 @@ p {
 .sticky .navbar-nav .nav-item.active>a,
 .sticky .navbar-nav .nav-item:hover>a {
 	color: #64bb46ff;
+}
+
+/* Language menu (legal/language-menu.css): white over the green banner, in color on the white sticky bar */
+.navbar .legal-language {
+	--brand: #fff;
+	--surface: rgba(255, 255, 255, 0.15);
+	--border: rgba(255, 255, 255, 0.5);
+	margin-left: auto;
+	font-family: "Poppins", sans-serif;
+}
+
+.sticky .legal-language {
+	--brand: #64bb46;
+	--surface: #f5f8f4;
+	--border: #e1e8df;
+}
+
+.navbar .legal-language-list {
+	--border: #e1e8df;
+	--text: #1f2a24;
+	--link: #3a7d26;
+	--quote-bg: #f1f8ee;
+	z-index: 10;
+}
+
+@media (max-width: 991px) {
+	.navbar .legal-language {
+		margin-right: 12px;
+	}
+}
+
+@media (min-width: 992px) {
+	.navbar .legal-language {
+		order: 1;
+		margin-left: 0;
+	}
 }
 
 /*===== HEADER HERO =====*/
@@ -2044,7 +2081,8 @@ p {
 	width: 160px;
 }
 
-/* TSP logo in white, a thin line and the ClockIn.IT logo, as in the header */
+/* TSP logo in white, a thin line and the ClockIn.IT logo, as in the header.
+   Hidden for now, too: the `hidden` is on .footer-partner. */
 .footer-brands {
 	display: flex;
 	align-items: center;

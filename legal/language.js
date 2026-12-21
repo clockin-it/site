@@ -66,6 +66,15 @@ export function hrefOnReturn(href, storage = browserStorage()) {
   return withLang(href, saved);
 }
 
+/**
+ * For a page the browser kept as it was, with no language in its address: whether another
+ * language was saved after it was shown in `shown` (null when it used the browser's).
+ */
+export function savedSince(href, shown, storage = browserStorage()) {
+  const saved = resolveLang('', storage);
+  return !normalizeLang(new URL(href).searchParams.get('lang')) && isSiteLang(saved) && saved !== shown;
+}
+
 /** For the pages: the language of this visit, or null when the page decides (browser language). */
 export function visitLang() {
   const fixAddress = () => {
@@ -73,17 +82,20 @@ export function visitLang() {
     if (href) window.history.replaceState(window.history.state, '', href);
   };
   if (performance.getEntriesByType('navigation')[0]?.type === 'back_forward') fixAddress();
+  const lang = resolveLang(window.location.search);
   // "Back" inside the same page (a tab of the manual, a part of the tutorial).
   window.addEventListener('popstate', fixAddress);
   // "Back" to a page the browser kept as it was: it still shows the older language.
   window.addEventListener('pageshow', (event) => {
-    const href = event.persisted && hrefOnReturn(window.location.href);
+    if (!event.persisted) return;
+    const href = hrefOnReturn(window.location.href);
     if (href) window.location.replace(href);
+    else if (savedSince(window.location.href, lang)) window.location.reload();
   });
   try {
     browserStorage()?.removeItem(OLD_STORAGE_KEY);
   } catch {
     // Blocked storage: nothing to delete.
   }
-  return resolveLang(window.location.search);
+  return lang;
 }

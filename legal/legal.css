@@ -46,7 +46,8 @@ body {
     border-bottom: 1px solid var(--border);
 }
 
-/* TSP logo, a thin line and the ClockIn.IT logo; both shrink on narrow phones. */
+/* TSP logo, a thin line and the ClockIn.IT logo; both shrink on narrow phones.
+   The TSP logo is hidden for now: take `hidden` off .legal-partner to show it again, with the line and the sizes. */
 .legal-brands {
     display: flex;
     align-items: center;
@@ -62,6 +63,9 @@ body {
 
 .legal-home {
     display: block;
+}
+
+.legal-partner:not([hidden]) + .legal-home {
     padding-left: clamp(0.625rem, 2.5vw, 1rem);
     border-left: 1px solid var(--border);
 }
@@ -74,8 +78,12 @@ body {
 
 .legal-logo {
     display: block;
-    height: clamp(17px, 5.5vw, 26px);
+    height: 26px;
     width: auto;
+}
+
+.legal-partner:not([hidden]) + .legal-home .legal-logo {
+    height: clamp(17px, 5.5vw, 26px);
 }
 
 /* Main */

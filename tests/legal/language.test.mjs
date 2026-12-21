@@ -4,7 +4,7 @@ import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 
-import { STORAGE_KEY, hrefOnReturn, rememberLang, resolveLang, withLang } from '../../legal/language.js';
+import { STORAGE_KEY, hrefOnReturn, rememberLang, resolveLang, savedSince, withLang } from '../../legal/language.js';
 
 function fakeStorage(saved) {
   const data = new Map(saved ? [[STORAGE_KEY, saved]] : []);
@@ -49,6 +49,22 @@ describe('the language of the visit', () => {
     }
   });
 
+  it('"back" to an address without a language notices the one chosen since then', () => {
+    const cases = [
+      // [address, shown, saved, other language saved since then]
+      ['', 'pt-BR', 'en', true],
+      ['', null, 'en', true],
+      ['', 'en', 'en', false],
+      ['', null, undefined, false],
+      ['', 'en', '<script>', false],
+      ['?lang=es', 'es', 'en', false],
+      ['?lang=fr', 'fr', 'en', false],
+    ];
+    for (const [query, shown, saved, expected] of cases) {
+      assert.equal(savedSince(`https://clockin.it/${query}`, shown, fakeStorage(saved)), expected, `${query} ${shown} ${saved}`);
+    }
+  });
+
   it('works for the page when the browser blocks the storage', () => {
     const blocked = { getItem() { throw new Error('blocked'); }, setItem() { throw new Error('blocked'); } };
     for (const storage of [blocked, null]) {
@@ -63,7 +79,7 @@ describe('every page follows the language of the visit', () => {
   const ROOT = new URL('../../', import.meta.url);
   const read = (path) => readFileSync(new URL(path, ROOT), 'utf8');
   // `old_files` is an archive that no page links to; `legal/vendor` and `assets` are libraries.
-  const files = ['404.html', 'index.html', 'meet.html', ...['comparison', 'legal', 'manual', 'pages', 'pricing'].flatMap((folder) =>
+  const files = ['404.html', 'index.html', 'meet.html', 'assets/js/home.js', ...['comparison', 'legal', 'manual', 'pages', 'pricing'].flatMap((folder) =>
     readdirSync(new URL(folder, ROOT), { recursive: true }).map((file) => `${folder}/${file}`))]
     .filter((file) => /\.(?:html|js)$/.test(file) && !file.startsWith('legal/vendor/'));
 
