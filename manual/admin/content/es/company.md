@@ -85,8 +85,6 @@ Son los archivos que pide la ley de Brasil. El contador o el inspector puede ped
 
 En el reporte, usted puede elegir **una sola persona**. Y en **Campos**, haga clic en **Elegir** para quitar lo que no necesita.
 
-> ¿Quiere el AFD completo, desde el primer día? Deje las dos fechas **vacías**.
-
 ![La ventana de las Obligaciones legales, con los números del 1 al 4](company-legal-wide.png)
 
 ## Cómo borrar una compañía

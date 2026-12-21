@@ -85,8 +85,6 @@ São os arquivos que a lei do Brasil pede. O contador ou o fiscal pode pedir um 
 
 No relatório, você pode escolher **uma pessoa** só. E em **Campos**, clique em **Escolher** para tirar o que não precisa.
 
-> Quer o AFD inteiro, desde o primeiro dia? Deixe as duas datas **vazias**.
-
 ![A janela das Obrigações legais, com os números de 1 a 4](company-legal-wide.png)
 
 ## Como apagar uma empresa

@@ -85,8 +85,6 @@ These are the files the law of Brazil asks for. The accountant or the inspector 
 
 In the report, you can choose **just one person**. And in **Fields**, click **Choose** to take out what you don't need.
 
-> Do you want the whole AFD, from the first day? Leave both dates **empty**.
-
 ![The Legal obligations window, with the numbers 1 to 4](company-legal-wide.png)
 
 ## How to delete a company
