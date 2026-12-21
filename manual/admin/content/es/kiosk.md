@@ -90,9 +90,20 @@ Mire el **puntito** al lado del nombre, en **Colaboradores Vinculados**:
 - **Amarillo (Sin biometría facial):** falta registrar su rostro.
 - **Rojo (Bloqueado):** alguna regla no lo deja.
 
-> En los dibujos de la columna **Situación**, lo que está **tachado** es lo que falta. Pase el mouse por encima para leer el nombre.
+## La columna Situación
 
-![Las personas del Kiosk: dos puntitos verdes, uno amarillo y uno rojo](kiosk-people-wide.png)
+Cada dibujo dice una cosa sobre la persona. **Verde** quiere decir que está bien. **Rojo y tachado** es lo que falta. Pase el mouse por encima para leer el nombre. Siga los números de la figura:
+
+1. **Sincronizable:** el Kiosk recibe a la persona. Solo está verde cuando el 2, el 3, el 5 y el 6 están bien. Si está tachado (**No sincronizable**), la persona no aparece en el dispositivo.
+2. **Registro de marcaje habilitado:** la persona marca. Si está tachado (**Registro de marcaje deshabilitado por la empresa**), cámbielo en [Colaborador](#employee).
+3. **Kiosk configurado:** el **Marcaje en Kiosk** está activo para ella en la Configuración de Marcaje. Si está tachado (**Kiosk no configurado**), manda primero el [Grupo Empresarial](#holding), después el Colaborador, después el grupo.
+4. **Con biometría facial:** su rostro está registrado. Si está tachado (**Sin biometría facial**), registre el rostro en la pestaña **Face AId**, en la pantalla [Colaborador](#employee).
+5. **Activo:** la persona está activa. Si está gris, con el dibujo de prohibido (**Inactivo**), ella está inactiva, o lo está su departamento, unidad, empresa, marca o grupo empresarial.
+6. **Contrato activo:** la persona está contratada. **Amarillo** (**Registrado**): todavía no fue contratada; revise su **Contratado En**. **Rojo**: fue desvinculada o eliminada.
+
+En la figura, **Maria** solo tiene el 4 tachado: falta el rostro, y su puntito es amarillo. **Pedro** tiene el 1 y el 3 tachados: el Marcaje en Kiosk no está activo para él.
+
+![Las personas del Kiosk, con los números del 1 al 6 en los dibujos de la Situación](kiosk-people-wide.png)
 
 ## ¿La persona no puede marcar? Revise
 
