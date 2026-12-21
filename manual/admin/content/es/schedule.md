@@ -145,7 +145,7 @@ Haga clic en **Limpiar la escala** y elija:
 
 ![La pantalla para importar, con los números del 1 al 4](schedule-import-wide.png)
 
-<!-- only: system successfactors -->
+<!-- only: system -->
 
 ## ¿No puede cambiarla?
 

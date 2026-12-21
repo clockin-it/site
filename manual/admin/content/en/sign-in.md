@@ -1,6 +1,14 @@
 # Signing in
 
+<!-- only: system -->
+
 The **Web Admin** is the system for those who **take care of the punches** of the company. In it you register people, choose how each one punches and see who punched. To make **your own** punch, use the [clockin.it App](../app/?lang=en#sign-in).
+
+<!-- only: wfs successfactors -->
+
+The **Web Admin** is the system for those who **take care of the punches** of the company. In it you see the people, choose how each one punches and see who punched. To make **your own** punch, use the [clockin.it App](../app/?lang=en#sign-in).
+
+<!-- end -->
 
 ## How to open
 

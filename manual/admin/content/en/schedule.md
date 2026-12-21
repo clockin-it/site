@@ -145,7 +145,7 @@ Only use this if your company makes the schedule in **another system**. Ask the 
 
 ![The import screen, with the numbers 1 to 4](schedule-import-wide.png)
 
-<!-- only: system successfactors -->
+<!-- only: system -->
 
 ## Can't change it?
 

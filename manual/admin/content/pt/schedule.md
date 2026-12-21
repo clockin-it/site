@@ -145,7 +145,7 @@ Use só se a sua empresa faz a escala em **outro sistema**. Peça o arquivo para
 
 ![A tela de importar, com os números de 1 a 4](schedule-import-wide.png)
 
-<!-- only: system successfactors -->
+<!-- only: system -->
 
 ## Não consegue mudar?
 
