@@ -72,7 +72,7 @@ Al final de la pantalla, haga clic en **Guardar**.
 5. **Eliminar:** borra a la persona.
 6. **Generación de Justificante:** hace el comprobante de sus marcajes. Solo aparece para Brasil.
 
-> También puede aparecer el botón **Crear cuenta** o **Restablecer contraseña**. Hace una **contraseña provisional** para que usted se la entregue a la persona. La contraseña aparece **una sola vez**: cópiela antes de cerrar. Vea cómo la usa la persona en [Entrar al sistema](#sign-in).
+> También puede aparecer el botón **Crear cuenta** o **Restablecer contraseña**. Hace una **contraseña provisional** para que usted se la entregue a la persona. La contraseña aparece **una sola vez**: cópiela antes de cerrar. <!-- Vea cómo la usa la persona en [Entrar al sistema](#sign-in). -->
 
 ![La pantalla de la persona, con los números del 1 al 6](employee-view-wide.png)
 

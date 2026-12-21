@@ -72,7 +72,7 @@ Quer ver quem marcou no mês? Veja o [Relatório de Ponto](#punching-report).
 5. **Deletar:** apaga a pessoa.
 6. **Geração de Comprovante:** faz o comprovante das marcações dela. Só aparece para o Brasil.
 
-> Pode aparecer também o botão **Criar conta** ou **Resetar senha**. Ele faz uma **senha provisória** para você entregar à pessoa. A senha aparece **uma vez só**: copie antes de fechar. Veja como a pessoa usa essa senha em [Entrar no sistema](#sign-in).
+> Pode aparecer também o botão **Criar conta** ou **Resetar senha**. Ele faz uma **senha provisória** para você entregar à pessoa. A senha aparece **uma vez só**: copie antes de fechar. <!-- Veja como a pessoa usa essa senha em [Entrar no sistema](#sign-in). -->
 
 ![A tela da pessoa, com os números de 1 a 6](employee-view-wide.png)
 

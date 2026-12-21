@@ -45,6 +45,8 @@ You need to create your password. The system sends a **code** to your email.
 6. Create your password.
 7. Go back to the [Web Admin](https://admin.clockin.it/) and sign in with it.
 
+<!-- Hidden for now: the temporary password made by HR. To show it again, remove this line and the closing one.
+
 Did HR already give you a password? Then skip this part and see the next one.
 
 ## Did HR give you a password?
@@ -58,11 +60,13 @@ That password is **temporary**: it only works to sign in the first time. Sign in
 
 ![The screen to choose your password, with the numbers 1 to 4](sign-in-password.png)
 
+-->
+
 ## Forgot your password?
 
-This screen **does not have** a button for that. You change the password in the **Admin App**, and it works here too:
+This screen **does not have** a button for that. You change the password in the [Admin App](https://appadmin.clockin.it/login), and it works here too:
 
-1. In the browser, type **appadmin.clockin.it**.
+1. Click [Admin App](https://appadmin.clockin.it/login).
 2. Click **Forgot Password?**.
 3. Fill in the **Company** and the **Email or Personal ID**, and click **Continue**.
 4. Open your email and click the link, or copy the code to the page.

@@ -72,7 +72,7 @@ Do you want to see who punched this month? See the [Punching Report](#punching-r
 5. **Delete:** deletes the person.
 6. **Generation of Proof:** makes the proof of their punches. It only appears for Brazil.
 
-> You may also see the button **Create account** or **Reset password**. It makes a **temporary password** for you to give to the person. The password appears **only once**: copy it before closing. See how the person uses it in [Signing in](#sign-in).
+> You may also see the button **Create account** or **Reset password**. It makes a **temporary password** for you to give to the person. The password appears **only once**: copy it before closing. <!-- See how the person uses it in [Signing in](#sign-in). -->
 
 ![The person's screen, with the numbers 1 to 6](employee-view-wide.png)
 

@@ -45,6 +45,8 @@ Você precisa criar a sua senha. O sistema manda um **código** para o seu e-mai
 6. Crie a sua senha.
 7. Volte para o [Admin Web](https://admin.clockin.it/) e entre com ela.
 
+<!-- Hidden for now: the temporary password made by HR. To show it again, remove this line and the closing one.
+
 O RH já entregou uma senha para você? Então pule esta parte e veja a próxima.
 
 ## O RH entregou uma senha para você?
@@ -58,11 +60,13 @@ Essa senha é **provisória**: só serve para entrar a primeira vez. Entre com e
 
 ![A tela de escolher a sua senha, com os números de 1 a 4](sign-in-password.png)
 
+-->
+
 ## Esqueceu a senha?
 
-Esta tela **não tem** um botão para isso. Você troca a senha no **App Admin**, e ela vale aqui também:
+Esta tela **não tem** um botão para isso. Você troca a senha no [App Admin](https://appadmin.clockin.it/login), e ela vale aqui também:
 
-1. No navegador, digite **appadmin.clockin.it**.
+1. Clique em [App Admin](https://appadmin.clockin.it/login).
 2. Clique em **Esqueceu a senha?**.
 3. Preencha a **Empresa** e o **Email ou Matrícula**, e clique em **Continuar**.
 4. Abra o seu e-mail e clique no link, ou copie o código para a página.

@@ -45,6 +45,8 @@ Usted tiene que crear su contraseña. El sistema manda un **código** a su corre
 6. Cree su contraseña.
 7. Vuelva al [Admin Web](https://admin.clockin.it/) y entre con ella.
 
+<!-- Hidden for now: the temporary password made by HR. To show it again, remove this line and the closing one.
+
 ¿RR. HH. ya le entregó una contraseña? Entonces salte esta parte y vea la próxima.
 
 ## ¿RR. HH. le entregó una contraseña?
@@ -58,11 +60,13 @@ Esa contraseña es **provisional**: solo sirve para entrar la primera vez. Entre
 
 ![La pantalla para elegir su contraseña, con los números del 1 al 4](sign-in-password.png)
 
+-->
+
 ## ¿Olvidó la contraseña?
 
-Esta pantalla **no tiene** un botón para eso. Usted cambia la contraseña en el **App Admin**, y vale aquí también:
+Esta pantalla **no tiene** un botón para eso. Usted cambia la contraseña en el [App Admin](https://appadmin.clockin.it/login), y vale aquí también:
 
-1. En el navegador, escriba **appadmin.clockin.it**.
+1. Haga clic en [App Admin](https://appadmin.clockin.it/login).
 2. Haga clic en **¿Olvidaste tu contraseña?**.
 3. Llene la **Empresa** y el **Email o Empleado ID**, y haga clic en **Continuar**.
 4. Abra su correo y haga clic en el enlace, o copie el código en la página.
