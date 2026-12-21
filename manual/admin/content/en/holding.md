@@ -105,10 +105,6 @@ It says if the app looks at **where the person is** when they clock in. The geof
 
 In **Warn** and **Block**, the system also keeps where the person was when the punch was made.
 
-> **Warn** and **Block** need a geofence that is set, in **Geofences**. If everything there is on **Inherit**, there is no geofence to check, and the person clocks in anywhere.
-
-> On the Kiosk this option is called **Geolocation** and is only yes or no: keep the place or not.
-
 ![The Location mode options](holding-location.png)
 
 ## Geofences

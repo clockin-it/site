@@ -105,10 +105,6 @@ Diz se o aplicativo olha **onde a pessoa está** na hora de marcar o ponto. A [C
 
 Em **Avisar** e **Bloquear**, o sistema também guarda onde a pessoa estava quando o ponto foi marcado.
 
-> **Avisar** e **Bloquear** precisam de uma cerca configurada, em **Cercas Virtuais**. Se lá estiver tudo em **Herdar**, não tem cerca para conferir, e a pessoa marca em qualquer lugar.
-
-> No Kiosk a opção se chama **Geolocalização** e só tem sim ou não: guardar o lugar ou não guardar.
-
 ![As opções do Modo de localização](holding-location.png)
 
 ## Cercas Virtuais
