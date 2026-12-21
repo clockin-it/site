@@ -39,7 +39,7 @@ Não entendeu um desenho? Passe o mouse em cima dele e leia o nome.
 
 ## As cores da cerca
 
-A cerca é um círculo no mapa que mostra o lugar de trabalho. Veja mais em [Cerca Virtual](#geofence).
+A cerca é um círculo no mapa que mostra a área de marcação de ponto. Veja mais em [Cerca Virtual](#geofence).
 
 - **Verde (Dentro):** marcou dentro da cerca.
 - **Vermelha (Fora):** marcou fora da cerca. A marcação **vale**, mas confira o lugar.

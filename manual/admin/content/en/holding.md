@@ -96,12 +96,12 @@ Some options have a **pencil** instead of the check and the X. The pencil (Overr
 
 ## Location mode
 
-It says if the app looks at **where the person is** when they clock in. The geofence is the circle on the map that shows the workplace. You draw it in [Virtual Fence](#geofence).
+It says if the app looks at **where the person is** when they clock in. The geofence is the circle on the map that shows the area for clocking in and out. You draw it in [Virtual Fence](#geofence).
 
 - **Off:** the person clocks in anywhere. The system **does not know** where they were.
 - **Record the location:** the person clocks in anywhere. The system **keeps** where they were, and does not check the geofence.
 - **Warn outside the geofence:** inside the geofence, it works as usual. Outside it, the warning **Outside the allowed area** appears, and the person **chooses**: **Record anyway** or **Cancel**.
-- **Block outside the geofence:** inside the geofence, it works as usual. Outside it, the punch **is not made**. The person needs to go to the workplace.
+- **Block outside the geofence:** inside the geofence, it works as usual. Outside it, the punch **is not made**. The person needs to go to the area for clocking in and out.
 
 In **Warn** and **Block**, the system also keeps where the person was when the punch was made.
 

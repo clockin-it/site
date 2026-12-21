@@ -31,7 +31,7 @@ La lista se actualiza sola. ¿Tiene prisa? Haga clic en **Actualizar la lista**,
 ## Los dibujos: ¿qué quieren decir?
 
 - **Celular** o **tablet:** por dónde marcó la persona. El celular es su aplicación. La tablet es el [Kiosk](#kiosk).
-- **Alfiler verde (Dentro):** estaba dentro de la cerca. La **cerca** es un círculo en el mapa que muestra el lugar de trabajo.
+- **Alfiler verde (Dentro):** estaba dentro de la cerca. La **cerca** es un círculo en el mapa que muestra el área para marcar.
 - **Alfiler rojo (Fuera):** estaba fuera de la cerca. Revise el lugar.
 - **Alfiler amarillo, tachado (Sin ubicación):** el dispositivo no dijo dónde estaba.
 - **Nube tachada (Sin conexión):** el dispositivo no tenía internet. El marcaje llegó después.

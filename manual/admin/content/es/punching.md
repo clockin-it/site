@@ -39,7 +39,7 @@ Cada fila es un marcaje. El más nuevo está arriba.
 
 ## Los colores de la valla
 
-La valla es un círculo en el mapa que muestra el lugar de trabajo. Vea más en [Valla Virtual](#geofence).
+La valla es un círculo en el mapa que muestra el área para marcar. Vea más en [Valla Virtual](#geofence).
 
 - **Verde (Dentro):** marcó dentro de la valla.
 - **Roja (Fuera):** marcó fuera de la valla. El marcaje **vale**, pero revise el lugar.

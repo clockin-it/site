@@ -96,12 +96,12 @@ Algumas opções têm um **lápis** no lugar do certo e do X. O lápis (Sobrescr
 
 ## Modo de localização
 
-Diz se o aplicativo olha **onde a pessoa está** na hora de marcar o ponto. A [Cerca Virtual](#geofence) é o círculo no mapa que mostra o lugar de trabalho.
+Diz se o aplicativo olha **onde a pessoa está** na hora de marcar o ponto. A [Cerca Virtual](#geofence) é o círculo no mapa que mostra a área de marcação de ponto.
 
 - **Desligada:** a pessoa marca o ponto em qualquer lugar. O sistema **não sabe** onde ela estava.
 - **Registrar a localização:** a pessoa marca o ponto em qualquer lugar. O sistema **guarda** onde ela estava, e não confere a cerca.
 - **Avisar fora da cerca:** dentro da cerca, marca normal. Fora dela, aparece o aviso **Fora da área permitida**, e a pessoa **escolhe**: **Registrar mesmo assim** ou **Cancelar**.
-- **Bloquear fora da cerca:** dentro da cerca, marca normal. Fora dela, o ponto **não é marcado**. A pessoa precisa ir até o lugar de trabalho.
+- **Bloquear fora da cerca:** dentro da cerca, marca normal. Fora dela, o ponto **não é marcado**. A pessoa precisa ir até a área de marcação de ponto.
 
 Em **Avisar** e **Bloquear**, o sistema também guarda onde a pessoa estava quando o ponto foi marcado.
 

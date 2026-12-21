@@ -31,7 +31,7 @@ A lista se atualiza sozinha. Está com pressa? Clique em **Atualizar a lista**, 
 ## Os desenhos: o que querem dizer?
 
 - **Celular** ou **tablet:** por onde a pessoa marcou. O celular é o aplicativo dela. O tablet é o [Kiosk](#kiosk).
-- **Alfinete verde (Dentro):** ela estava dentro da cerca. A **cerca** é um círculo no mapa que mostra o lugar de trabalho.
+- **Alfinete verde (Dentro):** ela estava dentro da cerca. A **cerca** é um círculo no mapa que mostra a área de marcação de ponto.
 - **Alfinete vermelho (Fora):** ela estava fora da cerca. Confira o lugar.
 - **Alfinete amarelo, riscado (Sem localização):** o aparelho não disse onde estava.
 - **Nuvem riscada (Offline):** o aparelho estava sem internet. A marcação chegou depois.

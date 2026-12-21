@@ -96,12 +96,12 @@ Algunas opciones tienen un **lápiz** en lugar de la marca y la X. El lápiz (So
 
 ## Modo de ubicación
 
-Dice si la aplicación mira **dónde está la persona** a la hora de marcar. La cerca es el círculo en el mapa que muestra el lugar de trabajo. Usted la dibuja en [Valla Virtual](#geofence).
+Dice si la aplicación mira **dónde está la persona** a la hora de marcar. La cerca es el círculo en el mapa que muestra el área para marcar. Usted la dibuja en [Valla Virtual](#geofence).
 
 - **Desactivada:** la persona marca en cualquier lugar. El sistema **no sabe** dónde estaba.
 - **Registrar la ubicación:** la persona marca en cualquier lugar. El sistema **guarda** dónde estaba, y no revisa la cerca.
 - **Avisar fuera de la cerca:** dentro de la cerca, marca normal. Fuera de ella, aparece el aviso **Fuera del área permitida**, y la persona **elige**: **Registrar de todos modos** o **Cancelar**.
-- **Bloquear fuera de la cerca:** dentro de la cerca, marca normal. Fuera de ella, el marcaje **no se hace**. La persona tiene que ir al lugar de trabajo.
+- **Bloquear fuera de la cerca:** dentro de la cerca, marca normal. Fuera de ella, el marcaje **no se hace**. La persona tiene que ir al área para marcar.
 
 En **Avisar** y **Bloquear**, el sistema también guarda dónde estaba la persona cuando se hizo el marcaje.
 

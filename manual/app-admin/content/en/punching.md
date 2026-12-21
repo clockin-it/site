@@ -31,7 +31,7 @@ The list updates by itself. In a hurry? Click **Refresh the list**, the round ar
 ## The drawings: what do they mean?
 
 - **Phone** or **tablet:** where the person punched. The phone is their own app. The tablet is the [Kiosk](#kiosk).
-- **Green pin (Inside):** they were inside the fence. The **fence** is a circle on the map that shows the place of work.
+- **Green pin (Inside):** they were inside the fence. The **fence** is a circle on the map that shows the area for clocking in and out.
 - **Red pin (Outside):** they were outside the fence. Check the place.
 - **Yellow pin, crossed out (No location):** the device did not say where it was.
 - **Crossed out cloud (Offline):** the device had no internet. The punch arrived later.
