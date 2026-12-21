@@ -90,9 +90,20 @@ Olhe a **bolinha** ao lado do nome, em **Colaboradores Vinculados**:
 - **Amarela (Sem biometria facial):** falta cadastrar o rosto.
 - **Vermelha (Bloqueado):** alguma regra não deixa.
 
-> Nos desenhos da coluna **Situação**, o que está **riscado** é o que falta. Passe o mouse em cima para ler o nome.
+## A coluna Situação
 
-![As pessoas do Kiosk: duas bolinhas verdes, uma amarela e uma vermelha](kiosk-people-wide.png)
+Cada desenho conta uma coisa sobre a pessoa. **Verde** quer dizer que está certo. **Vermelho e riscado** é o que falta. Passe o mouse em cima para ler o nome. Siga os números da figura:
+
+1. **Sincronizável:** o Kiosk recebe a pessoa. Ele só fica verde quando o 2, o 3, o 5 e o 6 estão certos. Se está riscado (**Não sincronizável**), ela não aparece no aparelho.
+2. **Registro de ponto habilitado:** a pessoa marca o ponto. Se está riscado (**Registro de ponto desabilitado pela empresa**), mude em [Colaborador](#employee).
+3. **Kiosk configurado:** o **Ponto Kiosk** está ligado para ela na Configuração de Ponto. Se está riscado (**Kiosk não configurado**), quem manda primeiro é o [Grupo Empresarial](#holding), depois o Colaborador, depois o grupo.
+4. **Com biometria facial:** o rosto dela está cadastrado. Se está riscado (**Sem biometria facial**), cadastre o rosto na aba **Face AId**, na tela [Colaborador](#employee).
+5. **Ativo:** a pessoa está ativa. Se está cinza, com o desenho de proibido (**Inativo**), ela está inativa, ou o departamento, a unidade, a empresa, a marca ou o grupo empresarial dela está.
+6. **Contrato ativo:** a pessoa está contratada. **Amarelo** (**Cadastrado**): ela ainda não foi contratada; confira o **Admitido Em** dela. **Vermelho**: ela foi desligada ou excluída.
+
+Na figura, a **Maria** só tem o 4 riscado: falta o rosto, e a bolinha dela é amarela. O **Pedro** tem o 1 e o 3 riscados: o Ponto Kiosk não está ligado para ele.
+
+![As pessoas do Kiosk, com os números de 1 a 6 nos desenhos da Situação](kiosk-people-wide.png)
 
 ## A pessoa não consegue marcar? Confira
 
@@ -147,9 +158,16 @@ Não está configurado em nenhum lugar? Então fica **desligado**.
 
 > Na lista, **Herdar (ligado)** quer dizer: não está configurado neste Kiosk, e o que vale é "ligado", que veio de outro lugar da lista.
 
-## O Kiosk não usa cerca
+## O Kiosk não bloqueia pela cerca
 
-O Kiosk fica parado no lugar dele. Por isso, a [Cerca Virtual](#geofence) **não vale** aqui. A opção **Geolocalização** do Ponto Kiosk só diz se o sistema guarda o lugar ou não.
+O Kiosk fica parado no lugar dele. Por isso, ele **nunca bloqueia** a marcação por causa da [Cerca Virtual](#geofence). Ele também não mostra aviso de cerca para a pessoa.
+
+A opção **Geolocalização** do Ponto Kiosk diz se o aparelho manda o lugar dele junto com a marcação:
+
+- **Inativo:** o lugar não é guardado. Em [Marcação de ponto](#punching), a cerca aparece como **Não exigida**.
+- **Ativo:** o lugar é guardado, e o sistema confere a cerca **da pessoa**. Em [Marcação de ponto](#punching), a marcação aparece como **Dentro** ou **Fora**.
+
+> A Geolocalização está em **Ativo**? Escolha para essas pessoas a cerca do lugar do Kiosk. Se a cerca delas for de outro lugar, toda marcação no Kiosk aparece como **Fora**.
 
 ## Como desativar um Kiosk
 

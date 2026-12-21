@@ -115,7 +115,9 @@ Use quando o lugar fechou, mas você quer guardar a cerca.
 
 ## E no Kiosk?
 
-O [Kiosk](#kiosk) **não usa cerca**: ele já fica parado no lugar certo. A cerca vale para o ponto marcado no **celular da pessoa** e na **web**.
+O [Kiosk](#kiosk) **não bloqueia** pela cerca: ele fica parado no lugar dele. O **Modo de localização** vale só para o ponto marcado no **celular da pessoa** e na **web**.
+
+Mas a cerca ainda ajuda a conferir. Com a **Geolocalização** do Ponto Kiosk ativa, a marcação no Kiosk aparece como **Dentro** ou **Fora**. Veja como em [Kiosk](#kiosk).
 
 ## Quem marcou fora da cerca?
 

@@ -115,7 +115,9 @@ Las vallas **no se suman**. Si el Colaborador tiene la valla "Tienda Centro" y e
 
 ## ¿Y en el Kiosk?
 
-El [Kiosk](#kiosk) **no usa valla**: ya se queda quieto en el lugar correcto. La valla vale para el marcaje en el **celular de la persona** y en la **web**.
+El [Kiosk](#kiosk) **no bloquea** por la valla: se queda quieto en su lugar. El **Modo de ubicación** vale solo para el marcaje en el **celular de la persona** y en la **web**.
+
+Pero la valla todavía ayuda a revisar. Con la **Geolocalización** del Marcaje en Kiosk activa, el marcaje en el Kiosk aparece como **Dentro** o **Fuera**. Vea cómo en [Kiosk](#kiosk).
 
 ## ¿Quién marcó fuera de la valla?
 

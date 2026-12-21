@@ -115,7 +115,9 @@ Use it when the place closed, but you want to keep the fence.
 
 ## What about the Kiosk?
 
-The [Kiosk](#kiosk) **does not use fences**: it already stays in the right place. The fence counts when people clock in on **their own phone** and on the **web**.
+The [Kiosk](#kiosk) **does not block** by the fence: it stays in its place. The **Location mode** only counts when people clock in on **their own phone** and on the **web**.
+
+But the fence still helps you check. With the **Geolocation** of the Kiosk Punch active, the punch on the Kiosk shows **Inside** or **Outside**. See how in [Kiosk](#kiosk).
 
 ## Who clocked in outside the fence?
 

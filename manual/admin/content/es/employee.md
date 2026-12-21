@@ -142,20 +142,22 @@ En la lista, haga clic en el **lápiz** de la persona y siga los números de la 
 
 ![Las opciones de la Función de recursos humanos](employee-hr.png)
 
-## Registro de marcaje: ¿marca o no marca?
+## Registro de marcaje: ¿la persona marca o no?
+
+No todos necesitan marcar. El campo **Registro de marcaje** dice si **esta persona** marca:
+
+- **Habilitado:** ella marca.
+- **Deshabilitado:** ella **no marca** en ningún lugar: ni en la web, ni en el celular, ni en el Kiosk. En la aplicación, solo puede mirar.
 
 <!-- only: wfs successfactors -->
 
-El **Registro de marcaje** viene de **{provider}**. ¿Está mal? Hable con quien cuida de él.
+Este campo viene de **{provider}**. ¿Está mal? Hable con quien cuida de **{provider}**.
 
 <!-- end -->
 
-- **Habilitado:** la persona marca.
-- **Deshabilitado:** la persona **no marca en ningún lugar**.
+¿Quiere ver quién está habilitado y quién ya marcó? Vea el [Informe de Marcación](#punching-report).
 
-¿Quiere ver quién marcó en el mes? Vea el [Informe de Marcación](#punching-report).
-
-> **Deshabilitado les gana a todos.** Aunque la Configuración de Marcaje diga "sí", la persona no puede marcar.
+> **No lo confunda** con la **Configuración de Marcaje**, que dice **dónde** marca la persona: **Marcaje Web**, **Marcaje en Dispositivo Individual** o **Marcaje en Kiosk**. Solo funciona para quien está **Habilitado** aquí.
 
 ## La pantalla de la persona
 

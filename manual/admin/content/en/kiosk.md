@@ -90,9 +90,20 @@ Look at the **little dot** next to the name, in **Linked Employees**:
 - **Yellow (No facial biometrics):** their face is not registered yet.
 - **Red (Blocked):** some rule does not let them.
 
-> In the drawings of the **Situation** column, what is **crossed out** is what is missing. Put the mouse over it to read its name.
+## The Situation column
 
-![The people of the Kiosk: two green dots, one yellow and one red](kiosk-people-wide.png)
+Each drawing tells one thing about the person. **Green** means it is right. **Red and crossed out** is what is missing. Put the mouse over it to read its name. Follow the numbers in the picture:
+
+1. **Syncable:** the Kiosk gets the person. It is only green when 2, 3, 5 and 6 are right. If it is crossed out (**Not syncable**), the person does not appear on the device.
+2. **Punch-in enabled:** the person clocks in. If it is crossed out (**Punch-in disabled by the company**), change it in [Employee](#employee).
+3. **Kiosk configured:** the **Kiosk Punch** is on for them in the Punching Config. If it is crossed out (**Kiosk not configured**), the [Holding](#holding) decides first, then the Employee, then the group.
+4. **Has facial biometrics:** their face is registered. If it is crossed out (**No facial biometrics**), register the face in the **Face AId** tab, on the [Employee](#employee) screen.
+5. **Active:** the person is active. If it is gray, with the "not allowed" drawing (**Inactive**), the person is inactive, or their department, unit, company, brand or holding is.
+6. **Active contract:** the person is hired. **Yellow** (**Registered**): they are not hired yet; check their **Hired At**. **Red**: they were dismissed or deleted.
+
+In the picture, **Maria** only has 4 crossed out: her face is missing, and her dot is yellow. **Pedro** has 1 and 3 crossed out: the Kiosk Punch is not on for him.
+
+![The people of the Kiosk, with the numbers 1 to 6 on the Situation drawings](kiosk-people-wide.png)
 
 ## Someone can't clock in? Check this
 
@@ -147,9 +158,16 @@ Is it not set anywhere? Then it stays **off**.
 
 > In the list, **Inherit (on)** means: it is not set in this Kiosk, and what counts is "on", which came from another place in the list.
 
-## The Kiosk does not use fences
+## The Kiosk does not block by the fence
 
-The Kiosk stays in its place. That is why the [Virtual Fence](#geofence) **does not count** here. The **Geolocation** option of the Kiosk Punch only says if the system keeps the place or not.
+The Kiosk stays in its place. That is why it **never blocks** a punch because of the [Virtual Fence](#geofence). It also does not show a fence warning to the person.
+
+The **Geolocation** option of the Kiosk Punch says if the device sends its place with the punch:
+
+- **Inactive:** the place is not kept. In [Time punches](#punching), the fence shows **Not required**.
+- **Active:** the place is kept, and the system checks the fence **of the person**. In [Time punches](#punching), the punch shows **Inside** or **Outside**.
+
+> Is Geolocation set to **Active**? Choose for these people the fence of the Kiosk's place. If their fence is somewhere else, every punch on the Kiosk shows **Outside**.
 
 ## How to deactivate a Kiosk
 
