@@ -20,7 +20,7 @@ Abriu sem querer? Clique no **X**, ao lado da bolinha, e ele fecha. É igual no 
 4. **Informações do dispositivo:** os dados deste aparelho. Só servem quando o suporte do clockin.it pede.
 5. **Configurações:** as cores, o idioma, os avisos e o som.
 6. **Sobre:** fala do aplicativo e da versão dele.
-7. **Sair:** sai da sua conta neste aparelho. A conta **não** é apagada.
+7. **Sair:** desloga a sua conta neste aparelho. A conta **não** é apagada.
 
 ![O menu aberto, com os números de 1 a 7](menu-open.png)
 

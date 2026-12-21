@@ -18,7 +18,7 @@ Este menu mostra **quem é você** no sistema. Nele você também escolhe o idio
 2. **Perfil:** mostra mais ou menos botões no menu da esquerda.
 3. **Idioma:** muda a língua do sistema.
 4. **Tema:** deixa a tela clara ou escura.
-5. **Sair:** sai da sua conta neste computador. A conta **não** é apagada.
+5. **Sair:** desloga a sua conta neste computador. A conta **não** é apagada.
 
 ![O menu do usuário aberto, com um número em cada parte](user-menu-all.png)
 
