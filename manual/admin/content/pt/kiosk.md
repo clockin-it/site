@@ -147,9 +147,16 @@ Não está configurado em nenhum lugar? Então fica **desligado**.
 
 > Na lista, **Herdar (ligado)** quer dizer: não está configurado neste Kiosk, e o que vale é "ligado", que veio de outro lugar da lista.
 
-## O Kiosk não usa cerca
+## O Kiosk não bloqueia pela cerca
 
-O Kiosk fica parado no lugar dele. Por isso, a [Cerca Virtual](#geofence) **não vale** aqui. A opção **Geolocalização** do Ponto Kiosk só diz se o sistema guarda o lugar ou não.
+O Kiosk fica parado no lugar dele. Por isso, ele **nunca bloqueia** a marcação por causa da [Cerca Virtual](#geofence). Ele também não mostra aviso de cerca para a pessoa.
+
+A opção **Geolocalização** do Ponto Kiosk diz se o aparelho manda o lugar dele junto com a marcação:
+
+- **Inativo:** o lugar não é guardado. Em [Marcação de ponto](#punching), a cerca aparece como **Não exigida**.
+- **Ativo:** o lugar é guardado, e o sistema confere a cerca **da pessoa**. Em [Marcação de ponto](#punching), a marcação aparece como **Dentro** ou **Fora**.
+
+> A Geolocalização está em **Ativo**? Escolha para essas pessoas a cerca do lugar do Kiosk. Se a cerca delas for de outro lugar, toda marcação no Kiosk aparece como **Fora**.
 
 ## Como desativar um Kiosk
 

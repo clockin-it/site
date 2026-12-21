@@ -147,9 +147,16 @@ Is it not set anywhere? Then it stays **off**.
 
 > In the list, **Inherit (on)** means: it is not set in this Kiosk, and what counts is "on", which came from another place in the list.
 
-## The Kiosk does not use fences
+## The Kiosk does not block by the fence
 
-The Kiosk stays in its place. That is why the [Virtual Fence](#geofence) **does not count** here. The **Geolocation** option of the Kiosk Punch only says if the system keeps the place or not.
+The Kiosk stays in its place. That is why it **never blocks** a punch because of the [Virtual Fence](#geofence). It also does not show a fence warning to the person.
+
+The **Geolocation** option of the Kiosk Punch says if the device sends its place with the punch:
+
+- **Inactive:** the place is not kept. In [Time punches](#punching), the fence shows **Not required**.
+- **Active:** the place is kept, and the system checks the fence **of the person**. In [Time punches](#punching), the punch shows **Inside** or **Outside**.
+
+> Is Geolocation set to **Active**? Choose for these people the fence of the Kiosk's place. If their fence is somewhere else, every punch on the Kiosk shows **Outside**.
 
 ## How to deactivate a Kiosk
 

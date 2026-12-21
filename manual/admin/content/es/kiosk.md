@@ -147,9 +147,16 @@ Vale la configuración que está **más arriba** en esta lista:
 
 > En la lista, **Heredar (activado)** quiere decir: no está configurado en este Kiosk, y lo que vale es "activado", que vino de otro lugar de la lista.
 
-## El Kiosk no usa valla
+## El Kiosk no bloquea por la valla
 
-El Kiosk se queda quieto en su lugar. Por eso, la [Valla Virtual](#geofence) **no vale** aquí. La opción **Geolocalización** del Marcaje en Kiosk solo dice si el sistema guarda el lugar o no.
+El Kiosk se queda quieto en su lugar. Por eso, **nunca bloquea** el marcaje por la [Valla Virtual](#geofence). Tampoco muestra aviso de valla a la persona.
+
+La opción **Geolocalización** del Marcaje en Kiosk dice si el dispositivo envía su lugar junto con el marcaje:
+
+- **Inactivo:** el lugar no se guarda. En [Marcajes](#punching), la valla aparece como **No requerida**.
+- **Activo:** el lugar se guarda, y el sistema revisa la valla **de la persona**. En [Marcajes](#punching), el marcaje aparece como **Dentro** o **Fuera**.
+
+> ¿La Geolocalización está en **Activo**? Elija para esas personas la valla del lugar del Kiosk. Si su valla es de otro lugar, todo marcaje en el Kiosk aparece como **Fuera**.
 
 ## Cómo desactivar un Kiosk
 
