@@ -29,7 +29,7 @@ At the bottom, you can also choose the **language** and the **colors** of the sc
 2. Wait a little. The list appears below.
 3. Click the name of your company.
 
-Did you choose the wrong one? Click the **X** and choose again.
+Did you choose the wrong one? Put the mouse over the field, click the **X** and choose again.
 
 ![The list of companies, below the Company field](sign-in-company.png)
 
@@ -92,7 +92,7 @@ Done, you are in! See what is on the screen:
 - **Too many attempts:** wait a minute and try again.
 - **The server is unavailable right now:** it is not your password. Wait a little and try again.
 - **Your session has expired:** a long time has passed. Just sign in again.
-- **The Company field does not appear:** the company is already chosen. Do you want another one? Click the **three little dots**, in the bottom corner, and then **Change company**.
+- **The company is already chosen, and you want another one:** put the mouse over the **Company** field and click the **X**. Then choose yours.
 
 ## Did you use someone else's computer?
 

@@ -29,7 +29,7 @@ Abajo, usted también elige el **idioma** y los **colores** de la pantalla.
 2. Espere un poquito. La lista aparece abajo.
 3. Haga clic en el nombre de su empresa.
 
-¿Eligió la equivocada? Haga clic en la **X** y elija de nuevo.
+¿Eligió la equivocada? Pase el mouse por el campo, haga clic en la **X** y elija de nuevo.
 
 ![La lista de empresas, debajo del campo Empresa](sign-in-company.png)
 
@@ -92,7 +92,7 @@ El código vale por **30 minutos**. ¿El correo no llegó? Mire también en la c
 - **Demasiados intentos:** espere un minuto e intente de nuevo.
 - **El servidor no está disponible en este momento:** no es su contraseña. Espere un poco e intente de nuevo.
 - **Tu sesión ha expirado:** pasó mucho tiempo. Solo tiene que entrar de nuevo.
-- **El campo Empresa no aparece:** la empresa ya está elegida. ¿Quiere otra? Haga clic en los **tres puntitos**, en la esquina de abajo, y en **Cambiar empresa**.
+- **La empresa ya viene elegida, y usted quiere otra:** pase el mouse por el campo **Empresa** y haga clic en la **X**. Después, elija la suya.
 
 ## ¿Usó la computadora de otra persona?
 

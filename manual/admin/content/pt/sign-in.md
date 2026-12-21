@@ -29,7 +29,7 @@ Embaixo, você também escolhe o **idioma** e as **cores** da tela.
 2. Espere um pouquinho. A lista aparece embaixo.
 3. Clique no nome da sua empresa.
 
-Escolheu a errada? Clique no **X** e escolha de novo.
+Escolheu a errada? Passe o mouse no campo, clique no **X** e escolha de novo.
 
 ![A lista de empresas, embaixo do campo Empresa](sign-in-company.png)
 
@@ -92,7 +92,7 @@ Pronto, você entrou! Veja o que tem na tela:
 - **Muitas tentativas:** espere um minuto e tente de novo.
 - **O servidor está indisponível no momento:** não é a sua senha. Espere um pouco e tente de novo.
 - **Sua sessão expirou:** passou muito tempo. É só entrar de novo.
-- **O campo Empresa não aparece:** a empresa já está escolhida. Quer outra? Clique nos **três pontinhos**, no canto de baixo, e em **Trocar empresa**.
+- **A empresa já vem escolhida, e você quer outra:** passe o mouse no campo **Empresa** e clique no **X**. Depois, escolha a sua.
 
 ## Usou o computador de outra pessoa?
 
