@@ -26,7 +26,7 @@ The Company is **who hires the people**. It is inside a [Brand](#brand).
 
 Click **Create** and follow the numbers in the picture. The fields with **\*** are required.
 
-1. **Localization:** **BRA** is Brazil. **GLB** is any other country. This field didn't appear? Go to the next one.
+1. **Localization:** **BRA** is Brazil. **GLB** is any other country. This field didn't appear? Your company only uses one localization. Go to the next one.
 2. **Brand Code:** the brand of the company. Don't have one yet? Create it first in [Brand](#brand).
 3. **Company Code** and **Name:** a short code, like "downtown", and the name everyone knows.
 4. **Legal Name:** the name on the official papers of the company.

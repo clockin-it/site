@@ -26,7 +26,7 @@ La Compañía es **quien contrata a las personas**. Está dentro de una [Marca](
 
 Haga clic en **Crear** y siga los números de la figura. Los campos con **\*** son obligatorios.
 
-1. **Localización:** **BRA** es Brasil. **GLB** es cualquier otro país. ¿Este campo no apareció? Vaya al siguiente.
+1. **Localización:** **BRA** es Brasil. **GLB** es cualquier otro país. ¿Este campo no apareció? Su empresa solo usa una localización. Vaya al siguiente.
 2. **Código de Marca:** la marca de la compañía. ¿Todavía no tiene? Créela primero en [Marca](#brand).
 3. **Código de Compañía** y **Nombre:** un código corto, como "tienda-centro", y el nombre que todos conocen.
 4. **Nombre Legal:** el nombre que está en los papeles de la compañía, la razón social.
