@@ -51,6 +51,18 @@ Toda aba explica **os dois**, sem ponta solta:
 - Se o papel muda o que aparece (o **gestor** vê menos que o RH), diga na aba em que muda.
 - A aba só é publicada (`ready: true`) com os dois lados prontos.
 
+### Empresa com integração (WFS ou SuccessFactors)
+
+O Admin Web tem **três versões do mesmo texto**: só o sistema (`system`, a padrão), WFS (`wfs`) e SuccessFactors
+(`successfactors`). A holding do link (`?holding=<código>`, guardada no navegador) escolhe a versão.
+
+- **Um arquivo só por aba.** Só o que muda vai entre marcas, cada uma sozinha na linha: `<!-- only: wfs successfactors -->` …
+  `<!-- end -->`. Uma marca nova fecha a anterior. O que está fora vale para todos. `{provider}` vira o nome da integração.
+- Empresa nova com integração: **uma linha** no `HOLDINGS` de `manual/integrations.js`. Quem não está lá vê a versão padrão.
+- As imagens de uma versão levam o nome dela: `company-wfs-edit-wide.png`.
+- Mudou uma frase dentro de uma marca? Confira se as outras versões precisam da mesma mudança.
+- Nunca escreva o nome do cliente no texto nem na imagem: só "WFS" e "SuccessFactors".
+
 ## As imagens
 
 - **Nunca** aparece "STAGING", "DEV", "DEBUG" nem dado real. Só dados fictícios: Ana Souza, 12345, ana.souza@empresa.com,
