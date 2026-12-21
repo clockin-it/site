@@ -81,13 +81,14 @@
         const target = legacyRedirectTarget(location.pathname, location.search, location.hash);
         if (target) location.replace(target);
     </script>
-    <script>
+    <script type="module">
+        import { resolveLang } from '/legal/language.js';
         (function () {
             var texts = {
                 pt: ['Página não encontrada', 'A página que você procura não existe ou mudou de endereço.', 'Ir para a página inicial', 'pt-BR'],
                 es: ['Página no encontrada', 'La página que busca no existe o cambió de dirección.', 'Ir a la página de inicio', 'es']
             };
-            var lang = ((navigator.languages && navigator.languages[0]) || navigator.language || 'en').slice(0, 2).toLowerCase();
+            var lang = (resolveLang(location.search) || (navigator.languages && navigator.languages[0]) || navigator.language || 'en').slice(0, 2).toLowerCase();
             var t = texts[lang];
             if (!t) return;
             document.getElementById('title').textContent = t[0];

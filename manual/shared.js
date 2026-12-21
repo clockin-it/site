@@ -1,4 +1,5 @@
 // Language handling shared by the manual pages.
+import { rememberLang, resolveLang } from '../legal/language.js';
 import { languageMenu } from '../legal/language-menu.js';
 import { baseLang, pickLang } from '../legal/resolver.js';
 
@@ -7,18 +8,19 @@ const LABEL = { pt: 'Idioma', en: 'Language', es: 'Idioma' };
 /** The codes used in `<html lang>` and in the `lang` URL parameter, as in the legal pages. */
 export const LANG_CODE = { pt: 'pt-BR', en: 'en', es: 'es' };
 
-/** Same rule as the legal pages: the `lang` URL parameter, else the browser language; English when there is no manual in it. */
+/** Same rule as the legal pages: the language of the visit (`lang` URL parameter, else the saved one), else the browser language; English when there is no manual in it. */
 export function pickManualLang(param, browserLangs = []) {
   const lang = baseLang(pickLang(param, browserLangs));
   return LANGS.includes(lang) ? lang : 'en';
 }
 
 export function currentLang() {
-  return pickManualLang(new URLSearchParams(window.location.search).get('lang'), navigator.languages ?? [navigator.language]);
+  return pickManualLang(resolveLang(window.location.search), navigator.languages ?? [navigator.language]);
 }
 
-/** Writes the language in the URL, keeping the open tab, so the link can be shared. */
+/** Saves the language for the next pages and writes it in the URL, keeping the open tab, so the link can be shared. */
 export function saveLang(lang) {
+  rememberLang(LANG_CODE[lang]);
   const url = new URL(window.location.href);
   url.searchParams.set('lang', LANG_CODE[lang]);
   window.history.replaceState(null, '', url);

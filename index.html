@@ -1174,10 +1174,12 @@
     <!--====== Main js ======-->
     <script src="assets/js/main.js"></script>
 
-    <!-- Remembers the ?holding= of the link that brought the visitor, for the manual and the legal documents. -->
+    <!-- Remembers the ?holding= and the ?lang= of the link that brought the visitor, for the manual and the legal documents. -->
     <script type="module">
         import { resolveHolding } from './legal/holding.js';
+        import { resolveLang } from './legal/language.js';
         resolveHolding(window.location.search);
+        resolveLang(window.location.search);
     </script>
 
 </body>

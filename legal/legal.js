@@ -3,6 +3,7 @@
 import { marked } from './vendor/marked.esm.js';
 import DOMPurify from './vendor/purify.es.js';
 import { currentHolding } from './holding.js';
+import { rememberLang, resolveLang } from './language.js';
 import { LANGUAGE_OPTIONS, languageMenu } from './language-menu.js';
 import {
   FALLBACK_LANG,
@@ -37,9 +38,8 @@ const UI = {
 
 const LEGAL_BASE_URL = new URL('./', import.meta.url);
 const doc = document.documentElement.dataset.doc;
-const params = new URLSearchParams(window.location.search);
 const holding = currentHolding();
-let lang = pickLang(params.get('lang'), navigator.languages?.length ? navigator.languages : [navigator.language]);
+let lang = pickLang(resolveLang(window.location.search), navigator.languages?.length ? navigator.languages : [navigator.language]);
 let loadSequence = 0;
 
 const $ = (selector) => document.querySelector(selector);
@@ -73,15 +73,16 @@ function showError(error) {
   content.removeAttribute('aria-busy');
 }
 
-// Links between the legal pages keep holding and language; other relative
-// links and images are relative to the markdown file's folder.
-function fixLinks(root, markdownUrl, shownLang) {
+// Links between the legal pages keep holding and language (the one asked for, not
+// the one of a fallback document: the next page saves it); other relative links
+// and images are relative to the markdown file's folder.
+function fixLinks(root, markdownUrl) {
   for (const anchor of root.querySelectorAll('a[href]')) {
     const href = anchor.getAttribute('href');
     const target = documentFromHref(href);
     if (target) {
       const hash = href.includes('#') ? href.slice(href.indexOf('#')) : '';
-      anchor.setAttribute('href', `${target}.html${buildQuery({ holding, lang: shownLang })}${hash}`);
+      anchor.setAttribute('href', `${target}.html${buildQuery({ holding, lang })}${hash}`);
       continue;
     }
     if (href.startsWith('#') || /^(?:mailto|tel):/i.test(href)) continue;
@@ -102,7 +103,7 @@ function showDocument(result) {
   const html = DOMPurify.sanitize(marked.parse(result.markdown, { gfm: true }));
   const article = document.createElement('div');
   article.innerHTML = html;
-  fixLinks(article, result.url, result.lang);
+  fixLinks(article, result.url);
   for (const table of article.querySelectorAll('table')) {
     const wrapper = Object.assign(document.createElement('div'), { className: 'legal-table' });
     table.replaceWith(wrapper);
@@ -137,6 +138,7 @@ async function load() {
 $('#legal-year').textContent = String(new Date().getFullYear());
 languageMenu.setup((code) => {
   lang = normalizeLang(code) ?? FALLBACK_LANG;
+  rememberLang(lang);
   const url = `${window.location.pathname}${buildQuery({ holding, lang })}${window.location.hash}`;
   window.history.replaceState(null, '', url);
   load();
