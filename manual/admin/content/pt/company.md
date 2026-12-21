@@ -1,6 +1,6 @@
 # Empresa
 
-A Empresa é **quem contrata as pessoas**. No Brasil, cada uma tem o seu **CNPJ**. Ela fica dentro de uma [Marca](#brand).
+A Empresa é **quem contrata as pessoas**. Ela fica dentro de uma [Marca](#brand).
 
 > Quem é **Admin. de RH** pode criar, mudar e apagar. Quem é **RH** só pode olhar. Não achou o botão? Troque o Perfil para **Completo** no [Menu do usuário](#user-menu).
 

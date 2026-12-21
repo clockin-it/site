@@ -1,6 +1,6 @@
 # Company
 
-The Company is **who hires the people**. In Brazil, each one has its own **CNPJ**. It is inside a [Brand](#brand).
+The Company is **who hires the people**. It is inside a [Brand](#brand).
 
 > An **HR Admin** can create, change and delete. Someone in **HR** can only look. Can't find the button? Change the Profile to **Full** in the [User menu](#user-menu).
 

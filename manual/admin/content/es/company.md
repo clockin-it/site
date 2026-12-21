@@ -1,6 +1,6 @@
 # Compañía
 
-La Compañía es **quien contrata a las personas**. En Brasil, cada una tiene su **CNPJ**. Está dentro de una [Marca](#brand).
+La Compañía es **quien contrata a las personas**. Está dentro de una [Marca](#brand).
 
 > Quien es **Admin. RR. HH.** puede crear, cambiar y borrar. Quien es **RR. HH.** solo puede mirar. ¿No encontró el botón? Cambie el Perfil a **Completo** en el [Menú del usuario](#user-menu).
 
