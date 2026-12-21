@@ -10,6 +10,8 @@ import { SECTIONS as APP } from '../../manual/app/sections.js';
 import { SECTIONS as APP_ADMIN } from '../../manual/app-admin/sections.js';
 import { SECTIONS as KIOSK } from '../../manual/kiosk/sections.js';
 import { APPS } from '../../manual/apps.js';
+import { DEFAULT_INTEGRATION, HOLDINGS, INTEGRATIONS, integrationOf, markdownFor } from '../../manual/integrations.js';
+import { normalizeHolding } from '../../legal/resolver.js';
 import { LANGS, pickManualLang } from '../../manual/shared.js';
 
 // A new manual goes here too.
@@ -28,9 +30,9 @@ for (const [manual, SECTIONS] of Object.entries(MANUALS)) {
 
     for (const { id } of SECTIONS.filter((section) => section.ready)) {
       it(`${id}: every image exists and is described, in every language`, () => {
-        for (const lang of LANGS) {
-          const found = images(read(lang, id));
-          assert.ok(found.length > 0, `${lang}: no images`);
+        for (const integration of Object.keys(INTEGRATIONS)) for (const lang of LANGS) {
+          const found = images(markdownFor(read(lang, id), integration));
+          assert.ok(found.length > 0, `${lang} ${integration}: no images`);
           for (const { alt, src } of found) {
             assert.ok(alt.trim(), `${lang}/${src}: no description`);
             assert.ok(existsSync(new URL(`images/${lang}/${src}`, ROOT)), `${lang}/${src}: missing file`);
@@ -39,11 +41,11 @@ for (const [manual, SECTIONS] of Object.entries(MANUALS)) {
       });
 
       it(`${id}: the languages have the same parts and the same images`, () => {
-        const shape = (lang) => {
-          const markdown = read(lang, id);
+        const shape = (lang, integration) => {
+          const markdown = markdownFor(read(lang, id), integration);
           return { parts: markdown.match(/^## /gm)?.length, steps: markdown.match(/^\d+\. /gm)?.length, images: images(markdown).map((i) => i.src) };
         };
-        for (const lang of LANGS) assert.deepEqual(shape(lang), shape('pt'), lang);
+        for (const integration of Object.keys(INTEGRATIONS)) for (const lang of LANGS) assert.deepEqual(shape(lang, integration), shape('pt', integration), `${lang} ${integration}`);
       });
     }
   });
@@ -70,6 +72,31 @@ describe('links between the tabs of the admin manual', () => {
       }
     });
   }
+});
+
+describe('integrations of the manual', () => {
+  it('every holding is a valid slug and has a known integration; any other uses the standard manual', () => {
+    for (const [holding, integration] of Object.entries(HOLDINGS)) {
+      assert.equal(normalizeHolding(holding), holding);
+      assert.ok(Object.hasOwn(INTEGRATIONS, integration) && integration !== DEFAULT_INTEGRATION, `${holding}: ${integration}`);
+      assert.equal(integrationOf(holding), integration);
+    }
+    for (const holding of [null, undefined, '', 'acme', 'constructor']) assert.equal(integrationOf(holding), 'system', String(holding));
+  });
+
+  const TEXT = 'All\n\n<!-- only: system -->\nTyped\n\n<!-- only: wfs successfactors -->\nFrom {provider}\n\n<!-- only: wfs -->\nW\n<!-- end -->\n\nEnd';
+  it('keeps the parts of the integration and what is for everyone', () => {
+    assert.equal(markdownFor(TEXT, 'system'), 'All\n\nTyped\n\nEnd');
+    assert.equal(markdownFor(TEXT, 'wfs'), 'All\n\nFrom WFS\n\nW\n\nEnd');
+    assert.equal(markdownFor(TEXT, 'successfactors'), 'All\n\nFrom SuccessFactors\n\nEnd');
+  });
+
+  it('refuses a wrong mark', () => {
+    for (const text of ['<!-- only: sap -->\nx\n<!-- end -->', '<!-- only: wfs -->\nx', '<!-- end -->', '<!--only: wfs-->\nx', 'x {provider}']) {
+      assert.throws(() => markdownFor(text, 'system'), Error, text);
+    }
+    assert.equal(markdownFor('a <!-- another comment --> b', 'system'), 'a <!-- another comment --> b');
+  });
 });
 
 describe('manual language', () => {
