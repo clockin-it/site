@@ -1,0 +1,117 @@
+# Employee
+
+An employee is **each person** who works at the company. On this screen you register people, change their details and choose how each one clocks in.
+
+> An **HR Admin** can register, change and delete. Someone in **HR** in Brazil can only look. Outside Brazil, they also change the human resources function and the Punching, with the **Edit Configuration** button in the list.
+
+## How to open it
+
+1. In the menu on the left, click **Register**.
+2. Click **Employee**.
+3. Done! The list of people is open.
+
+![The Employee button, in the menu on the left](employee-open.png)
+
+## The list of people
+
+1. **Name:** type here to look for someone.
+2. **Create:** registers a new person.
+3. **Pencil:** changes the person's details.
+4. **Eye:** only shows the details, without changing anything.
+5. **Trash can:** deletes the person.
+
+> Above the list there is the **Face AId** tab. It shows the registered faces, for people who clock in with their face.
+
+![The list of people, with the numbers 1 to 5](employee-list-wide.png)
+
+## How to register a person
+
+Click **Create** and fill in the fields. The ones with **\*** are required. Follow the numbers in the picture:
+
+1. **Photo:** a photo of the person's face. It is not required.
+2. **Name** and **Email** of the person.
+3. **Personal Id:** their number at the company. Next to it is the **Position**, the job they do.
+4. **National Identification:** it is the **CPF**. It only appears in Brazil.
+5. **Human resources function:** says if the person takes care of HR in the system.
+6. **Hired At:** the day they started. **Dismissed At** is the last day of work; leave it empty.
+7. **Company**, [Organizational Unit](#organizational-unit) and [Department](#department): where they work. Choose **in this order**.
+8. **Manager:** who their boss is.
+9. **Punching:** says if they clock in.
+
+At the end of the screen, click **Save**.
+
+> **Check** the Personal Id and the National Identification carefully: after saving, you can't change them.
+
+![The screen to register a person, with the numbers 1 to 9](employee-create-wide.png)
+
+## Human resources function
+
+- **None:** the person does not take care of HR. This is normal for almost everyone.
+- **Human Resources:** sees the people and changes some things.
+- **Human Resources Administrator:** registers, changes and deletes.
+
+> **Be careful!** Only choose Administrator for people who take care of the system.
+
+![The Human resources function options](employee-hr.png)
+
+## Punching: do they clock in or not?
+
+- **Enabled:** the person clocks in.
+- **Disabled:** the person **does not clock in anywhere**.
+
+Do you want to see who punched this month? See the [Punching Report](#punching-report).
+
+> **Disabled beats everything.** Even if the Punching Config says "yes", the person can't clock in.
+
+## The person's screen
+
+1. **Data:** who they are and where they work.
+2. **Punching:** how they clock in.
+3. [Schedule](#schedule): the days and hours they work.
+4. **Edit:** changes the details.
+5. **Delete:** deletes the person.
+6. **Generation of Proof:** makes the proof of their punches. It only appears for Brazil.
+
+> You may also see the button **Create account** or **Reset password**. It makes a **temporary password** for you to give to the person. The password appears **only once**: copy it before closing. <!-- See how the person uses it in [Signing in](#sign-in). -->
+
+![The person's screen, with the numbers 1 to 6](employee-view-wide.png)
+
+## Punching Config just for this person
+
+Use it when **one person** needs a rule that is different from the others.
+
+1. Open the person and click **Punching**.
+2. Click **Edit**.
+3. Choose the **arrow**, the **check**, the **X** or the **pencil** for each option.
+4. Click **Save**.
+
+> The options are the same as in the Holding, except the Fraud report of the Kiosk. See what each one does in [Holding](#holding).
+
+![The person's Punching Config](employee-punch-wide.png)
+
+## Who is the boss?
+
+The setting **higher up** in this list counts:
+
+<ol class="ladder">
+<li><span><strong><a href="#holding">Holding.</a></strong> <strong>It rules everything.</strong> What is set there applies to everyone.</span></li>
+<li><span><strong>Employee</strong> (this screen). Applies only to this person, and <strong>beats the group</strong>.</span></li>
+<li><span><strong><a href="#employees-group">Employees Group.</a></strong> It is used for what is not set in the two above.</span></li>
+</ol>
+
+Example: John's group does **not** clock in on the web, but John needs to.
+
+| Holding | Employee (John) | Employees Group | Can John do it? |
+| --- | --- | --- | --- |
+| ↓ Inherit | **✓ Active** | ✕ Inactive | **Yes.** John beats the group. |
+| **✕ Inactive** | ✓ Active | ✕ Inactive | **No.** The Holding rules everything. |
+
+> Changed it here and nothing happened? Check two things: is the person's **Punching** Enabled? In the **Holding**, is this option on the **blue arrow**?
+
+## When the person leaves the company
+
+1. Click **Edit**.
+2. In **Dismissed At**, put the last day of work.
+3. Click **Save**.
+
+> **Don't delete** people who left: this way the history is kept. The system does not even let you delete someone who already has records, such as the ones in [Time punches](#punching).

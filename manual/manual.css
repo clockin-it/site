@@ -1,0 +1,650 @@
+/* User manual: the app picker and the manual pages. Same colors as /legal/. */
+:root {
+    --brand: #64bb46;
+    --link: #3a7d26;
+    --text: #1f2a24;
+    --muted: #5d6b63;
+    --bg: #ffffff;
+    --surface: #f5f8f4;
+    --border: #e1e8df;
+    --selected: #e6f4e0;
+    --quote-bg: #f1f8ee;
+    --shot-bg: #0c0c0c;
+    color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg);
+    color: var(--text);
+    font: 400 1.125rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+a {
+    color: var(--link);
+}
+
+:focus-visible {
+    outline: 3px solid var(--brand);
+    outline-offset: 2px;
+    border-radius: 6px;
+}
+
+/* Header and footer */
+.top {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.75rem max(1.25rem, calc((100% - 1200px) / 2));
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+}
+
+.top-home img {
+    display: block;
+    height: 26px;
+    width: auto;
+}
+
+.bottom {
+    margin-top: auto;
+    padding: 1.5rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.9375rem;
+    text-align: center;
+}
+
+h1 {
+    margin: 0 0 0.5rem;
+    font-size: clamp(1.9rem, 4vw, 2.6rem);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+}
+
+/* App picker */
+.picker {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3.5rem 1.25rem 4rem;
+    text-align: center;
+}
+
+.picker-intro {
+    margin: 0 0 2.5rem;
+    color: var(--muted);
+    font-size: 1.25rem;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    height: 100%;
+    padding: 2rem 1.25rem 1.5rem;
+    border: 2px solid var(--border);
+    border-radius: 20px;
+    color: var(--text);
+    text-decoration: none;
+}
+
+a.card:hover {
+    border-color: var(--brand);
+    background: var(--surface);
+}
+
+.card-icon {
+    color: var(--link);
+}
+
+.card-name {
+    font-size: 1.375rem;
+}
+
+.card-about {
+    margin-bottom: 1rem;
+    color: var(--muted);
+}
+
+.card-action {
+    margin-top: auto;
+    padding: 0.6rem 1.4rem;
+    border-radius: 999px;
+    background: var(--link);
+    color: #fff;
+    font-weight: 700;
+}
+
+.card-soon {
+    background: var(--surface);
+    border-style: dashed;
+}
+
+.card-soon .card-icon {
+    color: var(--muted);
+}
+
+.card-soon .card-action {
+    background: transparent;
+    color: var(--muted);
+}
+
+/* Which manual this is: it takes the place of the header on top while the page scrolls */
+.top:has(+ .where) {
+    position: relative;
+    padding-inline: max(1.25rem, calc((100% - 1160px) / 2));
+}
+
+.where {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    padding: 0 max(1.25rem, calc((100% - 1160px) / 2));
+    background: var(--selected);
+    border-bottom: 1px solid #cfe6c5;
+}
+
+.where-in {
+    display: flex;
+    align-items: center;
+    gap: 0.875rem;
+    min-height: 4.25rem;
+}
+
+.where-icon {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 12px;
+    background: var(--link);
+    color: #fff;
+}
+
+.where-text {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.where-label {
+    display: block;
+    color: #4b5a50;
+    font-size: 0.875rem;
+}
+
+.where-name {
+    display: block;
+    font-size: 1.375rem;
+    letter-spacing: -0.01em;
+}
+
+.back {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2.75rem;
+    padding: 0.4rem 1.1rem;
+    border: 2px solid var(--link);
+    border-radius: 999px;
+    background: #fff;
+    color: var(--link);
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+}
+
+.back:hover {
+    background: var(--link);
+    color: #fff;
+}
+
+.back:focus-visible {
+    border-radius: 999px;
+}
+
+/* Manual: content on the left, tabs on the right */
+.layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 310px;
+    gap: 3rem;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+}
+
+.side {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.page {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.side-toggle {
+    display: none;
+}
+
+.tabs {
+    position: sticky;
+    top: 5.5rem;
+    max-height: calc(100vh - 6.5rem);
+    overflow-y: auto;
+    padding: 1rem;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: var(--surface);
+}
+
+.tabs-title {
+    margin: 0 0 0.5rem;
+    padding: 0 0.75rem;
+    font-size: 1rem;
+}
+
+.tabs ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.tab {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 10px;
+    color: var(--text);
+    font-size: 1rem;
+    line-height: 1.3;
+    text-decoration: none;
+}
+
+.tab svg {
+    flex: none;
+}
+
+.tab:hover {
+    background: #fff;
+}
+
+.tab[aria-current="page"] {
+    background: var(--link);
+    color: #fff;
+    font-weight: 700;
+}
+
+.tab-name {
+    flex: 1;
+}
+
+.tab-soon {
+    color: var(--muted);
+    font-size: 0.8125rem;
+    white-space: nowrap;
+}
+
+.tab[aria-current="page"] .tab-soon {
+    color: #fff;
+    font-weight: 400;
+}
+
+/* The manual text */
+.doc h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.5rem;
+    line-height: 1.25;
+}
+
+.doc p {
+    margin: 0 0 1rem;
+}
+
+.doc ol,
+.doc ul {
+    margin: 0 0 1rem;
+    padding-left: 1.75rem;
+}
+
+.doc li {
+    margin-bottom: 0.6rem;
+}
+
+.doc li::marker {
+    color: var(--link);
+    font-weight: 700;
+}
+
+.doc blockquote {
+    margin: 1rem 0 0;
+    padding: 0.9rem 1.1rem;
+    border-radius: 12px;
+    background: var(--selected);
+}
+
+.doc blockquote > :last-child {
+    margin-bottom: 0;
+}
+
+.block {
+    padding: 2rem 0;
+    border-top: 1px solid var(--border);
+}
+
+.block-intro {
+    padding-top: 0;
+    border-top: 0;
+}
+
+.block-with-shot {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
+    gap: 2rem;
+    align-items: start;
+}
+
+.block-shots {
+    display: grid;
+    gap: 1rem;
+}
+
+/* A picture of a whole screen: full width, under the text. */
+.block-wide .block-shots {
+    margin-top: 1.25rem;
+}
+
+/* A phone beside a picture of the computer: never wider than a phone. */
+.block-wide .shot:has(img[src$='-phone.png']) {
+    width: 100%;
+    max-width: 360px;
+    justify-self: center;
+}
+
+/* Who wins: the first step is the strongest. */
+.doc .ladder {
+    margin: 1.5rem 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: step;
+}
+
+.ladder li {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 0 0 0.6rem;
+    padding: 1rem 1.25rem;
+    border: 2px solid var(--border);
+    border-radius: 14px;
+    counter-increment: step;
+}
+
+.ladder li::before {
+    content: counter(step);
+    flex: none;
+    width: 2.5rem;
+    border-radius: 50%;
+    background: var(--link);
+    color: #fff;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 2.5rem;
+    text-align: center;
+}
+
+.ladder li:nth-child(2) {
+    margin-left: 1.5rem;
+}
+
+.ladder li:nth-child(3) {
+    margin-left: 3rem;
+}
+
+.ladder li:nth-child(4) {
+    margin-left: 4.5rem;
+}
+
+.ladder li:first-child {
+    border-color: var(--link);
+    background: var(--selected);
+}
+
+/* A longer order, without the steps to the right. */
+.ladder-flat li,
+.ladder-flat li:nth-child(n) {
+    margin-left: 0;
+    padding: 0.5rem 1rem;
+}
+
+.ladder-flat li::before {
+    width: 2rem;
+    font-size: 1rem;
+    line-height: 2rem;
+}
+
+.table {
+    margin: 1rem 0;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+}
+
+.table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th,
+.table td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+}
+
+.table th {
+    background: var(--surface);
+}
+
+.table tr:last-child td {
+    border-bottom: 0;
+}
+
+/* Two pictures to compare: side by side, under the text. */
+.block-with-shots .block-shots {
+    max-width: 960px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    align-items: start;
+    margin-top: 1.25rem;
+}
+
+.shot figcaption {
+    padding-top: 0.6rem;
+    color: #fff;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.shot {
+    margin: 0;
+    padding: 0.75rem;
+    border-radius: 18px;
+    background: var(--shot-bg);
+}
+
+.shot img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.shot a {
+    display: block;
+    cursor: zoom-in;
+}
+
+.doc-soon {
+    color: var(--muted);
+    font-size: 1.25rem;
+}
+
+.retry {
+    padding: 0.6rem 1.4rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--link);
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+@media (max-width: 960px) {
+    .layout {
+        display: block;
+        padding-top: 1rem;
+    }
+
+    .side {
+        margin-bottom: 1.5rem;
+    }
+
+    .side-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        padding: 0.9rem 1.1rem;
+        border: 2px solid var(--link);
+        border-radius: 14px;
+        background: #fff;
+        color: var(--link);
+        font: inherit;
+        font-weight: 700;
+        cursor: pointer;
+    }
+
+    .side-toggle[aria-expanded="true"] svg {
+        transform: rotate(180deg);
+    }
+
+    .side-toggle[aria-expanded="false"] + .tabs {
+        display: none;
+    }
+
+    .tabs {
+        position: static;
+        max-height: none;
+        margin-top: 0.5rem;
+    }
+
+    .tabs-title {
+        display: none;
+    }
+}
+
+@media (max-width: 720px) {
+    .where-in {
+        gap: 0.75rem;
+        min-height: 3.75rem;
+    }
+
+    .where-label {
+        font-size: 0.8125rem;
+    }
+
+    .where-name {
+        font-size: 1.1875rem;
+    }
+
+    .back {
+        padding: 0.4rem 0.9rem;
+    }
+
+    /* Only read aloud: the button has no room for it. */
+    .back-more {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+
+    .block-with-shot {
+        display: block;
+    }
+
+    .block-shots {
+        margin-top: 1.25rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .back svg {
+        display: none;
+    }
+
+    .where-name {
+        font-size: 1.0625rem;
+    }
+}
+
+@media print {
+    .top,
+    .side,
+    .back,
+    .bottom {
+        display: none;
+    }
+
+    .where {
+        position: static;
+    }
+
+    .layout {
+        display: block;
+    }
+
+    .block {
+        break-inside: avoid;
+    }
+}
