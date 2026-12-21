@@ -142,20 +142,22 @@ In the list, click the person's **pencil** and follow the numbers in the picture
 
 ![The Human resources function options](employee-hr.png)
 
-## Punching: do they clock in or not?
+## Punching: does the person clock in or not?
+
+Not everyone needs to clock in. The **Punching** field says if **this person** does:
+
+- **Enabled:** they clock in.
+- **Disabled:** they **don't clock in** anywhere: not on the web, not on the phone, not on the Kiosk. In the app, they can only look.
 
 <!-- only: wfs successfactors -->
 
-The **Punching** field comes from **{provider}**. Is it wrong? Talk to the people who take care of it.
+This field comes from **{provider}**. Is it wrong? Talk to the people who take care of **{provider}**.
 
 <!-- end -->
 
-- **Enabled:** the person clocks in.
-- **Disabled:** the person **does not clock in anywhere**.
+Do you want to see who is enabled and who has already clocked in? See the [Punching Report](#punching-report).
 
-Do you want to see who punched this month? See the [Punching Report](#punching-report).
-
-> **Disabled beats everything.** Even if the Punching Config says "yes", the person can't clock in.
+> **Don't mix it up** with the **Punching Config**, which says **where** the person clocks in: **Punch Web**, **Punch Single Collector** or **Kiosk Punch**. It only works for people who are **Enabled** here.
 
 ## The person's screen
 

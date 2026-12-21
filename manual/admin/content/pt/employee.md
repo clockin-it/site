@@ -142,20 +142,22 @@ Na lista, clique no **lápis** da pessoa e siga os números da figura:
 
 ![As opções da Função de recursos humanos](employee-hr.png)
 
-## Registro de ponto: marca ou não marca?
+## Registro de ponto: a pessoa marca ou não?
+
+Nem todo mundo precisa marcar o ponto. O campo **Registro de ponto** diz se **esta pessoa** marca:
+
+- **Habilitado:** ela marca o ponto.
+- **Desabilitado:** ela **não marca** em lugar nenhum: nem na web, nem no celular, nem no Kiosk. No aplicativo, ela só pode olhar.
 
 <!-- only: wfs successfactors -->
 
-O **Registro de ponto** vem do **{provider}**. Está errado? Fale com quem cuida dele.
+Este campo vem do **{provider}**. Está errado? Fale com quem cuida do **{provider}**.
 
 <!-- end -->
 
-- **Habilitado:** a pessoa marca o ponto.
-- **Desabilitado:** a pessoa **não marca o ponto em lugar nenhum**.
+Quer ver quem está habilitado e quem já marcou? Veja o [Relatório de Ponto](#punching-report).
 
-Quer ver quem marcou no mês? Veja o [Relatório de Ponto](#punching-report).
-
-> **Desabilitado ganha de tudo.** Mesmo que a Configuração de Ponto diga "sim", a pessoa não consegue marcar.
+> **Não confunda** com a **Configuração de Ponto**, que diz **onde** a pessoa marca: **Ponto Web**, **Ponto Coletor Individual** ou **Ponto Kiosk**. Ela só funciona para quem está **Habilitado** aqui.
 
 ## A tela da pessoa
 
