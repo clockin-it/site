@@ -3,7 +3,7 @@
 import { marked } from './vendor/marked.esm.js';
 import DOMPurify from './vendor/purify.es.js';
 import { currentHolding } from './holding.js';
-import { rememberLang, resolveLang } from './language.js';
+import { rememberLang, visitLang } from './language.js';
 import { LANGUAGE_OPTIONS, languageMenu } from './language-menu.js';
 import {
   FALLBACK_LANG,
@@ -39,7 +39,7 @@ const UI = {
 const LEGAL_BASE_URL = new URL('./', import.meta.url);
 const doc = document.documentElement.dataset.doc;
 const holding = currentHolding();
-let lang = pickLang(resolveLang(window.location.search), navigator.languages?.length ? navigator.languages : [navigator.language]);
+let lang = pickLang(visitLang(), navigator.languages?.length ? navigator.languages : [navigator.language]);
 let loadSequence = 0;
 
 const $ = (selector) => document.querySelector(selector);

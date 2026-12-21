@@ -1,3 +1,5 @@
+import { currentLang, saveLang } from '../../manual/shared.js';
+
 const translations = {
     pt: {
         // Hero Section
@@ -375,15 +377,11 @@ const translations = {
     }
 };
 
-// Language Management
-
-
-// Language Management
-let currentLanguage = localStorage.getItem('clockinit_lang') || 'pt';
+// Language Management: the same rule as the manual and the legal documents (legal/language.js)
+let currentLanguage = currentLang();
 
 function setLanguage(lang) {
     currentLanguage = lang;
-    localStorage.setItem('clockinit_lang', lang);
     updatePageContent();
     updateLanguageButtons();
     document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
@@ -532,6 +530,7 @@ window.scrollToAccordions = scrollToAccordions;
 
 // Function to change language via select
 function changeLanguage(lang) {
+    saveLang(lang);
     setLanguage(lang);
 }
 
@@ -586,13 +585,3 @@ document.addEventListener('DOMContentLoaded', () => {
     //     });
     // }
 });
-
-// Export for testing (optional)
-if (typeof module !== 'undefined' && module.exports) {
-    module.exports = {
-        translations,
-        setLanguage,
-        toggleAccordion,
-        scrollToAccordions
-    };
-}

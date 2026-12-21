@@ -1,5 +1,5 @@
 // Language handling shared by the manual pages.
-import { rememberLang, resolveLang } from '../legal/language.js';
+import { rememberLang, visitLang, withLang } from '../legal/language.js';
 import { languageMenu } from '../legal/language-menu.js';
 import { baseLang, pickLang } from '../legal/resolver.js';
 
@@ -15,15 +15,13 @@ export function pickManualLang(param, browserLangs = []) {
 }
 
 export function currentLang() {
-  return pickManualLang(resolveLang(window.location.search), navigator.languages ?? [navigator.language]);
+  return pickManualLang(visitLang(), navigator.languages ?? [navigator.language]);
 }
 
 /** Saves the language for the next pages and writes it in the URL, keeping the open tab, so the link can be shared. */
 export function saveLang(lang) {
   rememberLang(LANG_CODE[lang]);
-  const url = new URL(window.location.href);
-  url.searchParams.set('lang', LANG_CODE[lang]);
-  window.history.replaceState(null, '', url);
+  window.history.replaceState(null, '', withLang(window.location.href, LANG_CODE[lang]));
 }
 
 /** The same language menu as the legal pages. `onChange` receives 'pt', 'en' or 'es'. */
