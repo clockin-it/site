@@ -92,7 +92,7 @@ El código vale por **30 minutos**. ¿El correo no llegó? Mire también en la c
 - **Demasiados intentos:** espere un minuto e intente de nuevo.
 - **El servidor no está disponible en este momento:** no es su contraseña. Espere un poco e intente de nuevo.
 - **Tu sesión ha expirado:** pasó mucho tiempo. Solo tiene que entrar de nuevo.
-- **La empresa ya viene elegida, y usted quiere otra:** pase el mouse por el campo **Empresa** y haga clic en la **X**. Después, elija la suya.
+- **La empresa ya está elegida, y usted quiere otra:** pase el mouse por el campo **Empresa** y haga clic en la **X**. Después, elija la suya.
 
 ## ¿Usó la computadora de otra persona?
 

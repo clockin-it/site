@@ -92,7 +92,7 @@ Pronto, você entrou! Veja o que tem na tela:
 - **Muitas tentativas:** espere um minuto e tente de novo.
 - **O servidor está indisponível no momento:** não é a sua senha. Espere um pouco e tente de novo.
 - **Sua sessão expirou:** passou muito tempo. É só entrar de novo.
-- **A empresa já vem escolhida, e você quer outra:** passe o mouse no campo **Empresa** e clique no **X**. Depois, escolha a sua.
+- **A empresa já está escolhida, e você quer outra:** passe o mouse no campo **Empresa** e clique no **X**. Depois, escolha a sua.
 
 ## Usou o computador de outra pessoa?
 
