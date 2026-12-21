@@ -57,9 +57,28 @@ a {
     border-bottom: 1px solid var(--border);
 }
 
+/* TSP logo, a thin line and the ClockIn.IT logo, as in /legal/; both shrink on narrow phones. */
+.top-brands {
+    display: flex;
+    align-items: center;
+    gap: clamp(0.625rem, 2.5vw, 1rem);
+    min-width: 0;
+}
+
+.top-partner img {
+    display: block;
+    height: clamp(24px, 8vw, 38px);
+    width: auto;
+}
+
+.top-home {
+    padding-left: clamp(0.625rem, 2.5vw, 1rem);
+    border-left: 1px solid var(--border);
+}
+
 .top-home img {
     display: block;
-    height: 26px;
+    height: clamp(17px, 5.5vw, 26px);
     width: auto;
 }
 
