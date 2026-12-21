@@ -1,6 +1,6 @@
 # Unidade Organizacional
 
-A Unidade Organizacional é uma **parte da empresa**, como "Vendas" ou "Estoque". Ela fica dentro de uma [Empresa](#company), e os [departamentos](#department) ficam dentro dela.
+A Unidade Organizacional é uma **parte da empresa**, como "Vendas" ou "Estoque". Ela fica dentro de uma [Empresa](#company), e os departamentos ficam dentro dela. Veja em [Departamento](#department).
 
 > Quem é **Admin. de RH** pode mudar. Quem é **RH** só pode olhar. Não achou o botão? Troque o Perfil para **Completo** no [Menu do usuário](#user-menu).
 
@@ -80,7 +80,7 @@ Só o **suporte do clockin.it** apaga uma unidade. Por isso, você não vê a li
 2. Anote a **empresa** dela.
 3. Fale com o suporte do clockin.it.
 
-> O sistema **não deixa** apagar uma unidade que tem [departamentos](#department). Nesse caso, mude o Status para **Inativo**.
+> O sistema **não deixa** apagar uma unidade que tem departamentos. Nesse caso, mude o Status para **Inativo**. Veja em [Departamento](#department).
 
 ## Regra de ponto para a unidade inteira
 

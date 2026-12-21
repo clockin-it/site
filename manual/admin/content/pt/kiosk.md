@@ -140,7 +140,7 @@ Vale a configuração que está **mais em cima** nesta lista:
 <li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> <strong>Manda em tudo.</strong> O que está configurado lá vale para todos os Kiosks.</span></li>
 <li><span><strong>Kiosk</strong> (esta tela). É usado se não está configurado no Grupo Empresarial.</span></li>
 <li><span><strong>Grupos ligados ao Kiosk.</strong> Se forem vários, vale o relatório <strong>mais completo</strong>.</span></li>
-<li><span>O grupo <strong><a href="#employees-group">Todo Grupo Empresarial.</a></strong> É o mais fraco.</span></li>
+<li><span>O grupo <strong>Todo Grupo Empresarial</strong>, da tela <strong><a href="#employees-group">Grupo de Colaboradores.</a></strong> É o mais fraco.</span></li>
 </ol>
 
 Não está configurado em nenhum lugar? Então fica **desligado**.
@@ -159,6 +159,6 @@ Use quando o aparelho quebrou, sumiu ou não vai mais ser usado.
 2. Clique em **Desativar**.
 3. Leia o aviso e clique em **Desativar** de novo.
 
-> **Cuidado!** Não dá para ativar de novo. Para usar o aparelho outra vez, **crie um Kiosk novo**. As [marcações](#punching) já feitas **não** são apagadas.
+> **Cuidado!** Não dá para ativar de novo. Para usar o aparelho outra vez, **crie um Kiosk novo**. As marcações já feitas **não** são apagadas: elas continuam em [Marcação de ponto](#punching).
 
 ![A janela que pergunta se você quer desativar o Kiosk](kiosk-off.png)

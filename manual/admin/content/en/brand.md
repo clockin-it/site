@@ -85,7 +85,7 @@ Only **clockin.it support** changes a brand. That is why you don't see the penci
 1. In the list, click the brand's **trash can**.
 2. The system asks if you are sure. Click **Confirm**.
 
-> The system **does not let you** delete a brand that has [companies](#company).
+> The system **does not let you** delete a brand that has companies. See [Company](#company).
 
 ![The window that asks if you want to delete the brand](brand-delete.png)
 

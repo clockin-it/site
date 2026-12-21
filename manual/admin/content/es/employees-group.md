@@ -39,7 +39,7 @@ Haga clic en **Crear** y siga los números de la figura:
 
 - **Colaboradores:** las personas que usted elija, una por una.
 - **Gerentes:** las personas que **tienen ese gerente**. El propio gerente no entra.
-- [Departamentos](#department), [Unidades Organizacionales](#organizational-unit), **Empresas** o **Marcas:** todos los que trabajan ahí.
+- **Departamentos**, **Unidades Organizacionales**, **Empresas** o **Marcas:** todos los que trabajan ahí. Vea en [Departamento](#department), [Unidad Organizacional](#organizational-unit), [Compañía](#company) y [Marca](#brand).
 - **Todo Grupo Empresarial:** todas las personas. No necesita elegir nada más.
 - **Múltiple:** mezcla varios tipos en el mismo grupo.
 

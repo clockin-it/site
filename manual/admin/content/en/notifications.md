@@ -23,7 +23,7 @@ Follow the numbers in the picture:
 
 1. **Employees' app:** check it. The lists appear below.
 2. **The whole holding:** turn it on to send to **everybody**. The lists go away.
-3. **Lists:** choose by [brand](#brand), [company](#company), [unit](#organizational-unit), [department](#department), [employee](#employee) or [group](#employees-group).
+3. **Lists:** choose by [Brand](#brand), [Company](#company), [Organizational Unit](#organizational-unit), [Department](#department), [Employee](#employee) or [Employees Group](#employees-group).
 4. **Managers:** choose a manager to tell that manager's **team**.
 
 ![Who gets the message, with the numbers 1 to 4](notifications-who-wide.png)

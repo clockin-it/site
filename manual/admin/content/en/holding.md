@@ -1,6 +1,6 @@
 # Holding
 
-The Holding is the **biggest box**. Inside it are the [brands](#brand), the [companies](#company) and the [employees](#employee). On this screen you see its details and choose **the strongest punching rules in the system**.
+The Holding is the **biggest box**. Inside it are the brands, the companies and the employees. See [Brand](#brand), [Company](#company) and [Employee](#employee). On this screen you see its details and choose **the strongest punching rules in the system**.
 
 > Only an **HR Admin** uses this screen. You are one and can't find the button? Change the Profile to **Full** in the [User menu](#user-menu).
 
@@ -96,7 +96,7 @@ Some options have a **pencil** instead of the check and the X. The pencil (Overr
 
 ## Location mode
 
-It says if the app looks at **where the person is** when they clock in. The [geofence](#geofence) is the circle on the map that shows the workplace.
+It says if the app looks at **where the person is** when they clock in. The geofence is the circle on the map that shows the workplace. You draw it in [Virtual Fence](#geofence).
 
 - **Off:** the person clocks in anywhere. The system **does not know** where they were.
 - **Record the location:** the person clocks in anywhere. The system **keeps** where they were, and does not check the geofence.
@@ -113,7 +113,7 @@ In **Warn** and **Block**, the system also keeps where the person was when the p
 
 ## Geofences
 
-A [geofence](#geofence) is a **circle on the map**: inside it, people can clock in. It only works when the Location mode is **Warn** or **Block outside the geofence**.
+A geofence is a **circle on the map**: inside it, people can clock in. You draw it in [Virtual Fence](#geofence). It only works when the Location mode is **Warn** or **Block outside the geofence**.
 
 - **Inherit:** it is not set here. The geofences of the Employee or of the group count.
 - **No geofence:** no place is allowed.

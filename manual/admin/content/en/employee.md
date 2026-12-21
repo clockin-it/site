@@ -114,4 +114,4 @@ Example: John's group does **not** clock in on the web, but John needs to.
 2. In **Dismissed At**, put the last day of work.
 3. Click **Save**.
 
-> **Don't delete** people who left: this way the history is kept. The system does not even let you delete someone who already has records, such as [punches](#punching).
+> **Don't delete** people who left: this way the history is kept. The system does not even let you delete someone who already has records, such as the ones in [Time punches](#punching).

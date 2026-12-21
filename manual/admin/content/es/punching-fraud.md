@@ -59,7 +59,7 @@ Baje la pantalla para ver:
 
 1. **Rostro:** una **Prueba de vida** baja quiere decir que parece una foto, y no una persona. La **Nota del rostro** dice cuánto se parece al colaborador.
 2. **Foto:** lo que vio la cámara. En la figura, alguien mostró un celular.
-3. **Ubicación:** el punto **rojo** es donde estaba el dispositivo. El círculo **blanco** es la [valla](#geofence) de la persona.
+3. **Ubicación:** el punto **rojo** es donde estaba el dispositivo. El círculo **blanco** es la [Valla Virtual](#geofence) de la persona.
 
 En el **Fraude GPS**, no hay Rostro ni Foto: solo el mapa.
 

@@ -140,7 +140,7 @@ Vale la configuración que está **más arriba** en esta lista:
 <li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> <strong>Manda en todo.</strong> Lo que está configurado allí vale para todos los Kiosks.</span></li>
 <li><span><strong>Kiosk</strong> (esta pantalla). Se usa si no está configurado en el Grupo Empresarial.</span></li>
 <li><span><strong>Grupos vinculados al Kiosk.</strong> Si son varios, vale el informe <strong>más completo</strong>.</span></li>
-<li><span>El grupo <strong><a href="#employees-group">Todo Grupo Empresarial.</a></strong> Es el más débil.</span></li>
+<li><span>El grupo <strong>Todo Grupo Empresarial</strong>, de la pantalla <strong><a href="#employees-group">Grupo de Colaboradores.</a></strong> Es el más débil.</span></li>
 </ol>
 
 ¿No está configurado en ningún lugar? Entonces queda **desactivado**.
@@ -159,6 +159,6 @@ El Kiosk se queda quieto en su lugar. Por eso, la [Valla Virtual](#geofence) **n
 2. Haga clic en **Desactivar**.
 3. Lea el aviso y haga clic en **Desactivar** otra vez.
 
-> **¡Cuidado!** No se puede activar de nuevo. Para usar el dispositivo otra vez, **cree un Kiosk nuevo**. Los [marcajes](#punching) ya hechos **no** se borran.
+> **¡Cuidado!** No se puede activar de nuevo. Para usar el dispositivo otra vez, **cree un Kiosk nuevo**. Los marcajes ya hechos **no** se borran: siguen en [Marcajes](#punching).
 
 ![La ventana que pregunta si quiere desactivar el Kiosk](kiosk-off.png)

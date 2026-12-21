@@ -37,7 +37,8 @@ Nesta ordem, pulando o que não existe na tela:
 6. `## … não funciona? Confira`, com os motivos reais.
 7. "Quem manda?" em escada, quando houver herança.
 
-Links para as outras abas com `[Nome](#id)`, na ida e na volta. Tabela: no máximo 2 colunas (corta no celular).
+Links para as outras abas com `[Nome](#id)`, na ida e na volta, com o nome **inteiro**, igual ao da lista de telas
+("Cerca Virtual", e não "cerca"). Tabela: no máximo 2 colunas (corta no celular).
 
 ### Aplicativo que existe no celular e no navegador
 

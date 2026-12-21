@@ -85,7 +85,7 @@ Solo el **soporte de clockin.it** cambia una marca. Por eso, usted no ve el láp
 1. En la lista, haga clic en el **basurero** de la marca.
 2. El sistema pregunta si está seguro. Haga clic en **Confirmar**.
 
-> El sistema **no deja** borrar una marca que tiene [compañías](#company).
+> El sistema **no deja** borrar una marca que tiene compañías. Vea en [Compañía](#company).
 
 ![La ventana que pregunta si quiere borrar la marca](brand-delete.png)
 

@@ -1,6 +1,6 @@
 # Grupo Empresarial
 
-O Grupo Empresarial é a **caixa maior**. Dentro dele ficam as [marcas](#brand), as [empresas](#company) e os [colaboradores](#employee). Nesta tela você vê os dados dele e escolhe **as regras de ponto mais fortes do sistema**.
+O Grupo Empresarial é a **caixa maior**. Dentro dele ficam as marcas, as empresas e os colaboradores. Veja em [Marca](#brand), [Empresa](#company) e [Colaborador](#employee). Nesta tela você vê os dados dele e escolhe **as regras de ponto mais fortes do sistema**.
 
 > Só quem é **Admin. de RH** usa esta tela. Você é e não achou o botão? Troque o Perfil para **Completo** no [Menu do usuário](#user-menu).
 
@@ -96,7 +96,7 @@ Algumas opções têm um **lápis** no lugar do certo e do X. O lápis (Sobrescr
 
 ## Modo de localização
 
-Diz se o aplicativo olha **onde a pessoa está** na hora de marcar o ponto. A [cerca](#geofence) é o círculo no mapa que mostra o lugar de trabalho.
+Diz se o aplicativo olha **onde a pessoa está** na hora de marcar o ponto. A [Cerca Virtual](#geofence) é o círculo no mapa que mostra o lugar de trabalho.
 
 - **Desligada:** a pessoa marca o ponto em qualquer lugar. O sistema **não sabe** onde ela estava.
 - **Registrar a localização:** a pessoa marca o ponto em qualquer lugar. O sistema **guarda** onde ela estava, e não confere a cerca.
@@ -113,7 +113,7 @@ Em **Avisar** e **Bloquear**, o sistema também guarda onde a pessoa estava quan
 
 ## Cercas Virtuais
 
-A [cerca](#geofence) é um **círculo no mapa**: dentro dele, pode marcar o ponto. Ela só funciona com o Modo de localização em **Avisar** ou **Bloquear fora da cerca**.
+A [Cerca Virtual](#geofence) é um **círculo no mapa**: dentro dele, pode marcar o ponto. Ela só funciona com o Modo de localização em **Avisar** ou **Bloquear fora da cerca**.
 
 - **Herdar:** não está configurado aqui. Valem as cercas do Colaborador ou do grupo.
 - **Nenhuma cerca:** nenhum lugar é permitido.

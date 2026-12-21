@@ -140,7 +140,7 @@ The setting **higher up** in this list counts:
 <li><span><strong><a href="#holding">Holding.</a></strong> <strong>It rules everything.</strong> What is set there applies to all the Kiosks.</span></li>
 <li><span><strong>Kiosk</strong> (this screen). It is used if it is not set in the Holding.</span></li>
 <li><span><strong>Groups linked to the Kiosk.</strong> If there are several, the <strong>most complete</strong> report counts.</span></li>
-<li><span>The group <strong><a href="#employees-group">All Business Groups.</a></strong> It is the weakest.</span></li>
+<li><span>The group <strong>All Business Groups</strong>, of the screen <strong><a href="#employees-group">Employees Group.</a></strong> It is the weakest.</span></li>
 </ol>
 
 Is it not set anywhere? Then it stays **off**.
@@ -159,6 +159,6 @@ Use it when the device is broken, lost or will not be used anymore.
 2. Click **Deactivate**.
 3. Read the warning and click **Deactivate** again.
 
-> **Be careful!** You can't activate it again. To use the device once more, **create a new Kiosk**. The [punches](#punching) already made are **not** deleted.
+> **Be careful!** You can't activate it again. To use the device once more, **create a new Kiosk**. The punches already made are **not** deleted: they are still in [Time punches](#punching).
 
 ![The window that asks if you want to deactivate the Kiosk](kiosk-off.png)

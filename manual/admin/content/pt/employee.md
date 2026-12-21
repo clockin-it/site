@@ -34,7 +34,7 @@ Clique em **Criar** e preencha os campos. Os que têm **\*** são obrigatórios.
 4. **Identificação Nacional:** é o **CPF**. Só aparece no Brasil.
 5. **Função de recursos humanos:** diz se a pessoa cuida do RH no sistema.
 6. **Admitido Em:** o dia em que ela começou. **Demitido Em** é o último dia de trabalho; deixe vazio.
-7. **Empresa**, [Unidade Organizacional](#organizational-unit) e [Departamento](#department): onde ela trabalha. Escolha **nesta ordem**.
+7. **Empresa**, [Unid. Organizacional](#organizational-unit) e [Departamento](#department): onde ela trabalha. Escolha **nesta ordem**.
 8. **Gerente:** quem é o chefe dela.
 9. **Registro de ponto:** diz se ela marca o ponto.
 
@@ -114,4 +114,4 @@ Exemplo: o grupo do João **não** marca o ponto pela web, mas o João precisa.
 2. Em **Demitido Em**, coloque o último dia de trabalho.
 3. Clique em **Salvar**.
 
-> **Não apague** quem saiu: assim o histórico fica guardado. O sistema nem deixa apagar quem já tem registros, como [marcações de ponto](#punching).
+> **Não apague** quem saiu: assim o histórico fica guardado. O sistema nem deixa apagar quem já tem registros, como os da tela [Marcação de ponto](#punching).

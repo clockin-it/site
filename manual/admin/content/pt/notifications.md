@@ -23,7 +23,7 @@ Siga os números da figura:
 
 1. **App dos colaboradores:** marque aqui. As listas aparecem embaixo.
 2. **Toda a holding:** ligue para mandar para **todo mundo**. As listas somem.
-3. **Listas:** escolha por [marca](#brand), [empresa](#company), [unidade](#organizational-unit), [departamento](#department), [colaborador](#employee) ou [grupo](#employees-group).
+3. **Listas:** escolha por [Marca](#brand), [Empresa](#company), [Unid. Organizacional](#organizational-unit), [Departamento](#department), [Colaborador](#employee) ou [Grupo de Colaboradores](#employees-group).
 4. **Gestores:** escolha um gestor para avisar a **equipe** dele.
 
 ![Para quem vai o aviso, com os números de 1 a 4](notifications-who-wide.png)

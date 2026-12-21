@@ -85,7 +85,7 @@ Só o **suporte do clockin.it** muda uma marca. Por isso, você não vê o lápi
 1. Na lista, clique na **lixeira** da marca.
 2. O sistema pergunta se você tem certeza. Clique em **Confirmar**.
 
-> O sistema **não deixa** apagar uma marca que tem [empresas](#company).
+> O sistema **não deixa** apagar uma marca que tem empresas. Veja em [Empresa](#company).
 
 ![A janela que pergunta se você quer apagar a marca](brand-delete.png)
 

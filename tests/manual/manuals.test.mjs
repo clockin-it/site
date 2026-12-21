@@ -60,6 +60,18 @@ describe('the name of the manual on top of the page', () => {
   }
 });
 
+describe('links between the tabs of the admin manual', () => {
+  for (const lang of LANGS) for (const { id } of ADMIN) {
+    it(`${lang}/${id}: a link has the full name of the tab, as in the list`, () => {
+      const markdown = readFileSync(new URL(`../../manual/admin/content/${lang}/${id}.md`, import.meta.url), 'utf8');
+      for (const [, text, to, htmlTo, htmlText] of markdown.matchAll(/\[([^\]]+)\]\(#([\w-]+)\)|<a href="#([\w-]+)">([^<]+)<\/a>/g)) {
+        const tab = ADMIN.find((section) => section.id === (to ?? htmlTo));
+        assert.equal((text ?? htmlText).replace(/\.$/, ''), tab?.label[lang]);
+      }
+    });
+  }
+});
+
 describe('manual language', () => {
   it('uses the URL first, then the browser, then English', () => {
     assert.equal(pickManualLang('es', ['pt-BR']), 'es');

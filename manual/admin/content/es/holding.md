@@ -1,6 +1,6 @@
 # Grupo Empresarial
 
-El Grupo Empresarial es la **caja más grande**. Dentro de él están las [marcas](#brand), las [empresas](#company) y los [colaboradores](#employee). En esta pantalla usted ve sus datos y elige **las reglas de marcaje más fuertes del sistema**.
+El Grupo Empresarial es la **caja más grande**. Dentro de él están las marcas, las compañías y los colaboradores. Vea en [Marca](#brand), [Compañía](#company) y [Colaborador](#employee). En esta pantalla usted ve sus datos y elige **las reglas de marcaje más fuertes del sistema**.
 
 > Solo quien es **Admin. RR. HH.** usa esta pantalla. ¿Usted lo es y no encontró el botón? Cambie el Perfil a **Completo** en el [Menú del usuario](#user-menu).
 
@@ -96,7 +96,7 @@ Algunas opciones tienen un **lápiz** en lugar de la marca y la X. El lápiz (So
 
 ## Modo de ubicación
 
-Dice si la aplicación mira **dónde está la persona** a la hora de marcar. La [cerca](#geofence) es el círculo en el mapa que muestra el lugar de trabajo.
+Dice si la aplicación mira **dónde está la persona** a la hora de marcar. La cerca es el círculo en el mapa que muestra el lugar de trabajo. Usted la dibuja en [Valla Virtual](#geofence).
 
 - **Desactivada:** la persona marca en cualquier lugar. El sistema **no sabe** dónde estaba.
 - **Registrar la ubicación:** la persona marca en cualquier lugar. El sistema **guarda** dónde estaba, y no revisa la cerca.
@@ -113,7 +113,7 @@ En **Avisar** y **Bloquear**, el sistema también guarda dónde estaba la person
 
 ## Cercas Virtuales
 
-La [cerca](#geofence) es un **círculo en el mapa**: dentro de él, se puede marcar. Solo funciona con el Modo de ubicación en **Avisar** o **Bloquear fuera de la cerca**.
+La cerca es un **círculo en el mapa**: dentro de él, se puede marcar. Usted la dibuja en [Valla Virtual](#geofence). Solo funciona con el Modo de ubicación en **Avisar** o **Bloquear fuera de la cerca**.
 
 - **Heredar:** no está configurado aquí. Valen las cercas del Colaborador o del grupo.
 - **Ninguna cerca:** ningún lugar está permitido.

@@ -59,7 +59,7 @@ Scroll down the screen to see:
 
 1. **Face:** a low **Liveness** means it looks like a photo, and not a person. **Face score** says how much it looks like the employee.
 2. **Photo:** what the camera saw. In the picture, someone showed a phone.
-3. **Location:** the **red** dot is where the device was. The **white** circle is the person's [fence](#geofence).
+3. **Location:** the **red** dot is where the device was. The **white** circle is the person's [Virtual Fence](#geofence).
 
 In **Fraud GPS**, there is no Face or Photo: only the map.
 

@@ -114,4 +114,4 @@ Ejemplo: el grupo de Juan **no** marca por la web, pero Juan lo necesita.
 2. En **Despedido En**, ponga el último día de trabajo.
 3. Haga clic en **Guardar**.
 
-> **No borre** a quien salió: así se guarda el historial. El sistema ni siquiera deja borrar a quien ya tiene registros, como [marcajes](#punching).
+> **No borre** a quien salió: así se guarda el historial. El sistema ni siquiera deja borrar a quien ya tiene registros, como los de la pantalla [Marcajes](#punching).

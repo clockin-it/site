@@ -1,6 +1,6 @@
 # Departamento
 
-O Departamento é uma **parte da unidade**, como o "Balcão" dentro de "Vendas". É nele que as pessoas trabalham. Ele fica dentro de uma [Unidade Organizacional](#organizational-unit).
+O Departamento é uma **parte da unidade**, como o "Balcão" dentro de "Vendas". É nele que as pessoas trabalham. Ele fica dentro de uma [Unid. Organizacional](#organizational-unit).
 
 > Quem é **Admin. de RH** pode mudar. Quem é **RH** só pode olhar. Não achou o botão? Troque o Perfil para **Completo** no [Menu do usuário](#user-menu).
 
@@ -24,7 +24,7 @@ O Departamento é uma **parte da unidade**, como o "Balcão" dentro de "Vendas".
 
 Só o **suporte do clockin.it** cria um departamento. Por isso, você não vê o botão Criar.
 
-1. Anote a [Empresa](#company) e a [Unidade Organizacional](#organizational-unit) onde ele vai ficar.
+1. Anote a [Empresa](#company) e a [Unid. Organizacional](#organizational-unit) onde ele vai ficar.
 2. Escolha um **código** curto, como "balcao". Ele não pode repetir na mesma unidade.
 3. Escolha o **nome** que todos conhecem, como "Balcão".
 4. Fale com o suporte do clockin.it.
