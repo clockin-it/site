@@ -66,6 +66,7 @@ body {
     border-left: 1px solid var(--border);
 }
 
+.legal-partner:focus-visible,
 .legal-home:focus-visible {
     outline: 2px solid var(--brand);
     outline-offset: 4px;
