@@ -60,8 +60,8 @@ Click **Create** and follow the numbers in the picture:
 The Punching Config of the group has **the same options** as the Holding. What you set here applies only to the people in the group:
 
 - **Blue arrow (Inherit):** **it is not set in this group**. The next group of the person counts, if they have another one.
-- **Green check (Active):** on for the group.
-- **Red X (Inactive):** off for the group.
+- **Green check (Active):** this setting is **on** in the group.
+- **Red X (Inactive):** this setting is **off** in the group.
 - **Pencil (Override):** set it here. Choose the option right below.
 
 > Want to know what each option does? It is all explained in [Holding](#holding).

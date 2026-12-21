@@ -53,16 +53,16 @@ La Configuración de Marcaje aparece en **tres lugares**. Si cada uno está de u
 ## Cómo configurar: flecha, marca o X
 
 - **Flecha azul (Heredar):** **no está configurado aquí**. Vale lo que está configurado en el Colaborador o en el grupo.
-- **Marca verde (Activo):** activado para todos.
-- **X roja (Inactivo):** desactivado para todos.
+- **Marca verde (Activo):** esta configuración está **activa**.
+- **X roja (Inactivo):** esta configuración está **desactivada**.
 
 Algunas opciones tienen un **lápiz** en lugar de la marca y la X. El lápiz (Sobrescribir) quiere decir: configurar aquí. Haga clic en él y elija la opción justo debajo.
 
 ![La flecha azul elegida](holding-inherit.png "Flecha azul: no configurado aquí")
 
-![La marca verde elegida](holding-on.png "Marca verde: activado para todos")
+![La marca verde elegida](holding-on.png "Marca verde: configuración activa")
 
-![La X roja elegida](holding-off.png "X roja: desactivado para todos")
+![La X roja elegida](holding-off.png "X roja: configuración desactivada")
 
 ## Ejemplo: ¿Juan puede marcar por la web?
 
@@ -96,12 +96,16 @@ Algunas opciones tienen un **lápiz** en lugar de la marca y la X. El lápiz (So
 
 ## Modo de ubicación
 
-Dice qué hace la aplicación con el **lugar** donde está la persona.
+Dice si la aplicación mira **dónde está la persona** a la hora de marcar. La [cerca](#geofence) es el círculo en el mapa que muestra el lugar de trabajo.
 
-- **Desactivada:** no mira el lugar.
-- **Registrar la ubicación:** guarda el lugar y deja marcar en cualquier lugar.
-- **Avisar fuera de la cerca:** si la persona está lejos, avisa y pregunta si quiere marcar de todos modos.
-- **Bloquear fuera de la cerca:** si la persona está lejos, **no la deja** marcar.
+- **Desactivada:** la persona marca en cualquier lugar. El sistema **no sabe** dónde estaba.
+- **Registrar la ubicación:** la persona marca en cualquier lugar. El sistema **guarda** dónde estaba, y no revisa la cerca.
+- **Avisar fuera de la cerca:** dentro de la cerca, marca normal. Fuera de ella, aparece el aviso **Fuera del área permitida**, y la persona **elige**: **Registrar de todos modos** o **Cancelar**.
+- **Bloquear fuera de la cerca:** dentro de la cerca, marca normal. Fuera de ella, el marcaje **no se hace**. La persona tiene que ir al lugar de trabajo.
+
+En **Avisar** y **Bloquear**, el sistema también guarda dónde estaba la persona cuando se hizo el marcaje.
+
+> **Avisar** y **Bloquear** necesitan una cerca configurada, en **Cercas Virtuales**. Si allí todo está en **Heredar**, no hay cerca para revisar, y la persona marca en cualquier lugar.
 
 > En el Kiosk la opción se llama **Geolocalización** y solo tiene sí o no: guardar el lugar o no guardarlo.
 

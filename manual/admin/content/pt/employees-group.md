@@ -60,8 +60,8 @@ Clique em **Criar** e siga os números da figura:
 A Configuração de Ponto do grupo tem **as mesmas opções** do Grupo Empresarial. O que você configura aqui vale só para quem está no grupo:
 
 - **Seta azul (Herdar):** **não está configurado neste grupo**. Vale o próximo grupo da pessoa, se ela tiver outro.
-- **Certo verde (Ativo):** ligado para o grupo.
-- **X vermelho (Inativo):** desligado para o grupo.
+- **Certo verde (Ativo):** esta configuração está **ativa** no grupo.
+- **X vermelho (Inativo):** esta configuração está **desativada** no grupo.
 - **Lápis (Sobrescrever):** configurar aqui. Escolha a opção logo embaixo.
 
 > Quer saber o que faz cada opção? Está tudo explicado em [Grupo Empresarial](#holding).

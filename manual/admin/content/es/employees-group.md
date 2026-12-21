@@ -60,8 +60,8 @@ Haga clic en **Crear** y siga los números de la figura:
 La Configuración de Marcaje del grupo tiene **las mismas opciones** que el Grupo Empresarial. Lo que usted configura aquí vale solo para quien está en el grupo:
 
 - **Flecha azul (Heredar):** **no está configurado en este grupo**. Vale el siguiente grupo de la persona, si tiene otro.
-- **Marca verde (Activo):** activado para el grupo.
-- **X roja (Inactivo):** desactivado para el grupo.
+- **Marca verde (Activo):** esta configuración está **activa** en el grupo.
+- **X roja (Inactivo):** esta configuración está **desactivada** en el grupo.
 - **Lápiz (Sobrescribir):** configurar aquí. Elija la opción justo debajo.
 
 > ¿Quiere saber qué hace cada opción? Está todo explicado en [Grupo Empresarial](#holding).

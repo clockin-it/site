@@ -53,16 +53,16 @@ A Configuração de Ponto aparece em **três lugares**. Se cada um estiver de um
 ## Como configurar: seta, certo ou X
 
 - **Seta azul (Herdar):** **não está configurado aqui**. Vale o que está configurado no Colaborador ou no grupo.
-- **Certo verde (Ativo):** ligado para todo mundo.
-- **X vermelho (Inativo):** desligado para todo mundo.
+- **Certo verde (Ativo):** esta configuração está **ativa**.
+- **X vermelho (Inativo):** esta configuração está **desativada**.
 
 Algumas opções têm um **lápis** no lugar do certo e do X. O lápis (Sobrescrever) quer dizer: configurar aqui. Clique nele e escolha a opção logo embaixo.
 
 ![A seta azul marcada](holding-inherit.png "Seta azul: não configurado aqui")
 
-![O certo verde marcado](holding-on.png "Certo verde: ligado para todos")
+![O certo verde marcado](holding-on.png "Certo verde: configuração ativa")
 
-![O X vermelho marcado](holding-off.png "X vermelho: desligado para todos")
+![O X vermelho marcado](holding-off.png "X vermelho: configuração desativada")
 
 ## Exemplo: o João pode marcar o ponto pela web?
 
@@ -96,12 +96,16 @@ Algumas opções têm um **lápis** no lugar do certo e do X. O lápis (Sobrescr
 
 ## Modo de localização
 
-Diz o que o aplicativo faz com o **lugar** onde a pessoa está.
+Diz se o aplicativo olha **onde a pessoa está** na hora de marcar o ponto. A [cerca](#geofence) é o círculo no mapa que mostra o lugar de trabalho.
 
-- **Desligada:** não olha o lugar.
-- **Registrar a localização:** guarda o lugar e deixa marcar em qualquer lugar.
-- **Avisar fora da cerca:** se a pessoa está longe, avisa e pergunta se ela quer marcar assim mesmo.
-- **Bloquear fora da cerca:** se a pessoa está longe, **não deixa** marcar.
+- **Desligada:** a pessoa marca o ponto em qualquer lugar. O sistema **não sabe** onde ela estava.
+- **Registrar a localização:** a pessoa marca o ponto em qualquer lugar. O sistema **guarda** onde ela estava, e não confere a cerca.
+- **Avisar fora da cerca:** dentro da cerca, marca normal. Fora dela, aparece o aviso **Fora da área permitida**, e a pessoa **escolhe**: **Registrar mesmo assim** ou **Cancelar**.
+- **Bloquear fora da cerca:** dentro da cerca, marca normal. Fora dela, o ponto **não é marcado**. A pessoa precisa ir até o lugar de trabalho.
+
+Em **Avisar** e **Bloquear**, o sistema também guarda onde a pessoa estava quando o ponto foi marcado.
+
+> **Avisar** e **Bloquear** precisam de uma cerca configurada, em **Cercas Virtuais**. Se lá estiver tudo em **Herdar**, não tem cerca para conferir, e a pessoa marca em qualquer lugar.
 
 > No Kiosk a opção se chama **Geolocalização** e só tem sim ou não: guardar o lugar ou não guardar.
 

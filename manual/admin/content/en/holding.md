@@ -53,16 +53,16 @@ The Punching Config appears in **three places**. If each one is set in a differe
 ## How to set it: arrow, check or X
 
 - **Blue arrow (Inherit):** **it is not set here**. What is set in the Employee or in the group counts.
-- **Green check (Active):** on for everyone.
-- **Red X (Inactive):** off for everyone.
+- **Green check (Active):** this setting is **on**.
+- **Red X (Inactive):** this setting is **off**.
 
 Some options have a **pencil** instead of the check and the X. The pencil (Override) means: set it here. Click it and choose the option right below.
 
 ![The blue arrow selected](holding-inherit.png "Blue arrow: not set here")
 
-![The green check selected](holding-on.png "Green check: on for everyone")
+![The green check selected](holding-on.png "Green check: the setting is on")
 
-![The red X selected](holding-off.png "Red X: off for everyone")
+![The red X selected](holding-off.png "Red X: the setting is off")
 
 ## Example: can John clock in on the web?
 
@@ -96,12 +96,16 @@ Some options have a **pencil** instead of the check and the X. The pencil (Overr
 
 ## Location mode
 
-It says what the app does with the **place** where the person is.
+It says if the app looks at **where the person is** when they clock in. The [geofence](#geofence) is the circle on the map that shows the workplace.
 
-- **Off:** does not look at the place.
-- **Record the location:** keeps the place and lets the person clock in anywhere.
-- **Warn outside the geofence:** if the person is far away, it warns and asks if they want to clock in anyway.
-- **Block outside the geofence:** if the person is far away, it **does not let them** clock in.
+- **Off:** the person clocks in anywhere. The system **does not know** where they were.
+- **Record the location:** the person clocks in anywhere. The system **keeps** where they were, and does not check the geofence.
+- **Warn outside the geofence:** inside the geofence, it works as usual. Outside it, the warning **Outside the allowed area** appears, and the person **chooses**: **Record anyway** or **Cancel**.
+- **Block outside the geofence:** inside the geofence, it works as usual. Outside it, the punch **is not made**. The person needs to go to the workplace.
+
+In **Warn** and **Block**, the system also keeps where the person was when the punch was made.
+
+> **Warn** and **Block** need a geofence that is set, in **Geofences**. If everything there is on **Inherit**, there is no geofence to check, and the person clocks in anywhere.
 
 > On the Kiosk this option is called **Geolocation** and is only yes or no: keep the place or not.
 
