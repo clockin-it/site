@@ -2044,6 +2044,25 @@ p {
 	width: 160px;
 }
 
+/* TSP logo in white, a thin line and the ClockIn.IT logo, as in the header */
+.footer-brands {
+	display: flex;
+	align-items: center;
+}
+
+.footer-partner {
+	flex-shrink: 0;
+	margin-right: 15px;
+	padding-right: 15px;
+	border-right: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.footer-partner img {
+	width: auto;
+	height: 36px;
+	filter: brightness(0) invert(1);
+}
+
 .footer-about .text {
 	color: #fff;
 	line-height: 30px;
