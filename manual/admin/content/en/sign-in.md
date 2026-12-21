@@ -73,7 +73,7 @@ This screen **does not have** a button for that. You change the password in the 
 5. Create a new password.
 6. Go back to the [Web Admin](https://admin.clockin.it/) and sign in with it.
 
-The code works for **30 minutes**. The email did not arrive? Look in the **spam** folder too. See the pictures in [Signing in](../app-admin/?lang=en#sign-in), in the Admin App manual.
+The code works for **30 minutes**. The email did not arrive? Look in the **spam** folder too. Do you want to see what the screen looks like? See [Signing in](../app-admin/?lang=en#sign-in), in the Admin App manual.
 
 ## The first screen
 

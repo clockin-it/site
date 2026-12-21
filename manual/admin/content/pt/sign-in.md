@@ -73,7 +73,7 @@ Esta tela **não tem** um botão para isso. Você troca a senha no [App Admin](h
 5. Crie uma senha nova.
 6. Volte para o [Admin Web](https://admin.clockin.it/) e entre com ela.
 
-O código vale por **30 minutos**. O e-mail não chegou? Olhe também na caixa de **spam**. Veja as figuras em [Entrar no aplicativo](../app-admin/?lang=pt-BR#sign-in), no manual do App Admin.
+O código vale por **30 minutos**. O e-mail não chegou? Olhe também na caixa de **spam**. Quer ver como é a tela? Veja em [Entrar no aplicativo](../app-admin/?lang=pt-BR#sign-in), no manual do App Admin.
 
 ## A primeira tela
 
