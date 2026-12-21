@@ -20,7 +20,7 @@ Did you open it by accident? Click the **X**, next to the circle, and it closes.
 4. **Device Information:** the data of this device. You only need it when the clockin.it support asks.
 5. **Settings:** the colors, the language, the notices and the sound.
 6. **About:** tells about the app and its version.
-7. **Exit:** signs you out on this device. Your account is **not** deleted.
+7. **Exit:** signs you out on this device.
 
 ![The menu open, with the numbers 1 to 7](menu-open.png)
 

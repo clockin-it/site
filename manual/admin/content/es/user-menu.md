@@ -18,7 +18,7 @@ Este menú muestra **quién es usted** en el sistema. Aquí también puede elegi
 2. **Perfil:** muestra más o menos botones en el menú de la izquierda.
 3. **Idioma:** cambia la lengua del sistema.
 4. **Tema:** pone la pantalla clara u oscura.
-5. **Cerrar Sesión:** sale de su cuenta en esta computadora. La cuenta **no** se borra.
+5. **Cerrar Sesión:** sale de su cuenta en esta computadora.
 
 ![El menú del usuario abierto, con un número en cada parte](user-menu-all.png)
 

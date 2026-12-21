@@ -18,7 +18,7 @@ This menu shows **who you are** in the system. Here you can also choose the lang
 2. **Profile:** shows more or fewer buttons in the menu on the left.
 3. **Lang:** changes the language of the system.
 4. **Theme:** makes the screen light or dark.
-5. **Logout:** signs you out on this computer. Your account is **not** deleted.
+5. **Logout:** signs you out on this computer.
 
 ![The user menu open, with a number on each part](user-menu-all.png)
 

@@ -20,7 +20,7 @@ Este menú muestra **quién es usted** en la aplicación. En él usted también 
 4. **Información del dispositivo:** los datos de este dispositivo. Solo sirven cuando el soporte de clockin.it los pide.
 5. **Configuración:** los colores, el idioma, los avisos y el sonido.
 6. **Acerca de:** habla de la aplicación y de su versión.
-7. **Salir:** sale de su cuenta en este dispositivo. La cuenta **no** se borra.
+7. **Salir:** sale de su cuenta en este dispositivo.
 
 ![El menú abierto, con los números del 1 al 7](menu-open.png)
 
