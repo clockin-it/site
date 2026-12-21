@@ -10,6 +10,8 @@
     --selected: #e6f4e0;
     --quote-bg: #f1f8ee;
     --shot-bg: #0c0c0c;
+    /* Height of the bar with the logos; the bar with the name of the manual sticks right below it. */
+    --top-height: 4.0625rem;
     color-scheme: light;
 }
 
@@ -52,7 +54,8 @@ a {
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
-    padding: 0.75rem max(1.25rem, calc((100% - 1200px) / 2));
+    height: var(--top-height);
+    padding: 0 max(1.25rem, calc((100% - 1200px) / 2));
     background: var(--bg);
     border-bottom: 1px solid var(--border);
 }
@@ -176,15 +179,14 @@ a.card:hover {
     color: var(--muted);
 }
 
-/* Which manual this is: it takes the place of the header on top while the page scrolls */
+/* Which manual this is: it stays below the header while the page scrolls */
 .top:has(+ .where) {
-    position: relative;
     padding-inline: max(1.25rem, calc((100% - 1160px) / 2));
 }
 
 .where {
     position: sticky;
-    top: 0;
+    top: var(--top-height);
     z-index: 1;
     padding: 0 max(1.25rem, calc((100% - 1160px) / 2));
     background: var(--selected);
@@ -281,8 +283,8 @@ a.card:hover {
 
 .tabs {
     position: sticky;
-    top: 5.5rem;
-    max-height: calc(100vh - 6.5rem);
+    top: calc(var(--top-height) + 5.5rem);
+    max-height: calc(100vh - var(--top-height) - 6.5rem);
     overflow-y: auto;
     padding: 1rem;
     border: 1px solid var(--border);
@@ -597,6 +599,17 @@ a.card:hover {
 
     .tabs-title {
         display: none;
+    }
+}
+
+/* A phone on its side is too short for the two bars: only the name of the manual stays. */
+@media (max-height: 480px) {
+    .top:has(+ .where) {
+        position: relative;
+    }
+
+    .where {
+        top: 0;
     }
 }
 
