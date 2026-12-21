@@ -28,8 +28,8 @@ From top to bottom, you see:
 
 - your **name**;
 - your **email**;
-- your **personal ID** (your number at the company);
-- the code of your **holding** (your group of companies);
+- your **personal ID**;
+- the **name of the company**;
 - what you are in the system. **HR Admin**, for example, is the person who takes care of the system in HR.
 
 **Want to see or change your details?** If you are an **HR Admin**, click your photo (or the letters of your name), where a **pencil** appears. Your record opens. If you are not, ask the HR Admin for help.
@@ -76,7 +76,7 @@ Theme changes the **colors of the screen**. Only the look changes.
 2. Click **Light** (the drawing of the sun) or **Dark** (the drawing of the moon).
 3. Done! The colors have changed.
 
-> **System** means: use the same colors as your computer.
+> **System** means: use the same colors as your browser.
 
 ![The Theme options: System, Light and Dark](user-menu-theme.png)
 

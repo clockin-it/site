@@ -28,8 +28,8 @@ Aqui aparecem, de cima para baixo:
 
 - o seu **nome**;
 - o seu **e-mail**;
-- a sua **matrícula** (o seu número na empresa);
-- o código do seu **grupo empresarial**;
+- a sua **matrícula**;
+- o **nome da empresa**;
 - o que você é no sistema. **Admin. de RH**, por exemplo, é quem cuida do sistema no RH.
 
 **Quer ver ou mudar os seus dados?** Se você é **Admin. de RH**, clique na sua foto (ou nas letras do seu nome), onde aparece um **lápis**. O seu cadastro abre. Se você não é, peça ajuda ao Admin. de RH.
@@ -76,7 +76,7 @@ O Tema muda as **cores da tela**. Só muda a aparência.
 2. Clique em **Claro** (o desenho do sol) ou em **Escuro** (o desenho da lua).
 3. Pronto! As cores já mudaram.
 
-> **Sistema** quer dizer: usar as mesmas cores do seu computador.
+> **Sistema** quer dizer: usar as mesmas cores do seu navegador.
 
 ![As opções do Tema: Sistema, Claro e Escuro](user-menu-theme.png)
 

@@ -28,8 +28,8 @@ De arriba hacia abajo, aparecen:
 
 - su **nombre**;
 - su **correo electrónico**;
-- su **número de empleado** (su número en la empresa);
-- el código de su **grupo empresarial**;
+- su **número de empleado**;
+- el **nombre de la empresa**;
 - lo que usted es en el sistema. **Admin. RR. HH.**, por ejemplo, es quien cuida el sistema en Recursos Humanos.
 
 **¿Quiere ver o cambiar sus datos?** Si usted es **Admin. RR. HH.**, haga clic en su foto (o en las letras de su nombre), donde aparece un **lápiz**. Se abre su registro. Si no lo es, pida ayuda al Admin. RR. HH.
@@ -76,7 +76,7 @@ El Tema cambia los **colores de la pantalla**. Solo cambia la apariencia.
 2. Haga clic en **Claro** (el dibujo del sol) o en **Oscuro** (el dibujo de la luna).
 3. ¡Listo! Los colores ya cambiaron.
 
-> **Sistema** quiere decir: usar los mismos colores de su computadora.
+> **Sistema** quiere decir: usar los mismos colores de su navegador.
 
 ![Las opciones del Tema: Sistema, Claro y Oscuro](user-menu-theme.png)
 
