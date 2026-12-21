@@ -39,7 +39,7 @@ Don't understand a picture? Put the mouse over it and read its name.
 
 ## The colors of the fence
 
-The fence is a circle on the map that shows the place of work. See more in [Virtual Fence](#geofence).
+The fence is a circle on the map that shows the area for clocking in and out. See more in [Virtual Fence](#geofence).
 
 - **Green (Inside):** punched inside the fence.
 - **Red (Outside):** punched outside the fence. The punch **counts**, but check the place.
