@@ -672,7 +672,8 @@ p {
 	padding: 0;
 }
 
-/* TSP logo, a thin line and the ClockIn.IT logo */
+/* TSP logo, a thin line and the ClockIn.IT logo.
+   The TSP logo is hidden for now: take `hidden` off .navbar-partner to show it again. */
 .navbar-brands {
 	display: flex;
 	align-items: center;
@@ -724,7 +725,7 @@ p {
 }
 
 @media (max-width: 359px) {
-	.navbar-brands .navbar-brand img {
+	.navbar-partner:not([hidden]) + .navbar-brand img {
 		width: 130px;
 	}
 }
@@ -735,7 +736,7 @@ p {
 		height: 48px;
 	}
 
-	.navbar-area:not(.sticky) .navbar-brand img {
+	.navbar-area:not(.sticky) .navbar-partner:not([hidden]) + .navbar-brand img {
 		width: 220px;
 	}
 }
@@ -2044,7 +2045,8 @@ p {
 	width: 160px;
 }
 
-/* TSP logo in white, a thin line and the ClockIn.IT logo, as in the header */
+/* TSP logo in white, a thin line and the ClockIn.IT logo, as in the header.
+   Hidden for now, too: the `hidden` is on .footer-partner. */
 .footer-brands {
 	display: flex;
 	align-items: center;
