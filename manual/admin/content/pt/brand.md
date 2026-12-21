@@ -32,8 +32,6 @@ Quem é **Admin. de RH** ou **RH** pode criar. Clique em **Criar** e siga os nú
 5. **Logo:** o desenho da marca. Não é obrigatório.
 6. **Salvar:** clique aqui no fim. Sem salvar, a marca não existe.
 
-> **Confira tudo antes de salvar!** Depois, você não consegue mudar a marca sozinho.
-
 ![A tela de criar uma marca, com os números de 1 a 6](brand-create-wide.png)
 
 ## Como escolher a cor e o logo

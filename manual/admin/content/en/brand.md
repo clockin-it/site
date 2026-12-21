@@ -32,8 +32,6 @@ An **HR Admin** or someone in **HR** can create. Click **Create** and follow the
 5. **Logo:** the drawing of the brand. It is not required.
 6. **Save:** click here at the end. If you don't save, the brand does not exist.
 
-> **Check everything before you save!** Afterwards, you can't change the brand by yourself.
-
 ![The screen to create a brand, with the numbers 1 to 6](brand-create-wide.png)
 
 ## How to choose the color and the logo

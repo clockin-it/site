@@ -32,8 +32,6 @@ Quien es **Admin. RR. HH.** o **RR. HH.** puede crear. Haga clic en **Crear** y 
 5. **Logo:** el dibujo de la marca. No es obligatorio.
 6. **Guardar:** haga clic aquí al final. Si no guarda, la marca no existe.
 
-> **¡Revise todo antes de guardar!** Después, usted no puede cambiar la marca por su cuenta.
-
 ![La pantalla para crear una marca, con los números del 1 al 6](brand-create-wide.png)
 
 ## Cómo elegir el color y el logo
