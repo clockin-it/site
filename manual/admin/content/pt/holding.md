@@ -152,8 +152,6 @@ Fraude é tentar enganar o sistema, como usar a foto de outra pessoa. O aplicati
 - **Ligado:** impede e avisa.
 - **Ligado, com a posição:** impede, avisa e diz também o lugar.
 
-No Kiosk, depois do Grupo Empresarial vale a configuração do **próprio aparelho** (na tela [Kiosk](#kiosk)), e não a do Colaborador.
-
 > Para ver os avisos, abra [Fraude de Ponto](#punching-fraud) no menu da esquerda.
 
 ![As opções do Relatório de fraude](holding-fraud.png)

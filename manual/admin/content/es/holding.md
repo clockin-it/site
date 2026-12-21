@@ -152,8 +152,6 @@ Fraude es intentar engañar al sistema, como usar la foto de otra persona. La ap
 - **Activado:** lo impide y avisa.
 - **Activado, con la posición:** lo impide, avisa y dice también el lugar.
 
-En el Kiosk, después del Grupo Empresarial vale la configuración del **propio dispositivo** (en la pantalla [Kiosk](#kiosk)), y no la del Colaborador.
-
 > Para ver los avisos, abra [Fraude de Marcación](#punching-fraud) en el menú de la izquierda.
 
 ![Las opciones del Informe de fraude](holding-fraud.png)

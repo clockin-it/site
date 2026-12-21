@@ -152,8 +152,6 @@ Fraud is trying to trick the system, like using another person's photo. The app 
 - **On:** stops it and tells.
 - **On, with the position:** stops it, tells and also says the place.
 
-On the Kiosk, after the Holding, what is set in the **device itself** counts (on the [Kiosk](#kiosk) screen), and not what is set in the Employee.
-
 > To see these reports, open [Punching Fraud](#punching-fraud) in the menu on the left.
 
 ![The Fraud report options](holding-fraud.png)
