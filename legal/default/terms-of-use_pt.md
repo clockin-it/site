@@ -1,20 +1,20 @@
 # Termos de Uso ClockIn.IT
 
-*Última atualização: 20 de Dezembro de 2025 · Portaria nº 671/2021 MTP*
+*Última atualização: 21 de Dezembro de 2026*
 
-Bem-vindo ao sistema **ClockInIT REP-P**. Estes Termos de Uso regem o acesso e uso da nossa plataforma de Marcação Eletrônica de Ponto via Programa. AO ACESSAR OU UTILIZAR NOSSO SERVIÇO, VOCÊ MANIFESTA SUA ACEITAÇÃO E CONCORDÂNCIA EXPRESSA COM ESTES TERMOS.
+Bem-vindo ao sistema **ClockInIT**. Estes Termos de Uso regem o acesso e uso da nossa plataforma de Marcação Eletrônica de Ponto. AO ACESSAR OU UTILIZAR NOSSO SERVIÇO, VOCÊ MANIFESTA SUA ACEITAÇÃO E CONCORDÂNCIA EXPRESSA COM ESTES TERMOS.
 
 ## 1. OBJETO
 
-Estes Termos têm por objeto reger o acesso e a utilização do software ClockInIT REP-P, um sistema SaaS (Software as a Service) para **Marcação Eletrônica de Ponto via Programa (REP-P)**, devidamente homologado e em estrita conformidade com a Portaria nº 671/2021 do Ministério do Trabalho e Previdência (MTP).
+Estes Termos têm por objeto reger o acesso e a utilização do software ClockInIT, um sistema SaaS (Software as a Service) para **Marcação Eletrônica de Ponto**.
 
 > **🎯 Finalidade do Serviço**
 >
-> O Serviço visa permitir a marcação segura, auditável e íntegra da jornada de trabalho, gerando o Comprovante de Marcação de Ponto do Trabalhador e o Arquivo Fonte de Dados (AFD) para fins fiscais e trabalhistas.
+> O Serviço visa permitir a marcação segura, auditável e íntegra da jornada de trabalho, gerando comprovantes e relatórios de marcação de ponto para fins fiscais e trabalhistas, conforme a legislação aplicável.
 
 ## 2. LICENÇA DE USO
 
-O software ClockInIT REP-P é de propriedade intelectual da CLOCK IN IT LTDA. Concedemos ao Usuário uma licença pessoal, mundial, revogável, não exclusiva, intransferível e limitada para acessar e usar o software estritamente para fins profissionais de marcação de ponto.
+O software ClockInIT é de propriedade intelectual da CLOCK IN IT LTDA. Concedemos ao Usuário uma licença pessoal, mundial, revogável, não exclusiva, intransferível e limitada para acessar e usar o software estritamente para fins profissionais de marcação de ponto.
 
 ### 2.1 Restrições de Uso
 
@@ -31,7 +31,7 @@ O Usuário se compromete a utilizar o Serviço de forma ética e legal, em confo
 
 ### 3.1 Veracidade e Pessoalidade
 
-> Marcar apenas a sua própria jornada de trabalho. A marcação de ponto por terceiros ou para terceiros é considerado **fraude trabalhista grave**, conforme o Art. 4º da Portaria nº 671/2021.
+> Marcar apenas a sua própria jornada de trabalho. A marcação de ponto por terceiros ou para terceiros é considerado **fraude trabalhista grave**.
 
 ### 3.2 Credenciais de Acesso
 
@@ -83,7 +83,7 @@ Na extensão máxima permitida pela lei, a ClockInIT não será responsável por
 
 ## 7. PRIVACIDADE E PROTEÇÃO DE DADOS
 
-O uso do Serviço está intrinsecamente ligado à nossa [Política de Privacidade](privacy-policy.html), que detalha como coletamos, tratamos e protegemos seus dados pessoais (incluindo dados biométricos e de geolocalização), em conformidade com a Lei Geral de Proteção de Dados (LGPD). Ao aceitar estes Termos, o Usuário declara estar ciente e de acordo com o tratamento de seus dados conforme a Política de Privacidade.
+O uso do Serviço está intrinsecamente ligado à nossa [Política de Privacidade](privacy-policy.html), que detalha como coletamos, tratamos e protegemos seus dados pessoais (incluindo dados biométricos e de geolocalização), em conformidade com a legislação de proteção de dados aplicável. Ao aceitar estes Termos, o Usuário declara estar ciente e de acordo com o tratamento de seus dados conforme a Política de Privacidade.
 
 ## 8. ALTERAÇÕES NOS TERMOS
 
@@ -97,7 +97,7 @@ Se qualquer disposição destes Termos for considerada inválida ou inexequível
 
 ### 9.2 Lei Aplicável e Foro
 
-Estes Termos são regidos e interpretados de acordo com as leis da República Federativa do Brasil. Fica eleito o foro da Comarca de Marília, Estado de São Paulo, para dirimir quaisquer litígios ou controvérsias decorrentes destes Termos, com renúncia expressa a qualquer outro, por mais privilegiado que seja.
+Estes Termos são regidos e interpretados de acordo com as leis do local da sede da CLOCK IN IT LTDA, indicada na seção 10. Fica eleito o foro da sede da CLOCK IN IT LTDA para dirimir quaisquer litígios ou controvérsias decorrentes destes Termos, com renúncia expressa a qualquer outro, por mais privilegiado que seja.
 
 ## 10. INFORMAÇÕES PARA CONTATO
 
