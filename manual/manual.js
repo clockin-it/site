@@ -4,8 +4,10 @@
 // Address: /manual/<app>/?lang=<pt|en|es>#<section id>
 import { marked } from '../legal/vendor/marked.esm.js';
 import DOMPurify from '../legal/vendor/purify.es.js';
-import { isMarkdownResponse } from '../legal/resolver.js';
+import { currentHolding } from '../legal/holding.js';
+import { buildQuery, isMarkdownResponse } from '../legal/resolver.js';
 import { APPS, appIcon } from './apps.js';
+import { integrationOf, markdownFor } from './integrations.js';
 import { LANG_CODE, applyTexts, currentLang, saveLang, setupLanguageMenu, showLanguage } from './shared.js';
 
 const TEXTS = {
@@ -54,6 +56,8 @@ export function startManual({ app: appId, sections: SECTIONS, title, base }) {
   const $ = (selector) => document.querySelector(selector);
   const doc = $('#doc');
   const toggle = $('#side-toggle');
+  const holding = currentHolding();
+  const integration = integrationOf(holding);
   let lang = currentLang();
   let sequence = 0;
 
@@ -87,7 +91,7 @@ export function startManual({ app: appId, sections: SECTIONS, title, base }) {
     const body = await response.text();
     // The host may answer a missing file with an HTML page and status 200.
     if (!isMarkdownResponse(response, body)) throw new Error(`Not a markdown file: ${url}`);
-    return body;
+    return markdownFor(body, integration);
   }
 
   // Markdown → page: images come from images/<lang>/, and each "##" part becomes
@@ -157,7 +161,7 @@ export function startManual({ app: appId, sections: SECTIONS, title, base }) {
     applyTexts(TEXTS[lang], lang);
     document.title = `${section.label[lang]} · ${title[lang]}`;
     $('#where-name').textContent = app.name[lang];
-    $('#back').href = `../?lang=${LANG_CODE[lang]}`;
+    $('#back').href = `../${buildQuery({ holding, lang: LANG_CODE[lang] })}`;
     drawTabs(section);
     showLanguage(lang);
 

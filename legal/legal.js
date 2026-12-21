@@ -2,13 +2,13 @@
 // Which file is shown is decided by resolver.js; this file only handles the page.
 import { marked } from './vendor/marked.esm.js';
 import DOMPurify from './vendor/purify.es.js';
+import { currentHolding } from './holding.js';
 import { LANGUAGE_OPTIONS, languageMenu } from './language-menu.js';
 import {
   FALLBACK_LANG,
   baseLang,
   buildQuery,
   documentFromHref,
-  normalizeHolding,
   normalizeLang,
   pickLang,
   resolveDocument,
@@ -38,7 +38,7 @@ const UI = {
 const LEGAL_BASE_URL = new URL('./', import.meta.url);
 const doc = document.documentElement.dataset.doc;
 const params = new URLSearchParams(window.location.search);
-const holding = normalizeHolding(params.get('holding'));
+const holding = currentHolding();
 let lang = pickLang(params.get('lang'), navigator.languages?.length ? navigator.languages : [navigator.language]);
 let loadSequence = 0;
 

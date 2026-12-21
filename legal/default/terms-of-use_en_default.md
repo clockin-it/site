@@ -1,20 +1,20 @@
 # Terms of Use ClockIn.IT
 
-*Last updated: December 20, 2025 · Ordinance No. 671/2021 MTP*
+*Last updated: December 21, 2026*
 
-Welcome to the **ClockInIT REP-P** system. These Terms of Use govern access and use of our Electronic Time Recording via Program platform. BY ACCESSING OR USING OUR SERVICE, YOU EXPRESS YOUR ACCEPTANCE AND AGREEMENT WITH THESE TERMS.
+Welcome to the **ClockInIT** system. These Terms of Use govern access and use of our Electronic Time Recording platform. BY ACCESSING OR USING OUR SERVICE, YOU EXPRESS YOUR ACCEPTANCE AND AGREEMENT WITH THESE TERMS.
 
 ## 1. OBJECT
 
-These Terms are intended to govern access and use of the ClockInIT REP-P software, a SaaS (Software as a Service) system for **Electronic Time Recording via Program (REP-P)**, duly approved and in strict compliance with Ordinance No. 671/2021 of the Ministry of Labor and Social Security (MTP).
+These Terms are intended to govern access and use of the ClockInIT software, a SaaS (Software as a Service) system for **Electronic Time Recording**.
 
 > **🎯 Service Purpose**
 >
-> The Service aims to allow secure, auditable and complete recording of working hours, generating the Employee Time Record Receipt and the Source Data File (AFD) for tax and labor purposes.
+> The Service aims to allow secure, auditable and complete recording of working hours, generating time record receipts and reports for tax and labor purposes, in accordance with applicable legislation.
 
 ## 2. LICENSE TO USE
 
-The ClockInIT REP-P software is the intellectual property of CLOCK IN IT LTDA. We grant the User a personal, worldwide, revocable, non-exclusive, non-transferable and limited license to access and use the software strictly for professional time recording purposes.
+The ClockInIT software is the intellectual property of CLOCK IN IT LTDA. We grant the User a personal, worldwide, revocable, non-exclusive, non-transferable and limited license to access and use the software strictly for professional time recording purposes.
 
 ### 2.1 Use Restrictions
 
@@ -31,7 +31,7 @@ The User undertakes to use the Service ethically and legally, in accordance with
 
 ### 3.1 Veracity and Personality
 
-> Record only your own working hours. Recording time by third parties or for third parties is considered **serious labor fraud**, according to Art. 4 of Ordinance No. 671/2021.
+> Record only your own working hours. Recording time by third parties or for third parties is considered **serious labor fraud**.
 
 ### 3.2 Access Credentials
 
@@ -83,7 +83,7 @@ To the maximum extent permitted by law, ClockInIT will not be liable for indirec
 
 ## 7. PRIVACY AND DATA PROTECTION
 
-Use of the Service is intrinsically linked to our [Privacy Policy](privacy-policy.html), which details how we collect, process and protect your personal data (including biometric and geolocation data), in accordance with the General Data Protection Law (LGPD). By accepting these Terms, the User declares to be aware of and in agreement with the processing of their data according to the Privacy Policy.
+Use of the Service is intrinsically linked to our [Privacy Policy](privacy-policy.html), which details how we collect, process and protect your personal data (including biometric and geolocation data), in accordance with the applicable data protection legislation. By accepting these Terms, the User declares to be aware of and in agreement with the processing of their data according to the Privacy Policy.
 
 ## 8. CHANGES TO TERMS
 
@@ -97,7 +97,7 @@ If any provision of these Terms is deemed invalid or unenforceable by a competen
 
 ### 9.2 Applicable Law and Forum
 
-These Terms are governed and interpreted in accordance with the laws of the Federative Republic of Brazil. The forum of the District of Marília, State of São Paulo, is elected to resolve any disputes or controversies arising from these Terms, with express waiver of any other, however privileged.
+These Terms are governed and interpreted in accordance with the laws of the place where CLOCK IN IT LTDA has its registered office, stated in section 10. The courts of the registered office of CLOCK IN IT LTDA are elected to resolve any disputes or controversies arising from these Terms, with express waiver of any other, however privileged.
 
 ## 10. CONTACT INFORMATION
 

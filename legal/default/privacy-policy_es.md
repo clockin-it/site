@@ -1,26 +1,24 @@
 # Política de Privacidad ClockIn.IT
 
-*Última actualización: Diciembre de 2025 · En cumplimiento con LGPD*
+*Última actualización: Diciembre de 2026*
 
-**ClockInIT** se compromete con la seguridad y privacidad de los datos de sus usuarios. Esta Política de Privacidad describe cómo recopilamos, usamos, almacenamos y protegemos su información personal al utilizar nuestro sistema de Registro Electrónico de Tiempo vía Programa (REP-P).
+**ClockInIT** se compromete con la seguridad y privacidad de los datos de sus usuarios. Esta Política de Privacidad describe cómo recopilamos, usamos, almacenamos y protegemos su información personal al utilizar nuestro sistema de Registro Electrónico de Tiempo.
 
-Esta política fue elaborada en estricta conformidad con la Ley General de Protección de Datos Personales (Ley nº 13.709/2018 - **LGPD**) y la Ordenanza nº 671/2021 del Ministerio de Trabajo y Previsión (MTP), reflejando nuestro compromiso con la transparencia y la legalidad.
+Esta política fue elaborada en conformidad con la legislación de protección de datos personales y la legislación laboral aplicables, reflejando nuestro compromiso con la transparencia y la legalidad.
 
 ## 1. DEFINICIONES IMPORTANTES
 
 Para facilitar la comprensión de esta Política, adoptamos las siguientes definiciones, de acuerdo con la legislación aplicable:
 
-**1.1 LGPD:** Ley General de Protección de Datos (Ley nº 13.709/2018).
+**1.1 Dato Personal:** Cualquier información relacionada con una persona natural identificada o identificable (ej: nombre, documento de identidad, email, biometría).
 
-**1.2 Dato Personal:** Cualquier información relacionada con una persona natural identificada o identificable (ej: nombre, CPF, email, biometría).
+**1.2 Controlador:** Persona natural o jurídica a quien competen las decisiones referentes al tratamiento de datos personales. En el contexto de ClockInIT, el **Controlador es su Empleador (Empresa Cliente)**.
 
-**1.3 Controlador:** Persona natural o jurídica a quien competen las decisiones referentes al tratamiento de datos personales. En el contexto de ClockInIT, el **Controlador es su Empleador (Empresa Cliente)**.
+**1.3 Operador:** Persona natural o jurídica que realiza el tratamiento de datos personales en nombre del controlador. En este caso, **ClockInIT**.
 
-**1.4 Operador:** Persona natural o jurídica que realiza el tratamiento de datos personales en nombre del controlador. En este caso, **ClockInIT**.
+**1.4 Tratamiento:** Toda operación realizada con datos personales, como recopilación, producción, recepción, clasificación, utilización, acceso, reproducción, transmisión, distribución, procesamiento, archivo, almacenamiento, eliminación, evaluación o control de la información.
 
-**1.5 Tratamiento:** Toda operación realizada con datos personales, como recopilación, producción, recepción, clasificación, utilización, acceso, reproducción, transmisión, distribución, procesamiento, archivo, almacenamiento, eliminación, evaluación o control de la información.
-
-**1.6 Encargado de Protección de Datos (DPO):** Persona designada por el controlador y operador para actuar como canal de comunicación entre el controlador, los titulares de datos y la Autoridad Nacional de Protección de Datos (ANPD).
+**1.5 Encargado de Protección de Datos (DPO):** Persona designada por el controlador y operador para actuar como canal de comunicación entre el controlador, los titulares de datos y la autoridad de protección de datos competente.
 
 ## 2. DATOS RECOPILADOS
 
@@ -30,16 +28,16 @@ Recopilamos solo los datos estrictamente necesarios para la prestación de servi
 
 Son los datos de registro proporcionados por el Empleador o por el propio Colaborador:
 
-- **Identificación:** Nombre completo, CPF, matrícula funcional, fecha de nacimiento.
+- **Identificación:** Nombre completo, documento de identidad, matrícula funcional, fecha de nacimiento.
 - **Contacto:** Dirección de correo electrónico y número de teléfono (corporativo o personal).
 - **Datos Profesionales:** Cargo, sector, datos del contrato de trabajo, jornada registrada.
 
 ### 2.2 Datos Recopilados Automáticamente (Uso del Sistema)
 
-Son datos generados durante el uso del sistema REP-P:
+Son datos generados durante el uso del sistema:
 
 - **Registros de Tiempo:** Horarios de entrada y salida, fechas, justificaciones, ausencias y firma electrónica.
-- **Geolocalización:** Coordenadas (latitud/longitud) en el momento del registro, recopiladas solo cuando es requerido por el Empleador, de acuerdo con el Art. 77 de la Ordenanza 671/2021.
+- **Geolocalización:** Coordenadas (latitud/longitud) en el momento del registro, recopiladas solo cuando es requerido por el Empleador.
 - **Datos del Dispositivo:** Dirección IP, modelo del dispositivo, sistema operativo, versión de la aplicación, ID del dispositivo (utilizados para auditoría, seguridad y prevención de fraude).
 - **Cookies y Tecnologías de Rastreo:** En nuestra versión web, utilizamos cookies técnicas esenciales para la gestión de sesión segura y el funcionamiento adecuado del sistema.
 
@@ -47,33 +45,33 @@ Son datos generados durante el uso del sistema REP-P:
 
 > **🔒 Importante sobre Biometría**
 >
-> Si el Empleador opta por la funcionalidad de reconocimiento facial para autenticación del registro de tiempo, ClockInIT recopilará y almacenará la imagen de su rostro o los datos biométricos derivados. El tratamiento de estos datos sensibles se realiza con el propósito específico de **prevención de fraude y garantía de la seguridad del proceso de registro de tiempo**, según lo previsto en LGPD.
+> Si el Empleador opta por la funcionalidad de reconocimiento facial para autenticación del registro de tiempo, ClockInIT recopilará y almacenará la imagen de su rostro o los datos biométricos derivados. El tratamiento de estos datos sensibles se realiza con el propósito específico de **prevención de fraude y garantía de la seguridad del proceso de registro de tiempo**, según lo previsto en la legislación de protección de datos aplicable.
 
 ## 3. FINALIDAD Y BASE LEGAL DEL TRATAMIENTO
 
-El tratamiento de sus datos personales se realiza siempre fundamentado en una base legal prevista en LGPD, como se detalla a continuación:
+El tratamiento de sus datos personales se realiza siempre fundamentado en una base legal prevista en la legislación de protección de datos aplicable, como se detalla a continuación:
 
 **Tabla 1 - Finalidad y Base Legal del Tratamiento de Datos**
 
-| Finalidad | Base Legal (LGPD) |
+| Finalidad | Base Legal |
 | --- | --- |
-| **Registro de Tiempo Electrónico**<br>Cumplir con los requisitos de la Ordenanza 671/2021 y CLT para el control de jornada. | Cumplimiento de Obligación Legal (Art. 7, II) y Ejecución de Contrato (Art. 7, V) |
-| **Identificación y Autenticación**<br>Garantizar que quien está registrando el tiempo es realmente el colaborador. | Prevención de Fraude y Seguridad (Art. 11, II, g) e Interés Legítimo |
-| **Auditoría e Inspección**<br>Generación de Archivo Fuente de Datos (AFD) y Comprobantes para el Ministerio de Trabajo. | Cumplimiento de Obligación Legal (Art. 7, II) |
-| **Soporte Técnico**<br>Resolver problemas de acceso o errores en la plataforma. | Ejecución de Contrato (Art. 7, V) |
-| **Mejora del Servicio**<br>Análisis de errores y rendimiento de la aplicación. | Interés Legítimo (Art. 7, IX) |
+| **Registro de Tiempo Electrónico**<br>Cumplir con los requisitos de la legislación laboral aplicable para el control de jornada. | Cumplimiento de Obligación Legal y Ejecución de Contrato |
+| **Identificación y Autenticación**<br>Garantizar que quien está registrando el tiempo es realmente el colaborador. | Prevención de Fraude y Seguridad e Interés Legítimo |
+| **Auditoría e Inspección**<br>Generación de informes y comprobantes de registro de tiempo para las autoridades competentes, cuando sea requerido por ley. | Cumplimiento de Obligación Legal |
+| **Soporte Técnico**<br>Resolver problemas de acceso o errores en la plataforma. | Ejecución de Contrato |
+| **Mejora del Servicio**<br>Análisis de errores y rendimiento de la aplicación. | Interés Legítimo |
 
 ## 4. COMPARTIR DATOS
 
 ClockInIT actúa como Operador y no comercializa sus datos personales. El compartir datos ocurre estrictamente en las siguientes situaciones:
 
 - **Con el Empleador (Controlador):** Para la gestión de nómina, banco de horas, inspección interna y cumplimiento de obligaciones laborales.
-- **Autoridades Gubernamentales:** Compartir obligatorio con el Ministerio de Trabajo, Hacienda Federal (eSocial) y Justicia del Trabajo, cuando sea requerido por ley.
+- **Autoridades Gubernamentales:** Compartir obligatorio con los organismos públicos y tribunales competentes, cuando sea requerido por ley.
 - **Socios de Infraestructura:** Proveedores de alojamiento en la nube (ej: AWS, Google Cloud) que garantizan alta disponibilidad y seguridad de los datos.
 
 ## 5. COOKIES
 
-Utilizamos cookies y tecnologías similares exclusivamente para el funcionamiento esencial del sistema REP-P:
+Utilizamos cookies y tecnologías similares exclusivamente para el funcionamiento esencial del sistema:
 
 - **Autenticación:** Mantener al Colaborador conectado durante la navegación.
 - **Seguridad:** Detectar y prevenir accesos sospechosos o no autorizados.
@@ -83,9 +81,9 @@ El Colaborador puede configurar su navegador para rechazar cookies, sin embargo,
 
 ## 6. ALMACENAMIENTO Y RETENCIÓN
 
-Sus datos se almacenan en servidores seguros, que pueden estar ubicados en Brasil o en el extranjero. En estos casos, garantizamos que la transferencia ocurra solo a países que proporcionen un grado adecuado de protección de datos.
+Sus datos se almacenan en servidores seguros, que pueden estar ubicados en su país o en el extranjero. En estos casos, garantizamos que la transferencia ocurra solo a países que proporcionen un grado adecuado de protección de datos.
 
-> **Período de Retención:** Los datos de registro de tiempo tienen períodos de retención definidos por la legislación laboral y fiscal, que generalmente se extienden por 5 (cinco) años o más. Incluso después de la terminación del Colaborador de la empresa, estos registros se mantienen para el cumplimiento de estas obligaciones legales. Estos datos también pueden ser preservados para cumplimiento de orden judicial, requerimiento de autoridad administrativa competente o previsión legal.
+> **Período de Retención:** Los datos de registro de tiempo tienen períodos de retención definidos por la legislación laboral y fiscal aplicable. Incluso después de la terminación del Colaborador de la empresa, estos registros se mantienen para el cumplimiento de estas obligaciones legales. Estos datos también pueden ser preservados para cumplimiento de orden judicial, requerimiento de autoridad administrativa competente o previsión legal.
 
 ## 7. SEGURIDAD DE LA INFORMACIÓN
 
@@ -95,11 +93,11 @@ ClockInIT adopta las mejores prácticas de seguridad de la información del merc
 - Controles de acceso restringidos, garantizando que solo el personal autorizado tenga acceso a los datos.
 - Monitoreo continuo de vulnerabilidades e implementación de correcciones inmediatas.
 - Copias de seguridad frecuentes para garantizar la disponibilidad y recuperación de datos.
-- Firma digital de los registros de tiempo para garantizar su integridad, autenticidad y no repudio, en conformidad con la Ordenanza 671/2021 del Ministerio de Trabajo y Previsión.
+- Firma digital de los registros de tiempo para garantizar su integridad, autenticidad y no repudio.
 
 ## 8. SUS DERECHOS (TITULAR DE LOS DATOS)
 
-El Colaborador, como Titular de los Datos, puede ejercer los derechos previstos en LGPD ante el **Controlador (su Empleador)** o, cuando sea aplicable, con ClockInIT. Los principales derechos incluyen:
+El Colaborador, como Titular de los Datos, puede ejercer los derechos previstos en la legislación de protección de datos aplicable ante el **Controlador (su Empleador)** o, cuando sea aplicable, con ClockInIT. Los principales derechos incluyen:
 
 - **Confirmación y Acceso:** Obtener la confirmación de la existencia de tratamiento y el acceso a sus datos.
 - **Corrección:** Solicitar la corrección de datos de registro incompletos, inexactos o desactualizados.
@@ -113,7 +111,7 @@ Para ejercer cualquiera de estos derechos, el Colaborador debe contactar con el 
 
 ## 9. NIÑOS Y ADOLESCENTES
 
-La plataforma REP-P no está destinada a menores de 18 (dieciocho) años, excepto en casos de contratación de jóvenes aprendices u otras formas de contrato de trabajo permitidas por la legislación brasileña. Cuando sea aplicable, la recopilación y el tratamiento de datos de menores observarán rigurosamente las normas laborales y de protección de datos vigentes.
+La plataforma no está destinada a menores de 18 (dieciocho) años, excepto en las formas de contrato de trabajo permitidas por la legislación aplicable. Cuando sea aplicable, la recopilación y el tratamiento de datos de menores observarán rigurosamente las normas laborales y de protección de datos vigentes.
 
 ## 10. CAMBIOS EN ESTA POLÍTICA
 
@@ -121,7 +119,7 @@ ClockInIT se reserva el derecho de actualizar esta Política de Privacidad peri�
 
 ## 11. ENCARGADO DE PROTECCIÓN DE DATOS (DPO)
 
-De conformidad con la LGPD, ClockInIT ha designado un Encargado de Protección de Datos para actuar como canal de comunicación entre el Controlador, los Titulares de Datos y la Autoridad Nacional de Protección de Datos (ANPD).
+ClockInIT ha designado un Encargado de Protección de Datos para actuar como canal de comunicación entre el Controlador, los Titulares de Datos y la autoridad de protección de datos competente.
 
 **Nombre:** Diogo da Silva de Paula
 

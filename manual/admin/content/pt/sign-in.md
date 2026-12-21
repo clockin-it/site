@@ -1,6 +1,14 @@
 # Entrar no sistema
 
+<!-- only: system -->
+
 O **Admin Web** é o sistema de quem **cuida do ponto** da empresa. Nele você cadastra as pessoas, escolhe como cada uma marca o ponto e vê quem marcou. Para marcar o **seu** ponto, use o [App clockin.it](../app/?lang=pt-BR#sign-in).
+
+<!-- only: wfs successfactors -->
+
+O **Admin Web** é o sistema de quem **cuida do ponto** da empresa. Nele você vê as pessoas, escolhe como cada uma marca o ponto e vê quem marcou. Para marcar o **seu** ponto, use o [App clockin.it](../app/?lang=pt-BR#sign-in).
+
+<!-- end -->
 
 ## Como abrir
 

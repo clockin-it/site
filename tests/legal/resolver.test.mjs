@@ -372,6 +372,31 @@ describe('files in /legal', () => {
     }
   });
 
+  it('default does not mention Brazilian laws or ordinances (they belong to the folder of a holding)', () => {
+    const brazilianLaw = /LGPD|13\.709|671\/2021|portaria|ordinance|ordenanza|\bCLT\b|REP-P|\bAFD\b|eSocial|ANPD|\bCPF\b|\bMTP\b|bra[sz]il/i;
+    for (const file of filesOf('default')) {
+      const text = readFileSync(path.join(LEGAL_DIR, 'default', file), 'utf8');
+      assert.equal(text.match(brazilianLaw)?.[0], undefined, `default/${file}`);
+    }
+  });
+
+  it('leroymerlin-bra has its own documents in every language, with the Brazilian laws', async () => {
+    const fetchFn = async (url) => {
+      const file = path.join(LEGAL_DIR, url.slice(BASE_URL.length));
+      return existsSync(file) ? response(200, 'text/markdown', readFileSync(file, 'utf8')) : response(404, 'text/html', SITE_INDEX);
+    };
+    for (const doc of DOCUMENTS) {
+      for (const [lang, name] of [['pt-BR', 'pt'], ['pt', 'pt'], ['es', 'es'], ['en-US', 'en_default'], ['fr', 'en_default']]) {
+        const own = await resolveDocument({ doc, holding: 'leroymerlin-bra', lang, baseUrl: BASE_URL, fetchFn });
+        assert.equal(own.path, `leroymerlin-bra/${doc}_${name}.md`);
+        assert.match(own.markdown, /LGPD/);
+        assert.match(own.markdown, /671\/2021/);
+        const standard = await resolveDocument({ doc, lang, baseUrl: BASE_URL, fetchFn });
+        assert.equal(standard.path, `default/${doc}_${name}.md`);
+      }
+    }
+  });
+
   it('every holding folder name is a valid slug', () => {
     for (const folder of folders.filter((f) => f !== 'default')) {
       assert.equal(normalizeHolding(folder), folder, `invalid holding folder: ${folder}`);

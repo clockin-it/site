@@ -1,6 +1,14 @@
 # Entrar al sistema
 
+<!-- only: system -->
+
 El **Admin Web** es el sistema de quien **cuida los marcajes** de la empresa. En él usted registra a las personas, elige cómo marca cada una y ve quién marcó. Para hacer **su propio** marcaje, use el [App clockin.it](../app/?lang=es#sign-in).
+
+<!-- only: wfs successfactors -->
+
+El **Admin Web** es el sistema de quien **cuida los marcajes** de la empresa. En él usted ve a las personas, elige cómo marca cada una y ve quién marcó. Para hacer **su propio** marcaje, use el [App clockin.it](../app/?lang=es#sign-in).
+
+<!-- end -->
 
 ## Cómo abrir
 

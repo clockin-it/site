@@ -2,7 +2,15 @@
 
 La Unidad Organizacional es una **parte de la compañía**, como "Ventas" o "Almacén". Está dentro de una [Compañía](#company), y los departamentos están dentro de ella. Vea en [Departamento](#department).
 
+<!-- only: system -->
+
 > Quien es **Admin. RR. HH.** puede cambiarla. Quien es **RR. HH.** solo puede mirar. ¿No encontró el botón? Cambie el Perfil a **Completo** en el [Menú del usuario](#user-menu).
+
+<!-- only: wfs successfactors -->
+
+> Las unidades vienen de **{provider}**, otro sistema de su empresa. Aquí usted **solo mira**. ¿No encontró el botón? Cambie el Perfil a **Completo** en el [Menú del usuario](#user-menu).
+
+<!-- end -->
 
 ## Cómo abrirla
 
@@ -15,10 +23,16 @@ La Unidad Organizacional es una **parte de la compañía**, como "Ventas" o "Alm
 ## La lista de unidades
 
 1. **Nombre:** escriba aquí para buscar una unidad.
+<!-- only: system -->
 2. **Lápiz:** cambia la unidad. Solo aparece para quien es **Admin. RR. HH.**
+<!-- only: wfs successfactors -->
+2. **Lápiz:** abre la unidad. Solo aparece para quien es **Admin. RR. HH.**
+<!-- end -->
 3. **Ojo:** muestra la unidad.
 
 ![La lista de unidades, con los números del 1 al 3](unit-list-wide.png)
+
+<!-- only: system -->
 
 ## Cómo pedir una unidad nueva
 
@@ -31,11 +45,27 @@ Solo el **soporte de clockin.it** crea una unidad. Por eso, usted no ve el botó
 
 > **¡Revise bien la compañía!** Después de creada, la unidad no cambia de compañía.
 
+<!-- only: wfs successfactors -->
+
+## ¿De dónde viene una unidad nueva?
+
+Se crea en **{provider}**, y clockin.it la copia de allá solo.
+
+1. Pida la unidad nueva a quien cuida de **{provider}**.
+2. Espere la próxima copia. No es en el mismo momento.
+3. Busque la unidad en la lista.
+
+<!-- end -->
+
 ## La pantalla de la unidad
 
 Haga clic en el **ojo**, en la lista, para ver:
 
+<!-- only: system -->
 1. **Editar:** cambia los datos.
+<!-- only: wfs successfactors -->
+1. **Editar:** abre los datos. Están en **gris**, porque vienen de **{provider}**.
+<!-- end -->
 2. **Información Básica:** el nombre y el código.
 3. **Marca:** la marca de la compañía.
 4. **Compañía:** la compañía donde está la unidad.
@@ -43,6 +73,8 @@ Haga clic en el **ojo**, en la lista, para ver:
 ![La pantalla de la unidad, con los números del 1 al 4](unit-view-wide.png)
 
 ## Cómo cambiar una unidad
+
+<!-- only: system -->
 
 En la lista, haga clic en el **lápiz** de la unidad y siga los números de la figura:
 
@@ -56,7 +88,31 @@ En la lista, haga clic en el **lápiz** de la unidad y siga los números de la f
 
 ![La pantalla para cambiar la unidad, con los números del 1 al 5](unit-edit-wide.png)
 
+<!-- only: wfs -->
+
+Cámbiela en **{provider}**, y no aquí. ¿Hizo clic en el **lápiz**? Todos los campos están en **gris**:
+
+1. **Aviso azul:** dice qué campos vienen de **{provider}**: la compañía, el código, el nombre y el status.
+
+Pida el cambio a quien cuida de **{provider}**. Después, aparece aquí solo.
+
+![La pantalla de la unidad con los campos en gris y el aviso azul, en el número 1](unit-wfs-edit-wide.png)
+
+<!-- only: successfactors -->
+
+Cámbiela en **{provider}**, y no aquí. ¿Hizo clic en el **lápiz**? Todos los campos están en **gris**:
+
+1. **Aviso azul:** dice qué campos vienen de **{provider}**: la compañía, el código, el nombre y el status.
+
+Pida el cambio a quien cuida de **{provider}**. Después, aparece aquí solo.
+
+![La pantalla de la unidad con los campos en gris y el aviso azul, en el número 1](unit-successfactors-edit-wide.png)
+
+<!-- end -->
+
 ## ¿Activa o inactiva?
+
+<!-- only: system -->
 
 - **Activo:** la unidad funciona normalmente.
 - **Inactivo:** nadie de esa unidad puede **marcar**. Las personas siguen registradas.
@@ -65,14 +121,33 @@ En la lista, haga clic en el **lápiz** de la unidad y siga los números de la f
 
 > **¡Cuidado!** ¿Usted trabaja en esa unidad? Si está inactiva, **usted tampoco entra** en el sistema.
 
+<!-- only: wfs successfactors -->
+
+El **Status** viene de **{provider}**.
+
+- **Activo:** la unidad funciona normalmente.
+- **Inactivo:** nadie de esa unidad puede **marcar**. Las personas siguen registradas.
+
+<!-- end -->
+
 ## Cómo cambiar a una persona de unidad
+
+<!-- only: system -->
 
 1. Abra a la persona en [Colaborador](#employee) y haga clic en **Editar**.
 2. Elija la **Unidad Organizacional** nueva.
 3. Elija otra vez el **Departamento** y el **Gerente**: el sistema borra los dos.
 4. Haga clic en **Guardar**.
 
+<!-- only: wfs successfactors -->
+
+La unidad de cada persona también viene de **{provider}**. Pida el cambio a quien cuida de él. Después, la unidad nueva aparece en [Colaborador](#employee).
+
+<!-- end -->
+
 ## Cómo borrar una unidad
+
+<!-- only: system -->
 
 Solo el **soporte de clockin.it** borra una unidad. Por eso, usted no ve el basurero.
 
@@ -81,6 +156,12 @@ Solo el **soporte de clockin.it** borra una unidad. Por eso, usted no ve el basu
 3. Hable con el soporte de clockin.it.
 
 > El sistema **no deja** borrar una unidad que tiene departamentos. En ese caso, cambie el Status a **Inactivo**. Vea en [Departamento](#department).
+
+<!-- only: wfs successfactors -->
+
+No se puede borrar una unidad aquí. Por eso, usted no ve el basurero. Viene de **{provider}**: hable con quien cuida de él.
+
+<!-- end -->
 
 ## Regla de marcaje para toda la unidad
 

@@ -1,8 +1,24 @@
 # Employee
 
+<!-- only: system -->
+
 An employee is **each person** who works at the company. On this screen you register people, change their details and choose how each one clocks in.
 
 > An **HR Admin** can register, change and delete. Someone in **HR** in Brazil can only look. Outside Brazil, they also change the human resources function and the Punching, with the **Edit Configuration** button in the list.
+
+<!-- only: wfs successfactors -->
+
+An employee is **each person** who works at the company. On this screen you see the people and choose how each one clocks in.
+
+<!-- only: wfs -->
+
+> The people come from **{provider}**, another system of your company. You don't register or delete them here. An **HR Admin** changes the photo, the human resources function and the Punching. Someone in **HR** changes the human resources function and the Punching, with the **Edit Configuration** button in the list.
+
+<!-- only: successfactors -->
+
+> The people come from **{provider}**, another system of your company. You don't register or delete them here. An **HR Admin** changes the photo, the human resources function and the Punching. Someone in **HR** can only look.
+
+<!-- end -->
 
 ## How to open it
 
@@ -14,15 +30,46 @@ An employee is **each person** who works at the company. On this screen you regi
 
 ## The list of people
 
+<!-- only: system -->
+
 1. **Name:** type here to look for someone.
 2. **Create:** registers a new person.
 3. **Pencil:** changes the person's details.
 4. **Eye:** only shows the details, without changing anything.
 5. **Trash can:** deletes the person.
 
+<!-- only: wfs -->
+
+1. **Name:** type here to look for someone.
+2. **Pencil:** changes what can be changed here.
+3. **Eye:** only shows the details, without changing anything.
+4. **Edit Configuration:** changes the person's human resources function and Punching.
+
+<!-- only: successfactors -->
+
+1. **Name:** type here to look for someone.
+2. **Pencil:** changes what can be changed here.
+3. **Eye:** only shows the details, without changing anything.
+
+<!-- end -->
+
 > Above the list there is the **Face AId** tab. It shows the registered faces, for people who clock in with their face.
 
+<!-- only: system -->
+
 ![The list of people, with the numbers 1 to 5](employee-list-wide.png)
+
+<!-- only: wfs -->
+
+![The list of people, with the numbers 1 to 4](employee-wfs-list-wide.png)
+
+<!-- only: successfactors -->
+
+![The list of people, with the numbers 1 to 3](employee-successfactors-list-wide.png)
+
+<!-- end -->
+
+<!-- only: system -->
 
 ## How to register a person
 
@@ -44,6 +91,47 @@ At the end of the screen, click **Save**.
 
 ![The screen to register a person, with the numbers 1 to 9](employee-create-wide.png)
 
+<!-- only: wfs successfactors -->
+
+## Where does a new person come from?
+
+They are registered in **{provider}**, and clockin.it copies them from there by itself.
+
+1. Ask the people who take care of **{provider}** to register the person.
+2. Wait for the next copy. It is not at the same moment.
+3. Look for the person in the list.
+
+## How to change a person's details
+
+In the list, click the person's **pencil** and follow the numbers in the picture:
+
+<!-- only: wfs -->
+
+1. **Punching:** how they clock in. It is explained below.
+2. **Blue message:** says which fields come from **{provider}**. They are **gray**.
+3. **Photo:** a photo of the person's face.
+4. **Human resources function:** says if the person takes care of HR in the system.
+5. **Save:** click here at the end. If you don't save, nothing changes.
+
+> Do you want to change a **gray** field, like the name, the email or the department? Ask the people who take care of **{provider}**. Then the change appears here by itself.
+
+![The screen to change a person, with the numbers 1 to 5](employee-wfs-edit-wide.png)
+
+<!-- only: successfactors -->
+
+1. **Punching:** how they clock in. It is explained below.
+2. **Blue message:** says which fields come from **{provider}**. They are **gray**.
+3. **Photo:** a photo of the person's face.
+4. **Others Identifications:** it can stay empty.
+5. **Human resources function:** says if the person takes care of HR in the system.
+6. **Save:** click here at the end. If you don't save, nothing changes.
+
+> Do you want to change a **gray** field, like the name, the email or the department? Ask the people who take care of **{provider}**. Then the change appears here by itself.
+
+![The screen to change a person, with the numbers 1 to 6](employee-successfactors-edit-wide.png)
+
+<!-- end -->
+
 ## Human resources function
 
 - **None:** the person does not take care of HR. This is normal for almost everyone.
@@ -56,6 +144,12 @@ At the end of the screen, click **Save**.
 
 ## Punching: do they clock in or not?
 
+<!-- only: wfs successfactors -->
+
+The **Punching** field comes from **{provider}**. Is it wrong? Talk to the people who take care of it.
+
+<!-- end -->
+
 - **Enabled:** the person clocks in.
 - **Disabled:** the person **does not clock in anywhere**.
 
@@ -65,6 +159,8 @@ Do you want to see who punched this month? See the [Punching Report](#punching-r
 
 ## The person's screen
 
+<!-- only: system -->
+
 1. **Data:** who they are and where they work.
 2. **Punching:** how they clock in.
 3. [Schedule](#schedule): the days and hours they work.
@@ -72,9 +168,38 @@ Do you want to see who punched this month? See the [Punching Report](#punching-r
 5. **Delete:** deletes the person.
 6. **Generation of Proof:** makes the proof of their punches. It only appears for Brazil.
 
+<!-- only: wfs -->
+
+1. **Data:** who they are and where they work.
+2. **Punching:** how they clock in.
+3. [Schedule](#schedule): the days and hours they work.
+4. **Edit:** changes what can be changed here.
+
+<!-- only: successfactors -->
+
+1. **Data:** who they are and where they work.
+2. **Punching:** how they clock in.
+3. [Schedule](#schedule): the days and hours they work.
+4. **Edit:** changes what can be changed here.
+5. **Generation of Proof:** makes the proof of their punches.
+
+<!-- end -->
+
 > You may also see the button **Create account** or **Reset password**. It makes a **temporary password** for you to give to the person. The password appears **only once**: copy it before closing. <!-- See how the person uses it in [Signing in](#sign-in). -->
 
+<!-- only: system -->
+
 ![The person's screen, with the numbers 1 to 6](employee-view-wide.png)
+
+<!-- only: wfs -->
+
+![The person's screen, with the numbers 1 to 4](employee-wfs-view-wide.png)
+
+<!-- only: successfactors -->
+
+![The person's screen, with the numbers 1 to 5](employee-successfactors-view-wide.png)
+
+<!-- end -->
 
 ## Punching Config just for this person
 
@@ -110,8 +235,19 @@ Example: John's group does **not** clock in on the web, but John needs to.
 
 ## When the person leaves the company
 
+<!-- only: system -->
+
 1. Click **Edit**.
 2. In **Dismissed At**, put the last day of work.
 3. Click **Save**.
 
 > **Don't delete** people who left: this way the history is kept. The system does not even let you delete someone who already has records, such as the ones in [Time punches](#punching).
+
+<!-- only: wfs successfactors -->
+
+The last day of work comes from **{provider}**. You don't need to do anything here.
+
+1. The people who take care of **{provider}** put the last day of work there.
+2. After the next copy, it appears here, in **Dismissed At**.
+
+<!-- end -->

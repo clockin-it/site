@@ -1,8 +1,24 @@
 # Colaborador
 
+<!-- only: system -->
+
 Colaborador es **cada persona** que trabaja en la empresa. En esta pantalla usted registra a las personas, cambia sus datos y elige cómo marca cada una.
 
 > Quien es **Admin. RR. HH.** puede registrar, cambiar y borrar. Quien es **RR. HH.** en Brasil solo puede mirar. Fuera de Brasil, también cambia la función de recursos humanos y el Marcaje, con el botón **Editar Configuración** de la lista.
+
+<!-- only: wfs successfactors -->
+
+Colaborador es **cada persona** que trabaja en la empresa. En esta pantalla usted ve a las personas y elige cómo marca cada una.
+
+<!-- only: wfs -->
+
+> Las personas vienen de **{provider}**, otro sistema de su empresa. Aquí usted no las registra ni las borra. Quien es **Admin. RR. HH.** cambia la foto, la función de recursos humanos y el Marcaje. Quien es **RR. HH.** cambia la función de recursos humanos y el Marcaje, con el botón **Editar Configuración** de la lista.
+
+<!-- only: successfactors -->
+
+> Las personas vienen de **{provider}**, otro sistema de su empresa. Aquí usted no las registra ni las borra. Quien es **Admin. RR. HH.** cambia la foto, la función de recursos humanos y el Marcaje. Quien es **RR. HH.** solo puede mirar.
+
+<!-- end -->
 
 ## Cómo abrirlo
 
@@ -14,15 +30,46 @@ Colaborador es **cada persona** que trabaja en la empresa. En esta pantalla uste
 
 ## La lista de personas
 
+<!-- only: system -->
+
 1. **Nombre:** escriba aquí para buscar a alguien.
 2. **Crear:** registra a una persona nueva.
 3. **Lápiz:** cambia los datos de la persona.
 4. **Ojo:** solo muestra los datos, sin cambiar nada.
 5. **Basurero:** borra a la persona.
 
+<!-- only: wfs -->
+
+1. **Nombre:** escriba aquí para buscar a alguien.
+2. **Lápiz:** cambia lo que se puede cambiar aquí.
+3. **Ojo:** solo muestra los datos, sin cambiar nada.
+4. **Editar Configuración:** cambia la función de recursos humanos y el Marcaje de la persona.
+
+<!-- only: successfactors -->
+
+1. **Nombre:** escriba aquí para buscar a alguien.
+2. **Lápiz:** cambia lo que se puede cambiar aquí.
+3. **Ojo:** solo muestra los datos, sin cambiar nada.
+
+<!-- end -->
+
 > Encima de la lista está la pestaña **Face AId**. Muestra los rostros registrados, para quien marca con el rostro.
 
+<!-- only: system -->
+
 ![La lista de personas, con los números del 1 al 5](employee-list-wide.png)
+
+<!-- only: wfs -->
+
+![La lista de personas, con los números del 1 al 4](employee-wfs-list-wide.png)
+
+<!-- only: successfactors -->
+
+![La lista de personas, con los números del 1 al 3](employee-successfactors-list-wide.png)
+
+<!-- end -->
+
+<!-- only: system -->
 
 ## Cómo registrar a una persona
 
@@ -44,6 +91,47 @@ Al final de la pantalla, haga clic en **Guardar**.
 
 ![La pantalla para registrar a una persona, con los números del 1 al 9](employee-create-wide.png)
 
+<!-- only: wfs successfactors -->
+
+## ¿De dónde viene una persona nueva?
+
+Se registra en **{provider}**, y clockin.it la copia de allá solo.
+
+1. Pida el registro a quien cuida de **{provider}**.
+2. Espere la próxima copia. No es en el mismo momento.
+3. Busque a la persona en la lista.
+
+## Cómo cambiar los datos de una persona
+
+En la lista, haga clic en el **lápiz** de la persona y siga los números de la figura:
+
+<!-- only: wfs -->
+
+1. **Marcaje:** cómo marca. Está explicado más abajo.
+2. **Aviso azul:** dice qué campos vienen de **{provider}**. Están en **gris**.
+3. **Foto:** la foto del rostro de la persona.
+4. **Función de recursos humanos:** dice si la persona cuida de RR. HH. en el sistema.
+5. **Guardar:** haga clic aquí al final. Si no guarda, nada cambia.
+
+> ¿Quiere cambiar un campo **gris**, como el nombre, el correo o el departamento? Pídalo a quien cuida de **{provider}**. Después, el cambio aparece aquí solo.
+
+![La pantalla para cambiar a una persona, con los números del 1 al 5](employee-wfs-edit-wide.png)
+
+<!-- only: successfactors -->
+
+1. **Marcaje:** cómo marca. Está explicado más abajo.
+2. **Aviso azul:** dice qué campos vienen de **{provider}**. Están en **gris**.
+3. **Foto:** la foto del rostro de la persona.
+4. **Otras Identificaciones:** puede quedar vacío.
+5. **Función de recursos humanos:** dice si la persona cuida de RR. HH. en el sistema.
+6. **Guardar:** haga clic aquí al final. Si no guarda, nada cambia.
+
+> ¿Quiere cambiar un campo **gris**, como el nombre, el correo o el departamento? Pídalo a quien cuida de **{provider}**. Después, el cambio aparece aquí solo.
+
+![La pantalla para cambiar a una persona, con los números del 1 al 6](employee-successfactors-edit-wide.png)
+
+<!-- end -->
+
 ## Función de recursos humanos
 
 - **Ninguno:** la persona no cuida de RR. HH. Es lo normal para casi todos.
@@ -56,6 +144,12 @@ Al final de la pantalla, haga clic en **Guardar**.
 
 ## Registro de marcaje: ¿marca o no marca?
 
+<!-- only: wfs successfactors -->
+
+El **Registro de marcaje** viene de **{provider}**. ¿Está mal? Hable con quien cuida de él.
+
+<!-- end -->
+
 - **Habilitado:** la persona marca.
 - **Deshabilitado:** la persona **no marca en ningún lugar**.
 
@@ -65,6 +159,8 @@ Al final de la pantalla, haga clic en **Guardar**.
 
 ## La pantalla de la persona
 
+<!-- only: system -->
+
 1. **Datos:** quién es y dónde trabaja.
 2. **Marcaje:** cómo marca.
 3. [Escala](#schedule): los días y los horarios de trabajo.
@@ -72,9 +168,38 @@ Al final de la pantalla, haga clic en **Guardar**.
 5. **Eliminar:** borra a la persona.
 6. **Generación de Justificante:** hace el comprobante de sus marcajes. Solo aparece para Brasil.
 
+<!-- only: wfs -->
+
+1. **Datos:** quién es y dónde trabaja.
+2. **Marcaje:** cómo marca.
+3. [Escala](#schedule): los días y los horarios de trabajo.
+4. **Editar:** cambia lo que se puede cambiar aquí.
+
+<!-- only: successfactors -->
+
+1. **Datos:** quién es y dónde trabaja.
+2. **Marcaje:** cómo marca.
+3. [Escala](#schedule): los días y los horarios de trabajo.
+4. **Editar:** cambia lo que se puede cambiar aquí.
+5. **Generación de Justificante:** hace el comprobante de sus marcajes.
+
+<!-- end -->
+
 > También puede aparecer el botón **Crear cuenta** o **Restablecer contraseña**. Hace una **contraseña provisional** para que usted se la entregue a la persona. La contraseña aparece **una sola vez**: cópiela antes de cerrar. <!-- Vea cómo la usa la persona en [Entrar al sistema](#sign-in). -->
 
+<!-- only: system -->
+
 ![La pantalla de la persona, con los números del 1 al 6](employee-view-wide.png)
+
+<!-- only: wfs -->
+
+![La pantalla de la persona, con los números del 1 al 4](employee-wfs-view-wide.png)
+
+<!-- only: successfactors -->
+
+![La pantalla de la persona, con los números del 1 al 5](employee-successfactors-view-wide.png)
+
+<!-- end -->
 
 ## Configuración de Marcaje solo de esta persona
 
@@ -110,8 +235,19 @@ Ejemplo: el grupo de Juan **no** marca por la web, pero Juan lo necesita.
 
 ## Cuando la persona sale de la empresa
 
+<!-- only: system -->
+
 1. Haga clic en **Editar**.
 2. En **Despedido En**, ponga el último día de trabajo.
 3. Haga clic en **Guardar**.
 
 > **No borre** a quien salió: así se guarda el historial. El sistema ni siquiera deja borrar a quien ya tiene registros, como los de la pantalla [Marcajes](#punching).
+
+<!-- only: wfs successfactors -->
+
+El último día de trabajo viene de **{provider}**. Usted no tiene que hacer nada aquí.
+
+1. Quien cuida de **{provider}** pone allá el último día de trabajo.
+2. Después de la próxima copia, aparece aquí, en **Despedido En**.
+
+<!-- end -->

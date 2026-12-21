@@ -1,4 +1,6 @@
 // First page of the manual: the person chooses which app they want to learn.
+import { currentHolding } from '../legal/holding.js';
+import { buildQuery } from '../legal/resolver.js';
 import { APPS, appIcon } from './apps.js';
 import { LANG_CODE, applyTexts, currentLang, saveLang, setupLanguageMenu, showLanguage } from './shared.js';
 
@@ -26,11 +28,13 @@ const TEXTS = {
   },
 };
 
+const holding = currentHolding();
+
 function card(app, lang) {
   const item = document.createElement('li');
   const box = document.createElement(app.href ? 'a' : 'div');
   box.className = app.href ? 'card' : 'card card-soon';
-  if (app.href) box.href = `${app.href}?lang=${LANG_CODE[lang]}`;
+  if (app.href) box.href = `${app.href}${buildQuery({ holding, lang: LANG_CODE[lang] })}`;
   box.innerHTML = `${appIcon(app, 56, 'card-icon')}
     <strong class="card-name">${app.name[lang]}</strong>
     <span class="card-about">${app.about[lang]}</span>

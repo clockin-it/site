@@ -1,20 +1,20 @@
 # Términos de Uso ClockIn.IT
 
-*Última actualización: 20 de Diciembre de 2025 · Ordenanza nº 671/2021 MTP*
+*Última actualización: 21 de Diciembre de 2026*
 
-Bienvenido al sistema **ClockInIT REP-P**. Estos Términos de Uso rigen el acceso y uso de nuestra plataforma de Registro Electrónico de Tiempo vía Programa. AL ACCEDER O UTILIZAR NUESTRO SERVICIO, USTED MANIFIESTA SU ACEPTACIÓN Y ACUERDO EXPRESO CON ESTOS TÉRMINOS.
+Bienvenido al sistema **ClockInIT**. Estos Términos de Uso rigen el acceso y uso de nuestra plataforma de Registro Electrónico de Tiempo. AL ACCEDER O UTILIZAR NUESTRO SERVICIO, USTED MANIFIESTA SU ACEPTACIÓN Y ACUERDO EXPRESO CON ESTOS TÉRMINOS.
 
 ## 1. OBJETO
 
-Estos Términos tienen por objeto regir el acceso y uso del software ClockInIT REP-P, un sistema SaaS (Software as a Service) para **Registro Electrónico de Tiempo vía Programa (REP-P)**, debidamente aprobado y en estricto cumplimiento con la Ordenanza nº 671/2021 del Ministerio de Trabajo y Seguridad Social (MTP).
+Estos Términos tienen por objeto regir el acceso y uso del software ClockInIT, un sistema SaaS (Software as a Service) para **Registro Electrónico de Tiempo**.
 
 > **🎯 Propósito del Servicio**
 >
-> El Servicio tiene como objetivo permitir el registro seguro, auditable y completo de las horas de trabajo, generando el Comprobante de Registro de Tiempo del Empleado y el Archivo Fuente de Datos (AFD) para fines fiscales y laborales.
+> El Servicio tiene como objetivo permitir el registro seguro, auditable y completo de las horas de trabajo, generando comprobantes e informes de registro de tiempo para fines fiscales y laborales, de acuerdo con la legislación aplicable.
 
 ## 2. LICENCIA DE USO
 
-El software ClockInIT REP-P es propiedad intelectual de CLOCK IN IT LTDA. Otorgamos al Usuario una licencia personal, mundial, revocable, no exclusiva, intransferible y limitada para acceder y usar el software estrictamente para fines de registro de tiempo profesional.
+El software ClockInIT es propiedad intelectual de CLOCK IN IT LTDA. Otorgamos al Usuario una licencia personal, mundial, revocable, no exclusiva, intransferible y limitada para acceder y usar el software estrictamente para fines de registro de tiempo profesional.
 
 ### 2.1 Restricciones de Uso
 
@@ -31,7 +31,7 @@ El Usuario se compromete a utilizar el Servicio de manera ética y legal, de acu
 
 ### 3.1 Veracidad y Personalidad
 
-> Registrar solo sus propias horas de trabajo. El registro de tiempo por terceros o para terceros se considera **fraude laboral grave**, según el Art. 4 de la Ordenanza nº 671/2021.
+> Registrar solo sus propias horas de trabajo. El registro de tiempo por terceros o para terceros se considera **fraude laboral grave**.
 
 ### 3.2 Credenciales de Acceso
 
@@ -83,7 +83,7 @@ En la máxima medida permitida por la ley, ClockInIT no será responsable de da�
 
 ## 7. PRIVACIDAD Y PROTECCIÓN DE DATOS
 
-El uso del Servicio está intrínsecamente vinculado a nuestra [Política de Privacidad](privacy-policy.html), que detalla cómo recopilamos, procesamos y protegemos sus datos personales (incluidos datos biométricos y de geolocalización), de acuerdo con la Ley General de Protección de Datos (LGPD). Al aceptar estos Términos, el Usuario declara estar al tanto y de acuerdo con el procesamiento de sus datos según la Política de Privacidad.
+El uso del Servicio está intrínsecamente vinculado a nuestra [Política de Privacidad](privacy-policy.html), que detalla cómo recopilamos, procesamos y protegemos sus datos personales (incluidos datos biométricos y de geolocalización), de acuerdo con la legislación de protección de datos aplicable. Al aceptar estos Términos, el Usuario declara estar al tanto y de acuerdo con el procesamiento de sus datos según la Política de Privacidad.
 
 ## 8. CAMBIOS EN LOS TÉRMINOS
 
@@ -97,7 +97,7 @@ Si alguna disposición de estos Términos se considera inválida o inaplicable p
 
 ### 9.2 Ley Aplicable y Foro
 
-Estos Términos se rigen e interpretan de acuerdo con las leyes de la República Federativa de Brasil. Se elige el foro del Distrito de Marília, Estado de São Paulo, para resolver cualquier disputa o controversia derivada de estos Términos, con renuncia expresa a cualquier otro, por más privilegiado que sea.
+Estos Términos se rigen e interpretan de acuerdo con las leyes del lugar de la sede de CLOCK IN IT LTDA, indicada en la sección 10. Se elige el foro de la sede de CLOCK IN IT LTDA para resolver cualquier disputa o controversia derivada de estos Términos, con renuncia expresa a cualquier otro, por más privilegiado que sea.
 
 ## 10. INFORMACIÓN DE CONTACTO
 
