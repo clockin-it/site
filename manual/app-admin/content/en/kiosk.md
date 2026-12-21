@@ -119,7 +119,7 @@ The old code may still work **for a while**. The window says until when.
 
 The Kiosk **always stops** the fraud, like using another person's photo. This option only says if it **tells** the system:
 
-- **Inherit:** this Kiosk does not answer, and the rule of the company and of the groups counts. It is the best one for almost everybody.
+- **Inherit:** it is not set in this Kiosk. The rule of the company and of the groups counts. It is the best one for almost everybody.
 - **Off:** does not tell.
 - **On:** tells.
 - **On, with the position:** tells, and says the place.

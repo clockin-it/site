@@ -119,7 +119,7 @@ O código antigo ainda pode funcionar **por um tempo**. A janela diz até quando
 
 O Kiosk **sempre impede** a fraude, como usar a foto de outra pessoa. Esta opção só diz se ele **avisa** o sistema:
 
-- **Herdar:** este Kiosk não responde, e vale a regra da empresa e dos grupos. É o melhor para quase todo mundo.
+- **Herdar:** não está configurado neste Kiosk. Vale a regra da empresa e dos grupos. É o melhor para quase todo mundo.
 - **Desligado:** não avisa.
 - **Ligado:** avisa.
 - **Ligado, com a posição:** avisa e diz o lugar.

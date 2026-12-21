@@ -91,20 +91,20 @@ Al final de la pantalla, haga clic en **Guardar**.
 
 ## ¿Quién manda?
 
-El sistema pregunta **de arriba hacia abajo** y obedece **al primero que responde**.
+Vale la configuración que está **más arriba** en esta lista:
 
 <ol class="ladder">
-<li><span><strong>Grupo Empresarial.</strong> Les gana a todos.</span></li>
-<li><span><strong>Colaborador</strong> (esta pantalla). Les gana a los grupos.</span></li>
-<li><span><strong><a href="#employees-group">Grupo de Colaboradores.</a></strong> Se le pregunta si los dos de arriba no respondieron.</span></li>
+<li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> <strong>Manda en todo.</strong> Lo que está configurado allí vale para todos.</span></li>
+<li><span><strong>Colaborador</strong> (esta pantalla). Vale solo para esta persona, y <strong>le gana al grupo</strong>.</span></li>
+<li><span><strong><a href="#employees-group">Grupo de Colaboradores.</a></strong> Se usa en lo que no está configurado en los dos de arriba.</span></li>
 </ol>
 
 Ejemplo: el grupo de Juan **no** marca por la web, pero Juan lo necesita.
 
 | Grupo Empresarial | Colaborador (Juan) | Grupo de Colaboradores | ¿Juan puede? |
 | --- | --- | --- | --- |
-| ↓ Heredar | **✓ Activo** | ✕ Inactivo | **Sí.** El registro de Juan le ganó al grupo. |
-| **✕ Inactivo** | ✓ Activo | ✕ Inactivo | **No.** El Grupo Empresarial respondió primero. |
+| ↓ Heredar | **✓ Activo** | ✕ Inactivo | **Sí.** Juan le gana al grupo. |
+| **✕ Inactivo** | ✓ Activo | ✕ Inactivo | **No.** El Grupo Empresarial manda en todo. |
 
 > ¿Cambió algo aquí y no pasó nada? Revise dos cosas: ¿el **Registro de marcaje** de la persona está Habilitado? En el **Grupo Empresarial**, ¿esa opción está en la **flecha azul**?
 

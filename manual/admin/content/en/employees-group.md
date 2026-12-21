@@ -57,30 +57,30 @@ Click **Create** and follow the numbers in the picture:
 
 ## The rules of the group
 
-The Punching Config of the group has **the same options** as the Holding. The answer applies only to the people in the group:
+The Punching Config of the group has **the same options** as the Holding. What you set here applies only to the people in the group:
 
-- **Blue arrow (Inherit):** "this group doesn't answer". The system asks the next one.
-- **Green check (Active):** "yes, for the group".
-- **Red X (Inactive):** "no, for the group".
-- **Pencil (Override):** "I answer". Choose the answer right below.
+- **Blue arrow (Inherit):** **it is not set in this group**. The next group of the person counts, if they have another one.
+- **Green check (Active):** on for the group.
+- **Red X (Inactive):** off for the group.
+- **Pencil (Override):** set it here. Choose the option right below.
 
 > Want to know what each option does? It is all explained in [Holding](#holding).
 
 ## Who is the boss?
 
-The system asks **from top to bottom** and obeys **the first one that answers**.
+The setting **higher up** in this list counts:
 
 <ol class="ladder">
-<li><span><strong>Holding.</strong> Beats all the others.</span></li>
-<li><span><strong><a href="#employee">Employee.</a></strong> The person's own record.</span></li>
-<li><span><strong>Employees Group</strong> (this screen). It is asked if the two above did not answer.</span></li>
+<li><span><strong><a href="#holding">Holding.</a></strong> <strong>It rules everything.</strong> What is set there applies to everyone.</span></li>
+<li><span><strong><a href="#employee">Employee.</a></strong> Applies only to that person, and <strong>beats the group</strong>.</span></li>
+<li><span><strong>Employees Group</strong> (this screen). It is used for what is not set in the two above.</span></li>
 </ol>
 
-> Changed the group and nothing happened? Someone above answered first. Look at the **Holding** and then at the **person's** record.
+> Changed the group and nothing happened? This option is already set higher up. Look at the **Holding** and then at the **person's** record.
 
 ## What if the person is in two groups?
 
-It can happen: John is in his department's group and also in his company's group. The system first asks the group **closest to the person**:
+It can happen: John is in his department's group and also in his company's group. The group **closest to the person** counts, the one higher up in this list:
 
 <ol class="ladder ladder-flat">
 <li><span>Group of <strong>Employees</strong>, with the person's name</span></li>
@@ -95,9 +95,9 @@ It can happen: John is in his department's group and also in his company's group
 | Department group | Company group | Can John clock in on the web? |
 | --- | --- | --- |
 | **✕ Inactive** | ✓ Active | **No.** The department is closer to him. |
-| ↓ Inherit | **✓ Active** | **Yes.** The department did not answer. |
+| ↓ Inherit | **✓ Active** | **Yes.** It is not set in the department. |
 
-> **Be careful!** The **Holding** screen is the **strongest** of all. The group type **All Business Groups** is the **weakest**: it only counts when nobody else answered. It is great for the general rule, which can have exceptions.
+> **Be careful!** The **Holding** screen is the **strongest** of all. The group type **All Business Groups** is the **weakest**: it only counts for what is not set anywhere else. It is great for the general rule, which can have exceptions.
 
 ## How to change a group
 

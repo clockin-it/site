@@ -98,7 +98,7 @@ Mire el **puntito** al lado del nombre, en **Colaboradores Vinculados**:
 
 1. ¿Está en uno de los **grupos** del Kiosk? Vea [Grupo de Colaboradores](#employees-group).
 2. ¿Su **Registro de marcaje** está **Habilitado**? Vea [Colaborador](#employee).
-3. ¿El **Marcaje en Kiosk** está encendido para ella? Primero responde el [Grupo Empresarial](#holding), después el Colaborador, después el grupo.
+3. ¿El **Marcaje en Kiosk** está encendido para ella? Primero manda el [Grupo Empresarial](#holding), después el Colaborador, después el grupo.
 4. ¿Su **rostro** está registrado? Mire la pestaña **Face AId**, en la pantalla [Colaborador](#employee).
 5. ¿Lo arregló ahora? En el dispositivo, toque el **logo** y después **Sincronizar**. Así recibe las novedades.
 
@@ -131,21 +131,21 @@ Para usarlo: en el dispositivo, toque el **logo**, después **Administrar**, y e
 
 El Kiosk **siempre impide** el fraude, como usar la foto de otra persona. Esta opción solo dice si **avisa** al sistema. Los avisos aparecen en [Fraude de Marcación](#punching-fraud).
 
-- **Flecha azul (Heredar):** "este Kiosk no responde". El sistema le pregunta al siguiente.
-- **Lápiz (Sobrescribir):** "yo respondo". Elija **Desactivado**, **Activado** o **Activado, con la posición**.
+- **Flecha azul (Heredar):** **no está configurado en este Kiosk**. Vale el siguiente de la lista de abajo.
+- **Lápiz (Sobrescribir):** configurar aquí. Elija **Desactivado**, **Activado** o **Activado, con la posición**.
 
-El sistema pregunta **de arriba hacia abajo** y obedece **al primero que responde**:
+Vale la configuración que está **más arriba** en esta lista:
 
 <ol class="ladder">
-<li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> Les gana a todos.</span></li>
-<li><span><strong>Kiosk</strong> (esta pantalla). Se le pregunta si el Grupo Empresarial no respondió.</span></li>
+<li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> <strong>Manda en todo.</strong> Lo que está configurado allí vale para todos los Kiosks.</span></li>
+<li><span><strong>Kiosk</strong> (esta pantalla). Se usa si no está configurado en el Grupo Empresarial.</span></li>
 <li><span><strong>Grupos vinculados al Kiosk.</strong> Si son varios, vale el informe <strong>más completo</strong>.</span></li>
 <li><span>El grupo <strong><a href="#employees-group">Todo Grupo Empresarial.</a></strong> Es el más débil.</span></li>
 </ol>
 
-¿Nadie respondió? Entonces queda **desactivado**.
+¿No está configurado en ningún lugar? Entonces queda **desactivado**.
 
-> En la lista, **Heredar (activado)** quiere decir: este Kiosk no respondió, y la respuesta que vale es "activado".
+> En la lista, **Heredar (activado)** quiere decir: no está configurado en este Kiosk, y lo que vale es "activado", que vino de otro lugar de la lista.
 
 ## El Kiosk no usa valla
 

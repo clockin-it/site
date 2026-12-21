@@ -1,6 +1,6 @@
 # Grupo Empresarial
 
-El Grupo Empresarial es la **caja más grande**. Dentro de él están las [marcas](#brand), las [empresas](#company) y las personas. En esta pantalla usted ve sus datos y elige **las reglas de marcaje más fuertes del sistema**.
+El Grupo Empresarial es la **caja más grande**. Dentro de él están las [marcas](#brand), las [empresas](#company) y los [colaboradores](#employee). En esta pantalla usted ve sus datos y elige **las reglas de marcaje más fuertes del sistema**.
 
 > Solo quien es **Admin. RR. HH.** usa esta pantalla. ¿Usted lo es y no encontró el botón? Cambie el Perfil a **Completo** en el [Menú del usuario](#user-menu).
 
@@ -31,7 +31,7 @@ Qué es cada campo:
 - **Nombre:** el nombre del grupo.
 - **Nombre, Correo Electrónico y Teléfono del Contacto:** la persona con quien hablar.
 - **Idioma predeterminado:** la lengua de los correos que envía el sistema. Vale cuando la empresa y la marca no eligieron otra.
-- **Zona Horaria:** la hora del lugar donde está el grupo. Cambiarla aquí **no cambia** las empresas que ya existen.
+- **Zona Horaria:** la hora del lugar donde está el grupo.
 - **CPF del responsable predeterminado:** el CPF de quien responde por lo que el sistema registra solo. Solo vale para Brasil.
 
 > Un campo **gris** no se puede cambiar.
@@ -40,42 +40,40 @@ Qué es cada campo:
 
 ## Configuración de Marcaje: ¿quién manda?
 
-La Configuración de Marcaje aparece en **tres lugares**. Si cada uno dice una cosa, ¿quién manda? El sistema pregunta **de arriba hacia abajo** y obedece **al primero que responde**.
+La Configuración de Marcaje aparece en **tres lugares**. Si cada uno está de una manera, vale la configuración que está **más arriba** en esta lista:
 
 <ol class="ladder">
-<li><span><strong>Grupo Empresarial</strong> (esta pantalla). Les gana a todos. Lo que usted elige aquí vale para <strong>todas las personas</strong>.</span></li>
-<li><span><strong><a href="#employee">Colaborador.</a></strong> Vale solo para esa persona. Se le pregunta si el Grupo Empresarial no respondió.</span></li>
-<li><span><strong><a href="#employees-group">Grupo de Colaboradores.</a></strong> Vale para las personas de ese grupo. Se le pregunta si los dos de arriba no respondieron.</span></li>
+<li><span><strong>Grupo Empresarial</strong> (esta pantalla). <strong>Manda en todo.</strong> Lo que está configurado aquí vale para todos los colaboradores.</span></li>
+<li><span><strong><a href="#employee">Colaborador.</a></strong> Vale solo para esa persona, y <strong>le gana al grupo</strong>. Se usa en lo que no está configurado en el Grupo Empresarial.</span></li>
+<li><span><strong><a href="#employees-group">Grupo de Colaboradores.</a></strong> Vale para las personas de ese grupo. Se usa en lo que no está configurado en los dos de arriba.</span></li>
 </ol>
 
-¿Nadie respondió? Entonces queda **desactivado**.
+> Esto vale para **cada opción, una por una**. Usted puede configurar una opción aquí y dejar las otras para el Colaborador o para el grupo.
 
-> El sistema hace esa pregunta para **cada opción, una por una**. Usted puede mandar en una opción aquí y dejar las otras para los de abajo.
+## Cómo configurar: flecha, marca o X
 
-## Cómo responder: flecha, marca o X
+- **Flecha azul (Heredar):** **no está configurado aquí**. Vale lo que está configurado en el Colaborador o en el grupo.
+- **Marca verde (Activo):** activado para todos.
+- **X roja (Inactivo):** desactivado para todos.
 
-- **Flecha azul (Heredar):** "yo no respondo". El sistema le pregunta al siguiente, abajo.
-- **Marca verde (Activo):** "sí, para todos".
-- **X roja (Inactivo):** "no, para nadie".
+Algunas opciones tienen un **lápiz** en lugar de la marca y la X. El lápiz (Sobrescribir) quiere decir: configurar aquí. Haga clic en él y elija la opción justo debajo.
 
-Algunas opciones tienen un **lápiz** en lugar de la marca y la X. El lápiz (Sobrescribir) quiere decir: "yo respondo". Haga clic en él y elija la respuesta justo debajo.
+![La flecha azul elegida](holding-inherit.png "Flecha azul: no configurado aquí")
 
-![La flecha azul elegida](holding-inherit.png "Flecha azul: pregunte al siguiente")
+![La marca verde elegida](holding-on.png "Marca verde: activado para todos")
 
-![La marca verde elegida](holding-on.png "Marca verde: sí, para todos")
-
-![La X roja elegida](holding-off.png "X roja: no, para nadie")
+![La X roja elegida](holding-off.png "X roja: desactivado para todos")
 
 ## Ejemplo: ¿Juan puede marcar por la web?
 
 | Grupo Empresarial | Colaborador (Juan) | Grupo de Colaboradores | ¿Juan puede? |
 | --- | --- | --- | --- |
-| **✕ Inactivo** | ✓ Activo | ✓ Activo | **No.** El Grupo Empresarial respondió primero. |
-| ↓ Heredar | **✓ Activo** | ✕ Inactivo | **Sí.** Valió el registro de Juan. |
+| **✕ Inactivo** | ✓ Activo | ✓ Activo | **No.** El Grupo Empresarial manda en todo. |
+| ↓ Heredar | **✓ Activo** | ✕ Inactivo | **Sí.** Juan le gana al grupo. |
 | ↓ Heredar | ↓ Heredar | **✓ Activo** | **Sí.** Valió el grupo de Juan. |
-| ↓ Heredar | ↓ Heredar | ↓ Heredar | **No.** Nadie respondió: queda desactivado. |
+| ↓ Heredar | ↓ Heredar | ↓ Heredar | **No.** No está configurado en ningún lugar. |
 
-> **¡Cuidado!** Una marca o una X aquí pasa por encima de lo que está en el registro de cada persona. Úsela solo cuando la regla sea **igual para todos**. ¿Tiene dudas? **No cambie nada.** Cambiar una marca verde por la flecha azul puede desactivar el marcaje de **todos**, si nadie de abajo responde.
+> **¡Cuidado!** Una marca o una X aquí pasa por encima de lo que está en el registro de cada persona. Úsela solo cuando la regla sea **igual para todos**. ¿Tiene dudas? **No cambie nada.** Cambiar una marca verde por la flecha azul puede desactivar el marcaje de **todos**, si no está configurado en el Colaborador ni en el grupo.
 
 ## Las partes de la Configuración de Marcaje
 
@@ -91,7 +89,7 @@ Algunas opciones tienen un **lápiz** en lugar de la marca y la X. El lápiz (So
 
 1. Haga clic en **Marcaje** y después en **Editar**.
 2. Busque la opción y haga clic en la **flecha**, en la **marca**, en la **X** o en el **lápiz**.
-3. ¿Hizo clic en el lápiz? Elija la respuesta debajo de él.
+3. ¿Hizo clic en el lápiz? Elija la opción debajo de él.
 4. Haga clic en **Guardar**.
 
 > ¿No entendió una opción? Pase el mouse por el **?** al lado de su nombre: aparece una explicación.
@@ -113,7 +111,7 @@ Dice qué hace la aplicación con el **lugar** donde está la persona.
 
 La [cerca](#geofence) es un **círculo en el mapa**: dentro de él, se puede marcar. Solo funciona con el Modo de ubicación en **Avisar** o **Bloquear fuera de la cerca**.
 
-- **Heredar:** responde el siguiente.
+- **Heredar:** no está configurado aquí. Valen las cercas del Colaborador o del grupo.
 - **Ninguna cerca:** ningún lugar está permitido.
 - **Cercas seleccionadas:** solo valen los lugares que usted elija.
 
@@ -154,7 +152,7 @@ Fraude es intentar engañar al sistema, como usar la foto de otra persona. La ap
 - **Activado:** lo impide y avisa.
 - **Activado, con la posición:** lo impide, avisa y dice también el lugar.
 
-En el Kiosk, después del Grupo Empresarial responde el **propio dispositivo** (en la pantalla [Kiosk](#kiosk)), y no el Colaborador.
+En el Kiosk, después del Grupo Empresarial vale la configuración del **propio dispositivo** (en la pantalla [Kiosk](#kiosk)), y no la del Colaborador.
 
 > Para ver los avisos, abra [Fraude de Marcación](#punching-fraud) en el menú de la izquierda.
 

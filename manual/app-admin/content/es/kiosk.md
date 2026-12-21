@@ -119,7 +119,7 @@ El código antiguo todavía puede funcionar **por un tiempo**. La ventana dice h
 
 El Kiosk **siempre impide** el fraude, como usar la foto de otra persona. Esta opción solo dice si él **avisa** al sistema:
 
-- **Heredar:** este Kiosk no responde, y vale la regla de la empresa y de los grupos. Es lo mejor para casi todos.
+- **Heredar:** no está configurado en este Kiosk. Vale la regla de la empresa y de los grupos. Es lo mejor para casi todos.
 - **Desactivado:** no avisa.
 - **Activado:** avisa.
 - **Activado, con la posición:** avisa y dice el lugar.

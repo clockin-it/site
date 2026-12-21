@@ -58,10 +58,10 @@ After drawing, you can adjust:
 
 1. Open the **Punching Config** of the [Holding](#holding), of the [Employee](#employee) or of the [Employees Group](#employees-group).
 2. In **Geofences**, choose **Selected geofences** and select your fence.
-3. In **Location mode**, choose **Warn outside the geofence** or **Block outside the geofence**. It appears twice: in **Punch Web** and in **Punch Single Collector**. Answer in both.
+3. In **Location mode**, choose **Warn outside the geofence** or **Block outside the geofence**. It appears twice: in **Punch Web** and in **Punch Single Collector**. Set both.
 4. Click **Save**.
 
-> There, the fence is called a **geofence**. It is **the same thing**. And there are **two** answers: **which** place, and **what to do** outside it. If one is missing, the fence does not work.
+> There, the fence is called a **geofence**. It is **the same thing**. And there are **two** settings: **which** place, and **what to do** outside it. If one is missing, the fence does not work.
 
 ![The Geofences options, in the Punching Config](holding-fences-wide.png)
 
@@ -80,12 +80,12 @@ After drawing, you can adjust:
 
 ## Who is the boss?
 
-The system asks **from top to bottom** and obeys **the first one that answers**.
+The setting **higher up** in this list counts:
 
 <ol class="ladder">
-<li><span><strong><a href="#holding">Holding.</a></strong> Beats all the others.</span></li>
-<li><span><strong><a href="#employee">Employee.</a></strong> The person's own record.</span></li>
-<li><span><strong><a href="#employees-group">Employees Group.</a></strong> It is asked if the two above did not answer.</span></li>
+<li><span><strong><a href="#holding">Holding.</a></strong> <strong>It rules everything.</strong> What is set there applies to everyone.</span></li>
+<li><span><strong><a href="#employee">Employee.</a></strong> Applies only to that person, and <strong>beats the group</strong>.</span></li>
+<li><span><strong><a href="#employees-group">Employees Group.</a></strong> It is used for what is not set in the two above.</span></li>
 </ol>
 
 The fences **do not add up**. If the Employee has the "Downtown Store" fence and the group has the "Warehouse" fence, only the **Downtown Store** counts.

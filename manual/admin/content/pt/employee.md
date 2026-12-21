@@ -91,20 +91,20 @@ Use quando **uma pessoa** precisa de uma regra diferente das outras.
 
 ## Quem manda?
 
-O sistema pergunta **de cima para baixo** e obedece **o primeiro que responder**.
+Vale a configuração que está **mais em cima** nesta lista:
 
 <ol class="ladder">
-<li><span><strong>Grupo Empresarial.</strong> Ganha de todos.</span></li>
-<li><span><strong>Colaborador</strong> (esta tela). Ganha dos grupos.</span></li>
-<li><span><strong><a href="#employees-group">Grupo de Colaboradores.</a></strong> É ouvido se os dois de cima não responderam.</span></li>
+<li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> <strong>Manda em tudo.</strong> O que está configurado lá vale para todos.</span></li>
+<li><span><strong>Colaborador</strong> (esta tela). Vale só para esta pessoa, e <strong>ganha do grupo</strong>.</span></li>
+<li><span><strong><a href="#employees-group">Grupo de Colaboradores.</a></strong> É usado no que não está configurado nos dois de cima.</span></li>
 </ol>
 
 Exemplo: o grupo do João **não** marca o ponto pela web, mas o João precisa.
 
 | Grupo Empresarial | Colaborador (João) | Grupo de Colaboradores | O João pode? |
 | --- | --- | --- | --- |
-| ↓ Herdar | **✓ Ativo** | ✕ Inativo | **Sim.** O cadastro do João ganhou do grupo. |
-| **✕ Inativo** | ✓ Ativo | ✕ Inativo | **Não.** O Grupo Empresarial respondeu primeiro. |
+| ↓ Herdar | **✓ Ativo** | ✕ Inativo | **Sim.** O João ganha do grupo. |
+| **✕ Inativo** | ✓ Ativo | ✕ Inativo | **Não.** O Grupo Empresarial manda em tudo. |
 
 > Mudou aqui e nada aconteceu? Veja duas coisas: o **Registro de ponto** da pessoa está Habilitado? No **Grupo Empresarial**, essa opção está na **seta azul**?
 

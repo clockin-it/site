@@ -58,10 +58,10 @@ Después de dibujar, usted puede ajustar:
 
 1. Abra la **Configuración de Marcaje** del [Grupo Empresarial](#holding), del [Colaborador](#employee) o del [Grupo de Colaboradores](#employees-group).
 2. En **Cercas Virtuales**, elija **Cercas seleccionadas** y marque su valla.
-3. En **Modo de ubicación**, elija **Avisar fuera de la cerca** o **Bloquear fuera de la cerca**. Aparece dos veces: en **Marcaje Web** y en **Marcaje en Dispositivo Individual**. Responda en los dos.
+3. En **Modo de ubicación**, elija **Avisar fuera de la cerca** o **Bloquear fuera de la cerca**. Aparece dos veces: en **Marcaje Web** y en **Marcaje en Dispositivo Individual**. Configure los dos.
 4. Haga clic en **Guardar**.
 
-> Allí la valla se llama **cerca**. Es **lo mismo**. Y son **dos** respuestas: **cuál** es el lugar y **qué hacer** fuera de él. Si falta una, la valla no funciona.
+> Allí la valla se llama **cerca**. Es **lo mismo**. Y son **dos** configuraciones: **cuál** es el lugar y **qué hacer** fuera de él. Si falta una, la valla no funciona.
 
 ![Las opciones de las Cercas Virtuales, en la Configuración de Marcaje](holding-fences-wide.png)
 
@@ -80,12 +80,12 @@ Después de dibujar, usted puede ajustar:
 
 ## ¿Quién manda?
 
-El sistema pregunta **de arriba hacia abajo** y obedece **al primero que responde**.
+Vale la configuración que está **más arriba** en esta lista:
 
 <ol class="ladder">
-<li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> Les gana a todos.</span></li>
-<li><span><strong><a href="#employee">Colaborador.</a></strong> El registro de la propia persona.</span></li>
-<li><span><strong><a href="#employees-group">Grupo de Colaboradores.</a></strong> Se le pregunta si los dos de arriba no respondieron.</span></li>
+<li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> <strong>Manda en todo.</strong> Lo que está configurado allí vale para todos.</span></li>
+<li><span><strong><a href="#employee">Colaborador.</a></strong> Vale solo para esa persona, y <strong>le gana al grupo</strong>.</span></li>
+<li><span><strong><a href="#employees-group">Grupo de Colaboradores.</a></strong> Se usa en lo que no está configurado en los dos de arriba.</span></li>
 </ol>
 
 Las vallas **no se suman**. Si el Colaborador tiene la valla "Tienda Centro" y el grupo tiene la valla "Depósito", solo vale la **Tienda Centro**.

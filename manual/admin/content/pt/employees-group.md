@@ -57,30 +57,30 @@ Clique em **Criar** e siga os números da figura:
 
 ## As regras do grupo
 
-A Configuração de Ponto do grupo tem **as mesmas opções** do Grupo Empresarial. A resposta vale só para quem está no grupo:
+A Configuração de Ponto do grupo tem **as mesmas opções** do Grupo Empresarial. O que você configura aqui vale só para quem está no grupo:
 
-- **Seta azul (Herdar):** "este grupo não responde". O sistema pergunta para o próximo.
-- **Certo verde (Ativo):** "sim, para o grupo".
-- **X vermelho (Inativo):** "não, para o grupo".
-- **Lápis (Sobrescrever):** "eu respondo". Escolha a resposta logo embaixo.
+- **Seta azul (Herdar):** **não está configurado neste grupo**. Vale o próximo grupo da pessoa, se ela tiver outro.
+- **Certo verde (Ativo):** ligado para o grupo.
+- **X vermelho (Inativo):** desligado para o grupo.
+- **Lápis (Sobrescrever):** configurar aqui. Escolha a opção logo embaixo.
 
 > Quer saber o que faz cada opção? Está tudo explicado em [Grupo Empresarial](#holding).
 
 ## Quem manda?
 
-O sistema pergunta **de cima para baixo** e obedece **o primeiro que responder**.
+Vale a configuração que está **mais em cima** nesta lista:
 
 <ol class="ladder">
-<li><span><strong>Grupo Empresarial.</strong> Ganha de todos.</span></li>
-<li><span><strong><a href="#employee">Colaborador.</a></strong> O cadastro da própria pessoa.</span></li>
-<li><span><strong>Grupo de Colaboradores</strong> (esta tela). É ouvido se os dois de cima não responderam.</span></li>
+<li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> <strong>Manda em tudo.</strong> O que está configurado lá vale para todos.</span></li>
+<li><span><strong><a href="#employee">Colaborador.</a></strong> Vale só para aquela pessoa, e <strong>ganha do grupo</strong>.</span></li>
+<li><span><strong>Grupo de Colaboradores</strong> (esta tela). É usado no que não está configurado nos dois de cima.</span></li>
 </ol>
 
-> Mudou o grupo e nada aconteceu? Alguém de cima respondeu primeiro. Olhe o **Grupo Empresarial** e depois o cadastro da **pessoa**.
+> Mudou o grupo e nada aconteceu? Essa opção já está configurada mais em cima. Olhe o **Grupo Empresarial** e depois o cadastro da **pessoa**.
 
 ## E se a pessoa estiver em dois grupos?
 
-Pode acontecer: o João está no grupo do departamento dele e também no grupo da empresa. O sistema pergunta primeiro para o grupo **mais perto da pessoa**:
+Pode acontecer: o João está no grupo do departamento dele e também no grupo da empresa. Vale o grupo **mais perto da pessoa**, o mais em cima nesta lista:
 
 <ol class="ladder ladder-flat">
 <li><span>Grupo de <strong>Colaboradores</strong>, com o nome da pessoa</span></li>
@@ -95,9 +95,9 @@ Pode acontecer: o João está no grupo do departamento dele e também no grupo d
 | Grupo do departamento | Grupo da empresa | O João pode marcar pela web? |
 | --- | --- | --- |
 | **✕ Inativo** | ✓ Ativo | **Não.** O departamento está mais perto dele. |
-| ↓ Herdar | **✓ Ativo** | **Sim.** O departamento não respondeu. |
+| ↓ Herdar | **✓ Ativo** | **Sim.** Não está configurado no departamento. |
 
-> **Cuidado com os nomes!** A tela **Grupo Empresarial** é a **mais forte** de todas. O tipo de grupo **Todo Grupo Empresarial** é o **mais fraco**: só vale quando ninguém mais respondeu. Ele é ótimo para a regra geral da casa, que pode ter exceções.
+> **Cuidado com os nomes!** A tela **Grupo Empresarial** é a **mais forte** de todas. O tipo de grupo **Todo Grupo Empresarial** é o **mais fraco**: só vale no que não está configurado em nenhum outro lugar. Ele é ótimo para a regra geral da casa, que pode ter exceções.
 
 ## Como mudar um grupo
 

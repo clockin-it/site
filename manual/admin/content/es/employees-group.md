@@ -57,30 +57,30 @@ Haga clic en **Crear** y siga los números de la figura:
 
 ## Las reglas del grupo
 
-La Configuración de Marcaje del grupo tiene **las mismas opciones** que el Grupo Empresarial. La respuesta vale solo para quien está en el grupo:
+La Configuración de Marcaje del grupo tiene **las mismas opciones** que el Grupo Empresarial. Lo que usted configura aquí vale solo para quien está en el grupo:
 
-- **Flecha azul (Heredar):** "este grupo no responde". El sistema le pregunta al siguiente.
-- **Marca verde (Activo):** "sí, para el grupo".
-- **X roja (Inactivo):** "no, para el grupo".
-- **Lápiz (Sobrescribir):** "yo respondo". Elija la respuesta justo debajo.
+- **Flecha azul (Heredar):** **no está configurado en este grupo**. Vale el siguiente grupo de la persona, si tiene otro.
+- **Marca verde (Activo):** activado para el grupo.
+- **X roja (Inactivo):** desactivado para el grupo.
+- **Lápiz (Sobrescribir):** configurar aquí. Elija la opción justo debajo.
 
 > ¿Quiere saber qué hace cada opción? Está todo explicado en [Grupo Empresarial](#holding).
 
 ## ¿Quién manda?
 
-El sistema pregunta **de arriba hacia abajo** y obedece **al primero que responde**.
+Vale la configuración que está **más arriba** en esta lista:
 
 <ol class="ladder">
-<li><span><strong>Grupo Empresarial.</strong> Les gana a todos.</span></li>
-<li><span><strong><a href="#employee">Colaborador.</a></strong> El registro de la propia persona.</span></li>
-<li><span><strong>Grupo de Colaboradores</strong> (esta pantalla). Se le pregunta si los dos de arriba no respondieron.</span></li>
+<li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> <strong>Manda en todo.</strong> Lo que está configurado allí vale para todos.</span></li>
+<li><span><strong><a href="#employee">Colaborador.</a></strong> Vale solo para esa persona, y <strong>le gana al grupo</strong>.</span></li>
+<li><span><strong>Grupo de Colaboradores</strong> (esta pantalla). Se usa en lo que no está configurado en los dos de arriba.</span></li>
 </ol>
 
-> ¿Cambió el grupo y no pasó nada? Alguien de arriba respondió primero. Mire el **Grupo Empresarial** y después el registro de la **persona**.
+> ¿Cambió el grupo y no pasó nada? Esa opción ya está configurada más arriba. Mire el **Grupo Empresarial** y después el registro de la **persona**.
 
 ## ¿Y si la persona está en dos grupos?
 
-Puede pasar: Juan está en el grupo de su departamento y también en el grupo de la empresa. El sistema le pregunta primero al grupo **más cercano a la persona**:
+Puede pasar: Juan está en el grupo de su departamento y también en el grupo de la empresa. Vale el grupo **más cercano a la persona**, el que está más arriba en esta lista:
 
 <ol class="ladder ladder-flat">
 <li><span>Grupo de <strong>Colaboradores</strong>, con el nombre de la persona</span></li>
@@ -95,9 +95,9 @@ Puede pasar: Juan está en el grupo de su departamento y también en el grupo de
 | Grupo del departamento | Grupo de la empresa | ¿Juan puede marcar por la web? |
 | --- | --- | --- |
 | **✕ Inactivo** | ✓ Activo | **No.** El departamento está más cerca de él. |
-| ↓ Heredar | **✓ Activo** | **Sí.** El departamento no respondió. |
+| ↓ Heredar | **✓ Activo** | **Sí.** No está configurado en el departamento. |
 
-> **¡Cuidado con los nombres!** La pantalla **Grupo Empresarial** es la **más fuerte** de todas. El tipo de grupo **Todo Grupo Empresarial** es el **más débil**: solo vale cuando nadie más respondió. Es ideal para la regla general de la casa, que puede tener excepciones.
+> **¡Cuidado con los nombres!** La pantalla **Grupo Empresarial** es la **más fuerte** de todas. El tipo de grupo **Todo Grupo Empresarial** es el **más débil**: solo vale en lo que no está configurado en ningún otro lugar. Es ideal para la regla general de la casa, que puede tener excepciones.
 
 ## Cómo cambiar un grupo
 

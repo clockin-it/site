@@ -58,10 +58,10 @@ Depois do desenho, você pode acertar:
 
 1. Abra a **Configuração de Ponto** do [Grupo Empresarial](#holding), do [Colaborador](#employee) ou do [Grupo de Colaboradores](#employees-group).
 2. Em **Cercas Virtuais**, escolha **Cercas selecionadas** e marque a sua cerca.
-3. Em **Modo de localização**, escolha **Avisar fora da cerca** ou **Bloquear fora da cerca**. Ele aparece duas vezes: em **Ponto Web** e em **Ponto Coletor Individual**. Responda nos dois.
+3. Em **Modo de localização**, escolha **Avisar fora da cerca** ou **Bloquear fora da cerca**. Ele aparece duas vezes: em **Ponto Web** e em **Ponto Coletor Individual**. Configure nos dois.
 4. Clique em **Salvar**.
 
-> São **duas** respostas: **qual** é o lugar e **o que fazer** fora dele. Se faltar uma, a cerca não funciona.
+> São **duas** configurações: **qual** é o lugar e **o que fazer** fora dele. Se faltar uma, a cerca não funciona.
 
 ![As opções das Cercas Virtuais, na Configuração de Ponto](holding-fences-wide.png)
 
@@ -80,12 +80,12 @@ Depois do desenho, você pode acertar:
 
 ## Quem manda?
 
-O sistema pergunta **de cima para baixo** e obedece **o primeiro que responder**.
+Vale a configuração que está **mais em cima** nesta lista:
 
 <ol class="ladder">
-<li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> Ganha de todos.</span></li>
-<li><span><strong><a href="#employee">Colaborador.</a></strong> O cadastro da própria pessoa.</span></li>
-<li><span><strong><a href="#employees-group">Grupo de Colaboradores.</a></strong> É ouvido se os dois de cima não responderam.</span></li>
+<li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> <strong>Manda em tudo.</strong> O que está configurado lá vale para todos.</span></li>
+<li><span><strong><a href="#employee">Colaborador.</a></strong> Vale só para aquela pessoa, e <strong>ganha do grupo</strong>.</span></li>
+<li><span><strong><a href="#employees-group">Grupo de Colaboradores.</a></strong> É usado no que não está configurado nos dois de cima.</span></li>
 </ol>
 
 As cercas **não se somam**. Se o Colaborador tem a cerca "Loja Centro" e o grupo tem a cerca "Depósito", só vale a **Loja Centro**.

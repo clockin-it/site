@@ -91,20 +91,20 @@ Use it when **one person** needs a rule that is different from the others.
 
 ## Who is the boss?
 
-The system asks **from top to bottom** and obeys **the first one that answers**.
+The setting **higher up** in this list counts:
 
 <ol class="ladder">
-<li><span><strong>Holding.</strong> Beats all the others.</span></li>
-<li><span><strong>Employee</strong> (this screen). Beats the groups.</span></li>
-<li><span><strong><a href="#employees-group">Employees Group.</a></strong> It is asked if the two above did not answer.</span></li>
+<li><span><strong><a href="#holding">Holding.</a></strong> <strong>It rules everything.</strong> What is set there applies to everyone.</span></li>
+<li><span><strong>Employee</strong> (this screen). Applies only to this person, and <strong>beats the group</strong>.</span></li>
+<li><span><strong><a href="#employees-group">Employees Group.</a></strong> It is used for what is not set in the two above.</span></li>
 </ol>
 
 Example: John's group does **not** clock in on the web, but John needs to.
 
 | Holding | Employee (John) | Employees Group | Can John do it? |
 | --- | --- | --- | --- |
-| ↓ Inherit | **✓ Active** | ✕ Inactive | **Yes.** John's record beat the group. |
-| **✕ Inactive** | ✓ Active | ✕ Inactive | **No.** The Holding answered first. |
+| ↓ Inherit | **✓ Active** | ✕ Inactive | **Yes.** John beats the group. |
+| **✕ Inactive** | ✓ Active | ✕ Inactive | **No.** The Holding rules everything. |
 
 > Changed it here and nothing happened? Check two things: is the person's **Punching** Enabled? In the **Holding**, is this option on the **blue arrow**?
 

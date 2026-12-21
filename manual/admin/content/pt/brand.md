@@ -48,12 +48,12 @@ O logo pode ser **PNG**, **WebP** ou **JPEG**, de até **2 MB**. Não escolheu n
 
 ## Idioma padrão: quem manda?
 
-É a língua dos **e-mails** que o sistema manda. O sistema pergunta **de cima para baixo** e obedece **o primeiro que responder**.
+É a língua dos **e-mails** que o sistema manda. Vale a configuração que está **mais em cima** nesta lista:
 
 <ol class="ladder">
 <li><span><strong><a href="#company">Empresa.</a></strong> Ganha de todos.</span></li>
-<li><span><strong>Marca</strong> (esta tela). É ouvida se a empresa não escolheu.</span></li>
-<li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> É ouvido se as duas de cima não escolheram.</span></li>
+<li><span><strong>Marca</strong> (esta tela). É usada se a empresa não tem um idioma configurado.</span></li>
+<li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> É usado se as duas de cima não têm um idioma configurado.</span></li>
 </ol>
 
 Quer usar a mesma língua do Grupo Empresarial? Escolha **Herdar do grupo empresarial**.

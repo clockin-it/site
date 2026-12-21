@@ -98,7 +98,7 @@ Olhe a **bolinha** ao lado do nome, em **Colaboradores Vinculados**:
 
 1. Ela está em um dos **grupos** do Kiosk? Veja em [Grupo de Colaboradores](#employees-group).
 2. O **Registro de ponto** dela está **Habilitado**? Veja em [Colaborador](#employee).
-3. O **Ponto Kiosk** está ligado para ela? Quem responde primeiro é o [Grupo Empresarial](#holding), depois o Colaborador, depois o grupo.
+3. O **Ponto Kiosk** está ligado para ela? Quem manda primeiro é o [Grupo Empresarial](#holding), depois o Colaborador, depois o grupo.
 4. O **rosto** dela está cadastrado? Veja na aba **Face AId**, na tela [Colaborador](#employee).
 5. Arrumou agora? No aparelho, toque no **logo** e em **Sincronizar**. Assim ele recebe as novidades.
 
@@ -131,21 +131,21 @@ Para usar: no aparelho, toque no **logo**, depois em **Administrar**, e digite o
 
 O Kiosk **sempre impede** a fraude, como usar a foto de outra pessoa. Esta opção só diz se ele **avisa** o sistema. Os avisos aparecem em [Fraude de Ponto](#punching-fraud).
 
-- **Seta azul (Herdar):** "este Kiosk não responde". O sistema pergunta para o próximo.
-- **Lápis (Sobrescrever):** "eu respondo". Escolha **Desligado**, **Ligado** ou **Ligado, com a posição**.
+- **Seta azul (Herdar):** **não está configurado neste Kiosk**. Vale o próximo da lista abaixo.
+- **Lápis (Sobrescrever):** configurar aqui. Escolha **Desligado**, **Ligado** ou **Ligado, com a posição**.
 
-O sistema pergunta **de cima para baixo** e obedece **o primeiro que responder**:
+Vale a configuração que está **mais em cima** nesta lista:
 
 <ol class="ladder">
-<li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> Ganha de todos.</span></li>
-<li><span><strong>Kiosk</strong> (esta tela). É ouvido se o Grupo Empresarial não respondeu.</span></li>
+<li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> <strong>Manda em tudo.</strong> O que está configurado lá vale para todos os Kiosks.</span></li>
+<li><span><strong>Kiosk</strong> (esta tela). É usado se não está configurado no Grupo Empresarial.</span></li>
 <li><span><strong>Grupos ligados ao Kiosk.</strong> Se forem vários, vale o relatório <strong>mais completo</strong>.</span></li>
 <li><span>O grupo <strong><a href="#employees-group">Todo Grupo Empresarial.</a></strong> É o mais fraco.</span></li>
 </ol>
 
-Ninguém respondeu? Então fica **desligado**.
+Não está configurado em nenhum lugar? Então fica **desligado**.
 
-> Na lista, **Herdar (ligado)** quer dizer: este Kiosk não respondeu, e a resposta que vale é "ligado".
+> Na lista, **Herdar (ligado)** quer dizer: não está configurado neste Kiosk, e o que vale é "ligado", que veio de outro lugar da lista.
 
 ## O Kiosk não usa cerca
 

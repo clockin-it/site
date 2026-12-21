@@ -98,7 +98,7 @@ Look at the **little dot** next to the name, in **Linked Employees**:
 
 1. Are they in one of the Kiosk's **groups**? See [Employees Group](#employees-group).
 2. Is their **Punching** set to **Enabled**? See [Employee](#employee).
-3. Is **Kiosk Punch** on for them? The [Holding](#holding) answers first, then the Employee, then the group.
+3. Is **Kiosk Punch** on for them? The [Holding](#holding) rules first, then the Employee, then the group.
 4. Is their **face** registered? Look at the **Face AId** tab, on the [Employee](#employee) screen.
 5. Did you just fix it? On the device, tap the **logo** and then **Sync**. This way it gets the news.
 
@@ -131,21 +131,21 @@ To use it: on the device, tap the **logo**, then **Manage**, and type the code.
 
 The Kiosk **always stops** the fraud, like using another person's photo. This option only says if it **tells** the system. The reports appear in [Punching Fraud](#punching-fraud).
 
-- **Blue arrow (Inherit):** "this Kiosk doesn't answer". The system asks the next one.
-- **Pencil (Override):** "I answer". Choose **Off**, **On** or **On, with the position**.
+- **Blue arrow (Inherit):** **it is not set in this Kiosk**. The next one in the list below counts.
+- **Pencil (Override):** set it here. Choose **Off**, **On** or **On, with the position**.
 
-The system asks **from top to bottom** and obeys **the first one that answers**:
+The setting **higher up** in this list counts:
 
 <ol class="ladder">
-<li><span><strong><a href="#holding">Holding.</a></strong> Beats all the others.</span></li>
-<li><span><strong>Kiosk</strong> (this screen). It is asked if the Holding did not answer.</span></li>
+<li><span><strong><a href="#holding">Holding.</a></strong> <strong>It rules everything.</strong> What is set there applies to all the Kiosks.</span></li>
+<li><span><strong>Kiosk</strong> (this screen). It is used if it is not set in the Holding.</span></li>
 <li><span><strong>Groups linked to the Kiosk.</strong> If there are several, the <strong>most complete</strong> report counts.</span></li>
 <li><span>The group <strong><a href="#employees-group">All Business Groups.</a></strong> It is the weakest.</span></li>
 </ol>
 
-Nobody answered? Then it stays **off**.
+Is it not set anywhere? Then it stays **off**.
 
-> In the list, **Inherit (on)** means: this Kiosk did not answer, and the answer that counts is "on".
+> In the list, **Inherit (on)** means: it is not set in this Kiosk, and what counts is "on", which came from another place in the list.
 
 ## The Kiosk does not use fences
 

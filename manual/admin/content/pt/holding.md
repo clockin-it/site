@@ -1,6 +1,6 @@
 # Grupo Empresarial
 
-O Grupo Empresarial é a **caixa maior**. Dentro dele ficam as [marcas](#brand), as [empresas](#company) e as pessoas. Nesta tela você vê os dados dele e escolhe **as regras de ponto mais fortes do sistema**.
+O Grupo Empresarial é a **caixa maior**. Dentro dele ficam as [marcas](#brand), as [empresas](#company) e os [colaboradores](#employee). Nesta tela você vê os dados dele e escolhe **as regras de ponto mais fortes do sistema**.
 
 > Só quem é **Admin. de RH** usa esta tela. Você é e não achou o botão? Troque o Perfil para **Completo** no [Menu do usuário](#user-menu).
 
@@ -31,7 +31,7 @@ O que é cada campo:
 - **Nome:** o nome do grupo.
 - **Nome, Email e Telefone do Contato:** a pessoa com quem falar.
 - **Idioma padrão:** a língua dos e-mails que o sistema manda. Vale quando a empresa e a marca não escolheram outra.
-- **Fuso horário:** a hora do lugar onde o grupo fica. Mudar aqui **não muda** as empresas que já existem.
+- **Fuso horário:** a hora do lugar onde o grupo fica.
 - **CPF do responsável padrão:** o CPF de quem responde pelo que o sistema registra sozinho. Só vale para o Brasil.
 
 > Campo **cinza** não dá para mudar.
@@ -40,42 +40,40 @@ O que é cada campo:
 
 ## Configuração de Ponto: quem manda?
 
-A Configuração de Ponto aparece em **três lugares**. Se cada um disser uma coisa, quem manda? O sistema pergunta **de cima para baixo** e obedece **o primeiro que responder**.
+A Configuração de Ponto aparece em **três lugares**. Se cada um estiver de um jeito, vale a configuração que está **mais em cima** nesta lista:
 
 <ol class="ladder">
-<li><span><strong>Grupo Empresarial</strong> (esta tela). Ganha de todos. O que você escolhe aqui vale para <strong>todas as pessoas</strong>.</span></li>
-<li><span><strong><a href="#employee">Colaborador.</a></strong> Vale só para aquela pessoa. É ouvido se o Grupo Empresarial não respondeu.</span></li>
-<li><span><strong><a href="#employees-group">Grupo de Colaboradores.</a></strong> Vale para as pessoas daquele grupo. É ouvido se os dois de cima não responderam.</span></li>
+<li><span><strong>Grupo Empresarial</strong> (esta tela). <strong>Manda em tudo.</strong> O que está configurado aqui vale para todos os colaboradores.</span></li>
+<li><span><strong><a href="#employee">Colaborador.</a></strong> Vale só para aquela pessoa, e <strong>ganha do grupo</strong>. É usado no que não está configurado no Grupo Empresarial.</span></li>
+<li><span><strong><a href="#employees-group">Grupo de Colaboradores.</a></strong> Vale para as pessoas daquele grupo. É usado no que não está configurado nos dois de cima.</span></li>
 </ol>
 
-Ninguém respondeu? Então fica **desligado**.
+> Isso vale para **cada opção, uma por uma**. Você pode configurar uma opção aqui e deixar as outras para o Colaborador ou para o grupo.
 
-> O sistema faz essa pergunta para **cada opção, uma por uma**. Você pode mandar em uma opção aqui e deixar as outras para os de baixo.
+## Como configurar: seta, certo ou X
 
-## Como responder: seta, certo ou X
+- **Seta azul (Herdar):** **não está configurado aqui**. Vale o que está configurado no Colaborador ou no grupo.
+- **Certo verde (Ativo):** ligado para todo mundo.
+- **X vermelho (Inativo):** desligado para todo mundo.
 
-- **Seta azul (Herdar):** "eu não respondo". O sistema pergunta para o próximo, embaixo.
-- **Certo verde (Ativo):** "sim, para todo mundo".
-- **X vermelho (Inativo):** "não, para ninguém".
+Algumas opções têm um **lápis** no lugar do certo e do X. O lápis (Sobrescrever) quer dizer: configurar aqui. Clique nele e escolha a opção logo embaixo.
 
-Algumas opções têm um **lápis** no lugar do certo e do X. O lápis (Sobrescrever) quer dizer: "eu respondo". Clique nele e escolha a resposta logo embaixo.
+![A seta azul marcada](holding-inherit.png "Seta azul: não configurado aqui")
 
-![A seta azul marcada](holding-inherit.png "Seta azul: pergunte ao próximo")
+![O certo verde marcado](holding-on.png "Certo verde: ligado para todos")
 
-![O certo verde marcado](holding-on.png "Certo verde: sim, para todos")
-
-![O X vermelho marcado](holding-off.png "X vermelho: não, para ninguém")
+![O X vermelho marcado](holding-off.png "X vermelho: desligado para todos")
 
 ## Exemplo: o João pode marcar o ponto pela web?
 
 | Grupo Empresarial | Colaborador (João) | Grupo de Colaboradores | O João pode? |
 | --- | --- | --- | --- |
-| **✕ Inativo** | ✓ Ativo | ✓ Ativo | **Não.** O Grupo Empresarial respondeu primeiro. |
-| ↓ Herdar | **✓ Ativo** | ✕ Inativo | **Sim.** Valeu o cadastro do João. |
+| **✕ Inativo** | ✓ Ativo | ✓ Ativo | **Não.** O Grupo Empresarial manda em tudo. |
+| ↓ Herdar | **✓ Ativo** | ✕ Inativo | **Sim.** O João ganha do grupo. |
 | ↓ Herdar | ↓ Herdar | **✓ Ativo** | **Sim.** Valeu o grupo do João. |
-| ↓ Herdar | ↓ Herdar | ↓ Herdar | **Não.** Ninguém respondeu: fica desligado. |
+| ↓ Herdar | ↓ Herdar | ↓ Herdar | **Não.** Não está configurado em nenhum lugar. |
 
-> **Cuidado!** Um certo ou um X aqui passa por cima do que está no cadastro de cada pessoa. Use só quando a regra for **igual para todo mundo**. Ficou na dúvida? **Não mude nada.** Trocar um certo verde pela seta azul pode desligar o ponto de **todo mundo**, se ninguém embaixo responder.
+> **Cuidado!** Um certo ou um X aqui passa por cima do que está no cadastro de cada pessoa. Use só quando a regra for **igual para todo mundo**. Ficou na dúvida? **Não mude nada.** Trocar um certo verde pela seta azul pode desligar o ponto de **todo mundo**, se ela não estiver configurada no Colaborador nem no grupo.
 
 ## As partes da Configuração de Ponto
 
@@ -91,7 +89,7 @@ Algumas opções têm um **lápis** no lugar do certo e do X. O lápis (Sobrescr
 
 1. Clique em **Ponto** e depois em **Alterar**.
 2. Ache a opção e clique na **seta**, no **certo**, no **X** ou no **lápis**.
-3. Clicou no lápis? Escolha a resposta embaixo dele.
+3. Clicou no lápis? Escolha a opção embaixo dele.
 4. Clique em **Salvar**.
 
 > Não entendeu uma opção? Passe o mouse no **?** ao lado do nome dela: aparece uma explicação.
@@ -113,7 +111,7 @@ Diz o que o aplicativo faz com o **lugar** onde a pessoa está.
 
 A [cerca](#geofence) é um **círculo no mapa**: dentro dele, pode marcar o ponto. Ela só funciona com o Modo de localização em **Avisar** ou **Bloquear fora da cerca**.
 
-- **Herdar:** quem responde é o próximo.
+- **Herdar:** não está configurado aqui. Valem as cercas do Colaborador ou do grupo.
 - **Nenhuma cerca:** nenhum lugar é permitido.
 - **Cercas selecionadas:** só valem os lugares que você marcar.
 
@@ -154,7 +152,7 @@ Fraude é tentar enganar o sistema, como usar a foto de outra pessoa. O aplicati
 - **Ligado:** impede e avisa.
 - **Ligado, com a posição:** impede, avisa e diz também o lugar.
 
-No Kiosk, depois do Grupo Empresarial quem responde é o **próprio aparelho** (na tela [Kiosk](#kiosk)), e não o Colaborador.
+No Kiosk, depois do Grupo Empresarial vale a configuração do **próprio aparelho** (na tela [Kiosk](#kiosk)), e não a do Colaborador.
 
 > Para ver os avisos, abra [Fraude de Ponto](#punching-fraud) no menu da esquerda.
 

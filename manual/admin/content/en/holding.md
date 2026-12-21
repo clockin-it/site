@@ -1,6 +1,6 @@
 # Holding
 
-The Holding is the **biggest box**. Inside it are the [brands](#brand), the [companies](#company) and the people. On this screen you see its details and choose **the strongest punching rules in the system**.
+The Holding is the **biggest box**. Inside it are the [brands](#brand), the [companies](#company) and the [employees](#employee). On this screen you see its details and choose **the strongest punching rules in the system**.
 
 > Only an **HR Admin** uses this screen. You are one and can't find the button? Change the Profile to **Full** in the [User menu](#user-menu).
 
@@ -31,7 +31,7 @@ What each field is:
 - **Name:** the name of the group.
 - **Contact Name, Email and Phone:** the person to talk to.
 - **Default language:** the language of the emails the system sends. Used when the company and the brand did not choose another.
-- **Time Zone:** the time of the place where the group is. Changing it here **does not change** the companies that already exist.
+- **Time Zone:** the time of the place where the group is.
 - **Default responsible CPF:** the CPF of the person responsible for what the system records by itself. Only for Brazil.
 
 > You can't change a **gray** field.
@@ -40,42 +40,40 @@ What each field is:
 
 ## Punching Config: who is the boss?
 
-The Punching Config appears in **three places**. If each one says something different, who is the boss? The system asks **from top to bottom** and obeys **the first one that answers**.
+The Punching Config appears in **three places**. If each one is set in a different way, the setting **higher up** in this list counts:
 
 <ol class="ladder">
-<li><span><strong>Holding</strong> (this screen). Beats all the others. What you choose here applies to <strong>everyone</strong>.</span></li>
-<li><span><strong><a href="#employee">Employee.</a></strong> Applies only to that person. It is asked if the Holding did not answer.</span></li>
-<li><span><strong><a href="#employees-group">Employees Group.</a></strong> Applies to the people in that group. It is asked if the two above did not answer.</span></li>
+<li><span><strong>Holding</strong> (this screen). <strong>It rules everything.</strong> What is set here applies to all the employees.</span></li>
+<li><span><strong><a href="#employee">Employee.</a></strong> Applies only to that person, and <strong>beats the group</strong>. It is used for what is not set in the Holding.</span></li>
+<li><span><strong><a href="#employees-group">Employees Group.</a></strong> Applies to the people in that group. It is used for what is not set in the two above.</span></li>
 </ol>
 
-Nobody answered? Then it is **off**.
+> This is true for **each option, one by one**. You can set one option here and leave the others to the Employee or to the group.
 
-> The system asks this question for **each option, one by one**. You can be the boss of one option here and leave the others to the ones below.
+## How to set it: arrow, check or X
 
-## How to answer: arrow, check or X
+- **Blue arrow (Inherit):** **it is not set here**. What is set in the Employee or in the group counts.
+- **Green check (Active):** on for everyone.
+- **Red X (Inactive):** off for everyone.
 
-- **Blue arrow (Inherit):** "I don't answer". The system asks the next one, below.
-- **Green check (Active):** "yes, for everyone".
-- **Red X (Inactive):** "no, for nobody".
+Some options have a **pencil** instead of the check and the X. The pencil (Override) means: set it here. Click it and choose the option right below.
 
-Some options have a **pencil** instead of the check and the X. The pencil (Override) means: "I answer". Click it and choose the answer right below.
+![The blue arrow selected](holding-inherit.png "Blue arrow: not set here")
 
-![The blue arrow selected](holding-inherit.png "Blue arrow: ask the next one")
+![The green check selected](holding-on.png "Green check: on for everyone")
 
-![The green check selected](holding-on.png "Green check: yes, for everyone")
-
-![The red X selected](holding-off.png "Red X: no, for nobody")
+![The red X selected](holding-off.png "Red X: off for everyone")
 
 ## Example: can John clock in on the web?
 
 | Holding | Employee (John) | Employees Group | Can John do it? |
 | --- | --- | --- | --- |
-| **✕ Inactive** | ✓ Active | ✓ Active | **No.** The Holding answered first. |
-| ↓ Inherit | **✓ Active** | ✕ Inactive | **Yes.** John's own record was used. |
+| **✕ Inactive** | ✓ Active | ✓ Active | **No.** The Holding rules everything. |
+| ↓ Inherit | **✓ Active** | ✕ Inactive | **Yes.** John beats the group. |
 | ↓ Inherit | ↓ Inherit | **✓ Active** | **Yes.** John's group was used. |
-| ↓ Inherit | ↓ Inherit | ↓ Inherit | **No.** Nobody answered: it is off. |
+| ↓ Inherit | ↓ Inherit | ↓ Inherit | **No.** It is not set anywhere. |
 
-> **Be careful!** A check or an X here goes over what is in each person's record. Use it only when the rule is **the same for everyone**. Not sure? **Don't change anything.** Changing a green check to the blue arrow can turn off clocking in for **everyone**, if nobody below answers.
+> **Be careful!** A check or an X here goes over what is in each person's record. Use it only when the rule is **the same for everyone**. Not sure? **Don't change anything.** Changing a green check to the blue arrow can turn off clocking in for **everyone**, if it is not set in the Employee or in the group.
 
 ## The parts of the Punching Config
 
@@ -91,7 +89,7 @@ Some options have a **pencil** instead of the check and the X. The pencil (Overr
 
 1. Click **Punching** and then **Edit**.
 2. Find the option and click the **arrow**, the **check**, the **X** or the **pencil**.
-3. Clicked the pencil? Choose the answer below it.
+3. Clicked the pencil? Choose the option below it.
 4. Click **Save**.
 
 > Don't understand an option? Move the mouse over the **?** next to its name: an explanation appears.
@@ -113,7 +111,7 @@ It says what the app does with the **place** where the person is.
 
 A [geofence](#geofence) is a **circle on the map**: inside it, people can clock in. It only works when the Location mode is **Warn** or **Block outside the geofence**.
 
-- **Inherit:** the next one answers.
+- **Inherit:** it is not set here. The geofences of the Employee or of the group count.
 - **No geofence:** no place is allowed.
 - **Selected geofences:** only the places you select count.
 
@@ -154,7 +152,7 @@ Fraud is trying to trick the system, like using another person's photo. The app 
 - **On:** stops it and tells.
 - **On, with the position:** stops it, tells and also says the place.
 
-On the Kiosk, after the Holding the one that answers is the **device itself** (on the [Kiosk](#kiosk) screen), not the Employee.
+On the Kiosk, after the Holding, what is set in the **device itself** counts (on the [Kiosk](#kiosk) screen), and not what is set in the Employee.
 
 > To see these reports, open [Punching Fraud](#punching-fraud) in the menu on the left.
 

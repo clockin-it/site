@@ -48,12 +48,12 @@ El logo puede ser **PNG**, **WebP** o **JPEG**, de hasta **2 MB**. ¿No eligió 
 
 ## Idioma predeterminado: ¿quién manda?
 
-Es la lengua de los **correos** que envía el sistema. El sistema pregunta **de arriba hacia abajo** y obedece **al primero que responde**.
+Es la lengua de los **correos** que envía el sistema. Vale la configuración que está **más arriba** en esta lista:
 
 <ol class="ladder">
 <li><span><strong><a href="#company">Compañía.</a></strong> Les gana a todos.</span></li>
-<li><span><strong>Marca</strong> (esta pantalla). Se le pregunta si la empresa no eligió.</span></li>
-<li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> Se le pregunta si las dos de arriba no eligieron.</span></li>
+<li><span><strong>Marca</strong> (esta pantalla). Se usa si la empresa no tiene un idioma configurado.</span></li>
+<li><span><strong><a href="#holding">Grupo Empresarial.</a></strong> Se usa si las dos de arriba no tienen un idioma configurado.</span></li>
 </ol>
 
 ¿Quiere la misma lengua del Grupo Empresarial? Elija **Heredar del grupo empresarial**.
