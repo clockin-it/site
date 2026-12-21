@@ -109,6 +109,8 @@ export function startManual({ app: appId, sections: SECTIONS, title, base }) {
       image.removeAttribute('title');
       if (paragraph) paragraph.replaceWith(figure);
     }
+    // The apps open in another tab, so the person keeps the steps at hand.
+    for (const link of source.querySelectorAll('a[href^="https://"]')) Object.assign(link, { target: '_blank', rel: 'noopener' });
     for (const table of source.querySelectorAll('table')) {
       const wrapper = element('div', { className: 'table' });
       table.replaceWith(wrapper);

@@ -5,7 +5,7 @@ The **Web Admin** is the system for those who **take care of the punches** of th
 ## How to open
 
 1. On the computer, open the **browser**. It is the program you use to see websites, like Chrome.
-2. At the top, type **admin.clockin.it** and press **Enter**.
+2. Click [admin.clockin.it](https://admin.clockin.it/). Or type this address at the top and press **Enter**.
 3. Done! The sign-in screen opened. You don't need to download anything.
 
 > Do you only have your phone? Use the [Admin App](../app-admin/?lang=en#sign-in). The account is the same.
@@ -15,7 +15,7 @@ The **Web Admin** is the system for those who **take care of the punches** of th
 Follow the numbers in the picture:
 
 1. **Company:** type the name of your company and choose it in the list that appears.
-2. **Email / Personal ID:** type one of the two. The personal ID is your number in the company.
+2. **Email / Personal ID:** type one of the two.
 3. **Password:** the one you created. Click the **eye** to see what you typed.
 4. **Sign In:** click here at the end.
 
@@ -37,7 +37,7 @@ Did you choose the wrong one? Click the **X** and choose again.
 
 You need to create your password. The system sends a **code** to your email.
 
-1. Click **Setup your account here**. Another page opens, the one of the **Admin App**.
+1. Click **Setup your account here**. Another page opens, the one of the [Admin App](https://appadmin.clockin.it/login).
 2. Fill in the **Company** and the **Email or Personal ID**.
 3. Read and check the **Privacy Policy** and the **Terms of Use**.
 4. Click **Continue**.

@@ -5,7 +5,7 @@ O **Admin Web** é o sistema de quem **cuida do ponto** da empresa. Nele você c
 ## Como abrir
 
 1. No computador, abra o **navegador**. É o programa que você usa para ver sites, como o Chrome.
-2. Lá em cima, digite **admin.clockin.it** e aperte **Enter**.
+2. Clique em [admin.clockin.it](https://admin.clockin.it/). Ou digite esse endereço lá em cima e aperte **Enter**.
 3. Pronto! A tela de entrar abriu. Não precisa baixar nada.
 
 > Está só com o celular? Use o [App Admin](../app-admin/?lang=pt-BR#sign-in). A conta é a mesma.
@@ -15,7 +15,7 @@ O **Admin Web** é o sistema de quem **cuida do ponto** da empresa. Nele você c
 Siga os números da figura:
 
 1. **Empresa:** escreva o nome da sua empresa e escolha na lista que aparece.
-2. **Email / Matrícula:** escreva um dos dois. A matrícula é o seu número na empresa.
+2. **Email / Matrícula:** escreva um dos dois.
 3. **Senha:** a que você criou. Clique no **olho** para ver o que escreveu.
 4. **Entrar:** clique aqui no fim.
 
@@ -37,7 +37,7 @@ Escolheu a errada? Clique no **X** e escolha de novo.
 
 Você precisa criar a sua senha. O sistema manda um **código** para o seu e-mail.
 
-1. Clique em **Configure sua conta aqui**. Abre outra página, a do **App Admin**.
+1. Clique em **Configure sua conta aqui**. Abre outra página, a do [App Admin](https://appadmin.clockin.it/login).
 2. Preencha a **Empresa** e o **Email ou Matrícula**.
 3. Leia e marque a **Política de Privacidade** e os **Termos de Uso**.
 4. Clique em **Continuar**.
