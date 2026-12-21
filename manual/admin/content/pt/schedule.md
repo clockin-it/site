@@ -14,6 +14,22 @@ Cada horário da escala se chama **agenda**. Exemplo: das 08:00 às 12:00 é uma
 
 ![O botão Escala, no menu da esquerda](schedule-open.png)
 
+<!-- only: wfs -->
+
+## A escala vem do {provider}?
+
+Abra a escala de uma pessoa. Apareceu o aviso da figura? Então a escala dela vem do **{provider}**, outro sistema da sua empresa.
+
+1. **Aviso azul:** diz que aqui você **só olha**. Para mudar, mude no **{provider}**.
+
+Com o aviso, os botões **Nova agenda**, **Gerar escala** e **Limpar a escala** não aparecem.
+
+Não apareceu o aviso? A escala dessa pessoa é feita aqui. Siga o resto desta página.
+
+![A escala de uma pessoa com o aviso azul, no número 1](schedule-wfs-month-wide.png)
+
+<!-- end -->
+
 ## Por onde começar
 
 1. **Colaborador:** escreva o nome ou a matrícula para ver a escala de **uma pessoa**.
@@ -129,9 +145,13 @@ Use só se a sua empresa faz a escala em **outro sistema**. Peça o arquivo para
 
 ![A tela de importar, com os números de 1 a 4](schedule-import-wide.png)
 
+<!-- only: system successfactors -->
+
 ## Não consegue mudar?
 
 Apareceu o aviso **Agenda sincronizada com o WFS**? A escala dessa pessoa vem do **WFS**, outro sistema da sua empresa. Mude por lá.
+
+<!-- end -->
 
 ## Onde mais aparece
 

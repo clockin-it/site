@@ -14,6 +14,22 @@ Each block of hours is also called a **schedule**. Example: from 08:00 to 12:00 
 
 ![The Schedule button, in the menu on the left](schedule-open.png)
 
+<!-- only: wfs -->
+
+## Does the schedule come from {provider}?
+
+Open the schedule of a person. Do you see the message in the picture? Then their schedule comes from **{provider}**, another system of your company.
+
+1. **Blue message:** says that here you **only look**. To change it, change it in **{provider}**.
+
+With the message, the buttons **New schedule**, **Generate schedule** and **Clear the schedule** don't appear.
+
+Don't you see the message? That person's schedule is made here. Follow the rest of this page.
+
+![The schedule of a person with the blue message, at number 1](schedule-wfs-month-wide.png)
+
+<!-- end -->
+
 ## Where to start
 
 1. **Employee:** type the name or the personal id to see the schedule of **one person**.
@@ -129,9 +145,13 @@ Only use this if your company makes the schedule in **another system**. Ask the 
 
 ![The import screen, with the numbers 1 to 4](schedule-import-wide.png)
 
+<!-- only: system successfactors -->
+
 ## Can't change it?
 
 Do you see the message **Schedule synced with WFS**? That person's schedule comes from **WFS**, another system of your company. Change it there.
+
+<!-- end -->
 
 ## Where else it appears
 

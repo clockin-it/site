@@ -2,7 +2,15 @@
 
 A Empresa é **quem contrata as pessoas**. Ela fica dentro de uma [Marca](#brand).
 
+<!-- only: system -->
+
 > Quem é **Admin. de RH** pode criar, mudar e apagar. Quem é **RH** só pode olhar. Não achou o botão? Troque o Perfil para **Completo** no [Menu do usuário](#user-menu).
+
+<!-- only: wfs successfactors -->
+
+> As empresas vêm do **{provider}**, outro sistema da sua empresa. Aqui você não cria nem apaga. Quem é **Admin. de RH** muda só alguns dados. Quem é **RH** só pode olhar. Não achou o botão? Troque o Perfil para **Completo** no [Menu do usuário](#user-menu).
+
+<!-- end -->
 
 ## Como abrir
 
@@ -14,6 +22,8 @@ A Empresa é **quem contrata as pessoas**. Ela fica dentro de uma [Marca](#brand
 
 ## A lista de empresas
 
+<!-- only: system -->
+
 1. **Descrição:** escreva aqui o nome da empresa para procurar.
 2. **Criar:** faz uma empresa nova.
 3. **Lápis:** muda a empresa.
@@ -21,6 +31,30 @@ A Empresa é **quem contrata as pessoas**. Ela fica dentro de uma [Marca](#brand
 5. **Lixeira:** apaga a empresa.
 
 ![A lista de empresas, com os números de 1 a 5](company-list-wide.png)
+
+<!-- only: wfs -->
+
+1. **Descrição:** escreva aqui o nome da empresa para procurar.
+2. **Lápis:** muda o que pode ser mudado aqui.
+3. **Olho:** mostra tudo sobre a empresa.
+
+Não tem o botão Criar nem a lixeira: a empresa vem do **{provider}**.
+
+![A lista de empresas, com os números de 1 a 3](company-wfs-list-wide.png)
+
+<!-- only: successfactors -->
+
+1. **Descrição:** escreva aqui o nome da empresa para procurar.
+2. **Lápis:** muda o que pode ser mudado aqui.
+3. **Olho:** mostra tudo sobre a empresa.
+
+Não tem o botão Criar nem a lixeira: a empresa vem do **{provider}**.
+
+![A lista de empresas, com os números de 1 a 3](company-successfactors-list-wide.png)
+
+<!-- end -->
+
+<!-- only: system -->
 
 ## Como criar uma empresa
 
@@ -43,7 +77,23 @@ Escolheu **GLB**? Aparecem menos campos: a marca, o código, o nome, o fuso e o 
 
 ![A tela de criar uma empresa, com os números de 1 a 10](company-create-wide.png)
 
+<!-- only: wfs successfactors -->
+
+## De onde vem uma empresa nova?
+
+Ela é criada no **{provider}**, e o clockin.it copia de lá sozinho.
+
+1. Peça a empresa nova para quem cuida do **{provider}**.
+2. Espere a próxima cópia. Ela não é na mesma hora.
+3. Procure a empresa na lista.
+
+A empresa apareceu? Confira a **marca** e o **fuso horário** dela. Isso se escolhe aqui.
+
+<!-- end -->
+
 ## A tela da empresa
+
+<!-- only: system -->
 
 Clique no **olho**, na lista, para ver:
 
@@ -55,7 +105,32 @@ Clique no **olho**, na lista, para ver:
 
 ![A tela da empresa, com os números de 1 a 5](company-view-wide.png)
 
+<!-- only: wfs -->
+
+Clique no **olho**, na lista, para ver:
+
+1. **Alterar:** muda o que pode ser mudado aqui.
+2. **Informações Básicas:** o nome, o código, o fuso e o idioma.
+3. **Marca:** a marca da empresa.
+
+![A tela da empresa, com os números de 1 a 3](company-wfs-view-wide.png)
+
+<!-- only: successfactors -->
+
+Clique no **olho**, na lista, para ver:
+
+1. **Alterar:** muda o que pode ser mudado aqui.
+2. **Obrigações legais:** baixa os arquivos que a lei pede.
+3. **Informações Básicas:** os nomes, os documentos, o endereço, o fuso e o idioma.
+4. **Marca:** a marca da empresa.
+
+![A tela da empresa, com os números de 1 a 4](company-successfactors-view-wide.png)
+
+<!-- end -->
+
 ## Como mudar uma empresa
+
+<!-- only: system -->
 
 1. Na lista, clique no **lápis** da empresa.
 2. Mude o que você quiser.
@@ -63,7 +138,40 @@ Clique no **olho**, na lista, para ver:
 
 > Campo **cinza** não dá para mudar aqui. É o CNPJ/CPF, ou um dado que vem de outro sistema da sua empresa.
 
+<!-- only: wfs -->
+
+Na lista, clique no **lápis** da empresa e siga os números da figura:
+
+1. **Aviso azul:** diz quais campos vêm do **{provider}**. Eles ficam **cinza**.
+2. **Código da Marca:** a [Marca](#brand) da empresa.
+3. **Fuso horário:** a hora do lugar.
+4. **Idioma padrão:** a língua dos e-mails. Deixe **Herdar da marca** para usar a mesma da marca.
+5. **Salvar:** clique aqui no fim. Sem salvar, nada muda.
+
+> Quer mudar um campo **cinza**? Peça para quem cuida do **{provider}**. Depois, a mudança aparece aqui sozinha.
+
+![A tela de mudar a empresa, com os números de 1 a 5](company-wfs-edit-wide.png)
+
+<!-- only: successfactors -->
+
+Na lista, clique no **lápis** da empresa e siga os números da figura:
+
+1. **Aviso azul:** diz quais campos vêm do **{provider}**. Eles ficam **cinza**.
+2. **Código da Marca:** a [Marca](#brand) da empresa.
+3. **CPF do responsável padrão:** o CPF de quem responde pelo que o sistema registra sozinho. Vazio, vale o do Grupo Empresarial.
+4. **Fuso horário:** a hora do lugar.
+5. **Idioma padrão:** a língua dos e-mails. Deixe **Herdar da marca** para usar a mesma da marca.
+6. **Salvar:** clique aqui no fim. Sem salvar, nada muda.
+
+> Quer mudar um campo **cinza**? Peça para quem cuida do **{provider}**. Depois, a mudança aparece aqui sozinha.
+
+![A tela de mudar a empresa, com os números de 1 a 6](company-successfactors-edit-wide.png)
+
+<!-- end -->
+
 ## Ativa ou inativa?
+
+<!-- only: system -->
 
 No fim da tela de mudar fica o **Status**:
 
@@ -73,6 +181,19 @@ No fim da tela de mudar fica o **Status**:
 > **Cuidado!** No Brasil, trocar o Status também fica gravado no arquivo de ponto da lei. Use **Inativo** só quando a empresa parou de funcionar.
 
 ![A tela de mudar a empresa, com o Status marcado](company-status-wide.png)
+
+<!-- only: wfs successfactors -->
+
+O **Status** vem do **{provider}**. Aqui ele fica cinza.
+
+- **Ativo:** a empresa funciona normalmente.
+- **Inativo:** **ninguém dessa empresa marca o ponto**. As pessoas continuam cadastradas.
+
+A empresa está inativa e não devia? Fale com quem cuida do **{provider}**.
+
+<!-- end -->
+
+<!-- only: system successfactors -->
 
 ## Obrigações legais
 
@@ -87,6 +208,10 @@ No relatório, você pode escolher **uma pessoa** só. E em **Campos**, clique e
 
 ![A janela das Obrigações legais, com os números de 1 a 4](company-legal-wide.png)
 
+<!-- end -->
+
+<!-- only: system -->
+
 ## Como apagar uma empresa
 
 1. Na lista, clique na **lixeira** da empresa.
@@ -95,6 +220,8 @@ No relatório, você pode escolher **uma pessoa** só. E em **Campos**, clique e
 > O sistema **não deixa** apagar uma empresa que tem [Unid. Organizacional](#organizational-unit) ou [Kiosk](#kiosk). Nesse caso, mude o Status para **Inativo**.
 
 ![A janela que pergunta se você quer apagar a empresa](company-delete.png)
+
+<!-- end -->
 
 ## Regra de ponto para a empresa inteira
 

@@ -2,7 +2,15 @@
 
 The Company is **who hires the people**. It is inside a [Brand](#brand).
 
+<!-- only: system -->
+
 > An **HR Admin** can create, change and delete. Someone in **HR** can only look. Can't find the button? Change the Profile to **Full** in the [User menu](#user-menu).
+
+<!-- only: wfs successfactors -->
+
+> The companies come from **{provider}**, another system of your company. You don't create or delete them here. An **HR Admin** changes only some details. Someone in **HR** can only look. Can't find the button? Change the Profile to **Full** in the [User menu](#user-menu).
+
+<!-- end -->
 
 ## How to open it
 
@@ -14,6 +22,8 @@ The Company is **who hires the people**. It is inside a [Brand](#brand).
 
 ## The list of companies
 
+<!-- only: system -->
+
 1. **Description:** type the name of the company here to look for it.
 2. **Create:** makes a new company.
 3. **Pencil:** changes the company.
@@ -21,6 +31,30 @@ The Company is **who hires the people**. It is inside a [Brand](#brand).
 5. **Trash can:** deletes the company.
 
 ![The list of companies, with the numbers 1 to 5](company-list-wide.png)
+
+<!-- only: wfs -->
+
+1. **Description:** type the name of the company here to look for it.
+2. **Pencil:** changes what can be changed here.
+3. **Eye:** shows everything about the company.
+
+There is no Create button and no trash can: the company comes from **{provider}**.
+
+![The list of companies, with the numbers 1 to 3](company-wfs-list-wide.png)
+
+<!-- only: successfactors -->
+
+1. **Description:** type the name of the company here to look for it.
+2. **Pencil:** changes what can be changed here.
+3. **Eye:** shows everything about the company.
+
+There is no Create button and no trash can: the company comes from **{provider}**.
+
+![The list of companies, with the numbers 1 to 3](company-successfactors-list-wide.png)
+
+<!-- end -->
+
+<!-- only: system -->
 
 ## How to create a company
 
@@ -43,7 +77,23 @@ Did you choose **GLB**? Fewer fields appear: the brand, the code, the name, the 
 
 ![The screen to create a company, with the numbers 1 to 10](company-create-wide.png)
 
+<!-- only: wfs successfactors -->
+
+## Where does a new company come from?
+
+It is created in **{provider}**, and clockin.it copies it from there by itself.
+
+1. Ask the people who take care of **{provider}** for the new company.
+2. Wait for the next copy. It is not at the same moment.
+3. Look for the company in the list.
+
+Is the company there? Check its **brand** and its **time zone**. You choose them here.
+
+<!-- end -->
+
 ## The company's screen
+
+<!-- only: system -->
 
 Click the **eye**, in the list, to see:
 
@@ -55,7 +105,32 @@ Click the **eye**, in the list, to see:
 
 ![The company's screen, with the numbers 1 to 5](company-view-wide.png)
 
+<!-- only: wfs -->
+
+Click the **eye**, in the list, to see:
+
+1. **Edit:** changes what can be changed here.
+2. **Basic Information:** the name, the code, the time zone and the language.
+3. **Brand:** the brand of the company.
+
+![The company's screen, with the numbers 1 to 3](company-wfs-view-wide.png)
+
+<!-- only: successfactors -->
+
+Click the **eye**, in the list, to see:
+
+1. **Edit:** changes what can be changed here.
+2. **Legal obligations:** downloads the files the law asks for.
+3. **Basic Information:** the names, the documents, the address, the time zone and the language.
+4. **Brand:** the brand of the company.
+
+![The company's screen, with the numbers 1 to 4](company-successfactors-view-wide.png)
+
+<!-- end -->
+
 ## How to change a company
+
+<!-- only: system -->
 
 1. In the list, click the company's **pencil**.
 2. Change what you want.
@@ -63,7 +138,40 @@ Click the **eye**, in the list, to see:
 
 > You can't change a **gray** field here. It is the CNPJ/CPF, or something that comes from another system of your company.
 
+<!-- only: wfs -->
+
+In the list, click the company's **pencil** and follow the numbers in the picture:
+
+1. **Blue message:** says which fields come from **{provider}**. They are **gray**.
+2. **Brand Code:** the [Brand](#brand) of the company.
+3. **Time Zone:** the time of the place.
+4. **Default language:** the language of the emails. Leave **Inherit from the brand** to use the same as the brand.
+5. **Save:** click here at the end. If you don't save, nothing changes.
+
+> Do you want to change a **gray** field? Ask the people who take care of **{provider}**. Then the change appears here by itself.
+
+![The screen to change the company, with the numbers 1 to 5](company-wfs-edit-wide.png)
+
+<!-- only: successfactors -->
+
+In the list, click the company's **pencil** and follow the numbers in the picture:
+
+1. **Blue message:** says which fields come from **{provider}**. They are **gray**.
+2. **Brand Code:** the [Brand](#brand) of the company.
+3. **Default responsible CPF:** the CPF of the person responsible for what the system records by itself. Empty, the Holding's is used.
+4. **Time Zone:** the time of the place.
+5. **Default language:** the language of the emails. Leave **Inherit from the brand** to use the same as the brand.
+6. **Save:** click here at the end. If you don't save, nothing changes.
+
+> Do you want to change a **gray** field? Ask the people who take care of **{provider}**. Then the change appears here by itself.
+
+![The screen to change the company, with the numbers 1 to 6](company-successfactors-edit-wide.png)
+
+<!-- end -->
+
 ## Active or inactive?
+
+<!-- only: system -->
 
 At the end of the screen to change it, there is the **Status**:
 
@@ -73,6 +181,19 @@ At the end of the screen to change it, there is the **Status**:
 > **Be careful!** In Brazil, changing the Status is also recorded in the punching file of the law. Only use **Inactive** when the company has stopped working.
 
 ![The screen to change the company, with the Status marked](company-status-wide.png)
+
+<!-- only: wfs successfactors -->
+
+The **Status** comes from **{provider}**. Here it is gray.
+
+- **Active:** the company works as usual.
+- **Inactive:** **nobody in that company can clock in**. The people stay registered.
+
+Is the company inactive when it shouldn't be? Talk to the people who take care of **{provider}**.
+
+<!-- end -->
+
+<!-- only: system successfactors -->
 
 ## Legal obligations
 
@@ -87,6 +208,10 @@ In the report, you can choose **just one person**. And in **Fields**, click **Ch
 
 ![The Legal obligations window, with the numbers 1 to 4](company-legal-wide.png)
 
+<!-- end -->
+
+<!-- only: system -->
+
 ## How to delete a company
 
 1. In the list, click the company's **trash can**.
@@ -95,6 +220,8 @@ In the report, you can choose **just one person**. And in **Fields**, click **Ch
 > The system **does not let you** delete a company that has an [Organizational Unit](#organizational-unit) or a [Kiosk](#kiosk). In that case, change the Status to **Inactive**.
 
 ![The window that asks if you want to delete the company](company-delete.png)
+
+<!-- end -->
 
 ## A punching rule for the whole company
 

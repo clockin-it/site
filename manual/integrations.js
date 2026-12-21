@@ -20,7 +20,10 @@ export const INTEGRATIONS = Object.freeze({
 });
 
 /** The integration of each holding. A new customer with an integration = one line here. Not listed: `system`. */
-export const HOLDINGS = Object.freeze({});
+export const HOLDINGS = Object.freeze({
+  'leroymerlin-bra': 'successfactors',
+  'pilgrims-mex': 'wfs',
+});
 
 export function integrationOf(holding) {
   return Object.hasOwn(HOLDINGS, holding ?? '') ? HOLDINGS[holding] : DEFAULT_INTEGRATION;
