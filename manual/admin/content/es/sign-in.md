@@ -5,7 +5,7 @@ El **Admin Web** es el sistema de quien **cuida los marcajes** de la empresa. En
 ## Cómo abrir
 
 1. En la computadora, abra el **navegador**. Es el programa que usted usa para ver sitios, como Chrome.
-2. Haga clic en [admin.clockin.it](https://admin.clockin.it/). O escriba esa dirección arriba y presione **Enter**.
+2. Haga clic en [Admin Web](https://admin.clockin.it/).
 3. ¡Listo! Se abrió la pantalla para entrar. No hace falta descargar nada.
 
 > ¿Solo tiene el celular? Use el [App Admin](../app-admin/?lang=es#sign-in). La cuenta es la misma.
@@ -43,7 +43,7 @@ Usted tiene que crear su contraseña. El sistema manda un **código** a su corre
 4. Haga clic en **Continuar**.
 5. Abra su correo y haga clic en el enlace, o copie el código en la página.
 6. Cree su contraseña.
-7. Vuelva a **admin.clockin.it** y entre con ella.
+7. Vuelva al [Admin Web](https://admin.clockin.it/) y entre con ella.
 
 ¿RR. HH. ya le entregó una contraseña? Entonces salte esta parte y vea la próxima.
 
@@ -67,7 +67,7 @@ Esta pantalla **no tiene** un botón para eso. Usted cambia la contraseña en el
 3. Llene la **Empresa** y el **Email o Empleado ID**, y haga clic en **Continuar**.
 4. Abra su correo y haga clic en el enlace, o copie el código en la página.
 5. Cree una contraseña nueva.
-6. Vuelva a **admin.clockin.it** y entre con ella.
+6. Vuelva al [Admin Web](https://admin.clockin.it/) y entre con ella.
 
 El código vale por **30 minutos**. ¿El correo no llegó? Mire también en la carpeta de **spam**. Vea las figuras en [Entrar a la aplicación](../app-admin/?lang=es#sign-in), en el manual del App Admin.
 

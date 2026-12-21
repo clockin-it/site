@@ -5,7 +5,7 @@ O **Admin Web** é o sistema de quem **cuida do ponto** da empresa. Nele você c
 ## Como abrir
 
 1. No computador, abra o **navegador**. É o programa que você usa para ver sites, como o Chrome.
-2. Clique em [admin.clockin.it](https://admin.clockin.it/). Ou digite esse endereço lá em cima e aperte **Enter**.
+2. Clique em [Admin Web](https://admin.clockin.it/).
 3. Pronto! A tela de entrar abriu. Não precisa baixar nada.
 
 > Está só com o celular? Use o [App Admin](../app-admin/?lang=pt-BR#sign-in). A conta é a mesma.
@@ -43,7 +43,7 @@ Você precisa criar a sua senha. O sistema manda um **código** para o seu e-mai
 4. Clique em **Continuar**.
 5. Abra o seu e-mail e clique no link, ou copie o código para a página.
 6. Crie a sua senha.
-7. Volte para **admin.clockin.it** e entre com ela.
+7. Volte para o [Admin Web](https://admin.clockin.it/) e entre com ela.
 
 O RH já entregou uma senha para você? Então pule esta parte e veja a próxima.
 
@@ -67,7 +67,7 @@ Esta tela **não tem** um botão para isso. Você troca a senha no **App Admin**
 3. Preencha a **Empresa** e o **Email ou Matrícula**, e clique em **Continuar**.
 4. Abra o seu e-mail e clique no link, ou copie o código para a página.
 5. Crie uma senha nova.
-6. Volte para **admin.clockin.it** e entre com ela.
+6. Volte para o [Admin Web](https://admin.clockin.it/) e entre com ela.
 
 O código vale por **30 minutos**. O e-mail não chegou? Olhe também na caixa de **spam**. Veja as figuras em [Entrar no aplicativo](../app-admin/?lang=pt-BR#sign-in), no manual do App Admin.
 

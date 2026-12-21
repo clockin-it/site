@@ -5,7 +5,7 @@ The **Web Admin** is the system for those who **take care of the punches** of th
 ## How to open
 
 1. On the computer, open the **browser**. It is the program you use to see websites, like Chrome.
-2. Click [admin.clockin.it](https://admin.clockin.it/). Or type this address at the top and press **Enter**.
+2. Click [Web Admin](https://admin.clockin.it/).
 3. Done! The sign-in screen opened. You don't need to download anything.
 
 > Do you only have your phone? Use the [Admin App](../app-admin/?lang=en#sign-in). The account is the same.
@@ -43,7 +43,7 @@ You need to create your password. The system sends a **code** to your email.
 4. Click **Continue**.
 5. Open your email and click the link, or copy the code to the page.
 6. Create your password.
-7. Go back to **admin.clockin.it** and sign in with it.
+7. Go back to the [Web Admin](https://admin.clockin.it/) and sign in with it.
 
 Did HR already give you a password? Then skip this part and see the next one.
 
@@ -67,7 +67,7 @@ This screen **does not have** a button for that. You change the password in the 
 3. Fill in the **Company** and the **Email or Personal ID**, and click **Continue**.
 4. Open your email and click the link, or copy the code to the page.
 5. Create a new password.
-6. Go back to **admin.clockin.it** and sign in with it.
+6. Go back to the [Web Admin](https://admin.clockin.it/) and sign in with it.
 
 The code works for **30 minutes**. The email did not arrive? Look in the **spam** folder too. See the pictures in [Signing in](../app-admin/?lang=en#sign-in), in the Admin App manual.
 
