@@ -29,7 +29,7 @@ Só o **suporte do clockin.it** cria um departamento. Por isso, você não vê o
 3. Escolha o **nome** que todos conhecem, como "Balcão".
 4. Fale com o suporte do clockin.it.
 
-> **Confira bem a empresa e a unidade!** Depois de criado, o departamento não muda de lugar.
+> **Confira bem a empresa e a unidade!** Depois de criado, o departamento não consegue mais alterar estas informações.
 
 ## A tela do departamento
 

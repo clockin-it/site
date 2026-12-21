@@ -29,7 +29,7 @@ Only **clockin.it support** creates a department. That is why you don't see the 
 3. Choose the **name** everyone knows, like "Front Counter".
 4. Talk to clockin.it support.
 
-> **Check the company and the unit carefully!** Once created, the department can't move to another place.
+> **Check the company and the unit carefully!** Once created, the department can no longer change this information.
 
 ## The department's screen
 

@@ -29,7 +29,7 @@ Solo el **soporte de clockin.it** crea un departamento. Por eso, usted no ve el 
 3. Elija el **nombre** que todos conocen, como "Mostrador".
 4. Hable con el soporte de clockin.it.
 
-> **¡Revise bien la compañía y la unidad!** Después de creado, el departamento no cambia de lugar.
+> **¡Revise bien la compañía y la unidad!** Después de creado, el departamento ya no puede cambiar esta información.
 
 ## La pantalla del departamento
 
