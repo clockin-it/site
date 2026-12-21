@@ -2,8 +2,6 @@
 
 O **Admin Web** é o sistema de quem **cuida do ponto** da empresa. Nele você cadastra as pessoas, escolhe como cada uma marca o ponto e vê quem marcou. Para marcar o **seu** ponto, use o [App clockin.it](../app/?lang=pt-BR#sign-in).
 
-> Quem é **Admin. de RH**, **RH** ou **Gerente** pode entrar.
-
 ## Como abrir
 
 1. No computador, abra o **navegador**. É o programa que você usa para ver sites, como o Chrome.
