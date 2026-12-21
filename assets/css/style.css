@@ -1045,6 +1045,42 @@ p {
 	color: #64bb46ff;
 }
 
+/* Language menu (legal/language-menu.css): white over the green banner, in color on the white sticky bar */
+.navbar .legal-language {
+	--brand: #fff;
+	--surface: rgba(255, 255, 255, 0.15);
+	--border: rgba(255, 255, 255, 0.5);
+	margin-left: auto;
+	font-family: "Poppins", sans-serif;
+}
+
+.sticky .legal-language {
+	--brand: #64bb46;
+	--surface: #f5f8f4;
+	--border: #e1e8df;
+}
+
+.navbar .legal-language-list {
+	--border: #e1e8df;
+	--text: #1f2a24;
+	--link: #3a7d26;
+	--quote-bg: #f1f8ee;
+	z-index: 10;
+}
+
+@media (max-width: 991px) {
+	.navbar .legal-language {
+		margin-right: 12px;
+	}
+}
+
+@media (min-width: 992px) {
+	.navbar .legal-language {
+		order: 1;
+		margin-left: 0;
+	}
+}
+
 /*===== HEADER HERO =====*/
 .header-hero {
 	position: relative;
