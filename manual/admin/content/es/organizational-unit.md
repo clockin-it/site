@@ -59,7 +59,7 @@ En la lista, haga clic en el **lápiz** de la unidad y siga los números de la f
 ## ¿Activa o inactiva?
 
 - **Activo:** la unidad funciona normalmente.
-- **Inactivo:** nadie de esa unidad puede **marcar** ni **entrar en clockin.it**. Las personas siguen registradas.
+- **Inactivo:** nadie de esa unidad puede **marcar**. Las personas siguen registradas.
 
 ¿Volvió a **Activo**? Las personas pueden marcar otra vez.
 

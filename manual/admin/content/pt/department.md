@@ -61,7 +61,7 @@ Os outros campos também estão cinza? Eles vêm de **outro sistema** da sua emp
 ## Ativo ou inativo?
 
 - **Ativo:** o departamento funciona normalmente.
-- **Inativo:** ninguém desse departamento **marca o ponto** nem **entra no clockin.it**. As pessoas continuam cadastradas.
+- **Inativo:** ninguém desse departamento **marca o ponto**. As pessoas continuam cadastradas.
 
 Voltou para **Ativo**? As pessoas voltam a marcar o ponto.
 

@@ -61,7 +61,7 @@ En la lista, haga clic en el **lápiz** del departamento y siga los números de 
 ## ¿Activo o inactivo?
 
 - **Activo:** el departamento funciona normalmente.
-- **Inactivo:** nadie de ese departamento puede **marcar** ni **entrar en clockin.it**. Las personas siguen registradas.
+- **Inactivo:** nadie de ese departamento puede **marcar**. Las personas siguen registradas.
 
 ¿Volvió a **Activo**? Las personas pueden marcar otra vez.
 

@@ -61,7 +61,7 @@ Are the other fields gray too? They come from **another system** of your company
 ## Active or inactive?
 
 - **Active:** the department works as usual.
-- **Inactive:** nobody in that department can **clock in** or **log in to clockin.it**. The people stay registered.
+- **Inactive:** nobody in that department can **clock in**. The people stay registered.
 
 Is it **Active** again? The people can clock in again.
 
