@@ -8,7 +8,7 @@
 
 ¡En los dos! La cuenta es la misma, y las pantallas son casi iguales.
 
-- **En el celular:** descargue **clockin.it** en **Google Play** (Android) o en la **App Store** (iPhone).
+- **En el celular:** descargue **clockin.it** en **Google Play** (Android) o en la **App Store** (iPhone). Los botones están en [Descargar la aplicación](#download).
 - **En la computadora:** abra el navegador y escriba **app.clockin.it**. No hace falta descargar nada.
 
 Su empresa elige dónde puede marcar usted: en el celular, en la computadora o en los dos. Vea en [Marcar entrada y salida](#punching).

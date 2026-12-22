@@ -8,7 +8,7 @@
 
 Both! The account is the same, and the screens are almost the same.
 
-- **On the phone:** download **clockin.it** from **Google Play** (Android) or the **App Store** (iPhone).
+- **On the phone:** download **clockin.it** from **Google Play** (Android) or the **App Store** (iPhone). The buttons are in [Download the app](#download).
 - **On the computer:** open the browser and type **app.clockin.it**. You don't need to download anything.
 
 Your company chooses where you can punch: on the phone, on the computer or on both. See [Clocking in and out](#punching).
