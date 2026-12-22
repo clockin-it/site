@@ -2,8 +2,6 @@
 
 Esta página mostra **a ordem certa** para usar o App Admin, até as pessoas marcarem o ponto. A parte mais importante é cadastrar o **rosto** delas.
 
-> Quem é **Admin. de RH** faz o caminho todo. Quem é **RH** pula o passo **1**. O **gestor** pula os passos **1**, **8** e **9**.
-
 ## O caminho
 
 Comece em cima e siga as setas. Clique em uma caixa para abrir a explicação dela.

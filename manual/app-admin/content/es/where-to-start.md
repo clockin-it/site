@@ -2,8 +2,6 @@
 
 Esta página muestra **el orden correcto** para usar el App Admin, hasta que las personas marquen. La parte más importante es registrar su **rostro**.
 
-> Quien es **Admin. RR. HH.** hace todo el camino. Quien es **RR. HH.** se salta el paso **1**. El **gestor** se salta los pasos **1**, **8** y **9**.
-
 ## El camino
 
 Empiece arriba y siga las flechas. Haga clic en una caja para abrir su explicación.

@@ -2,8 +2,6 @@
 
 This page shows **the right order** to use the Admin App, until people clock in. The most important part is to register their **faces**.
 
-> An **HR Admin** does the whole path. Someone in **HR** skips step **1**. The **manager** skips steps **1**, **8** and **9**.
-
 ## The path
 
 Start at the top and follow the arrows. Click a box to open its explanation.
