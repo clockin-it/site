@@ -8,7 +8,7 @@ The **Admin App** is the app for those who **take care of other people's punches
 
 Both! The account is the same, and the screens are almost the same.
 
-- **On the phone:** download **clockin.it admin** from **Google Play** (Android) or the **App Store** (iPhone).
+- **On the phone:** download **clockin.it admin** from **Google Play** (Android) or the **App Store** (iPhone). The buttons are in [Download the app](#download).
 - **On the computer:** open the browser and type **appadmin.clockin.it**. You don't need to download anything.
 
 What changes: the **Camera** tab, which takes the picture of the face right there, only exists **on the phone**. On the computer, you use a picture that is already saved on it.
@@ -95,6 +95,8 @@ Done, you are in! See what is on the screen:
 - [Multiple](#multiple): registers many faces at once.
 - [Kiosk](#kiosk): creates and takes care of the devices everybody uses. The manager does not see this tab.
 - [Punches](#punching): shows who punched.
+
+You don't know what to do first? See the right order in [Where to start](#where-to-start).
 
 ## Can't sign in? Check
 

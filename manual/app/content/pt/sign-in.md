@@ -8,7 +8,7 @@ O **clockin.it** é o aplicativo em que **você marca o seu próprio ponto**. Ma
 
 Nos dois! A conta é a mesma, e as telas são quase iguais.
 
-- **No celular:** baixe o **clockin.it** na **Google Play** (Android) ou na **App Store** (iPhone).
+- **No celular:** baixe o **clockin.it** na **Google Play** (Android) ou na **App Store** (iPhone). Os botões estão em [Baixar o aplicativo](#download).
 - **No computador:** abra o navegador e digite **app.clockin.it**. Não precisa baixar nada.
 
 A sua empresa escolhe onde você pode marcar o ponto: no celular, no computador ou nos dois. Veja em [Marcar o ponto](#punching).
@@ -120,6 +120,8 @@ O resto desta tela está explicado em [Home](#home).
 - [Notificações](#notifications): guarda os avisos que você recebeu.
 
 Falta a **Escala** ou as **Férias**? A sua empresa não usa essa parte. É normal.
+
+Não sabe o que fazer primeiro? Veja a ordem certa em [Por onde começar](#where-to-start).
 
 ## Não consegue entrar? Confira
 

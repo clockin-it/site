@@ -8,7 +8,7 @@ El **App Admin** es la aplicación de quien **cuida los marcajes** de los demás
 
 ¡En los dos! La cuenta es la misma, y las pantallas son casi iguales.
 
-- **En el celular:** descargue **clockin.it admin** en **Google Play** (Android) o en la **App Store** (iPhone).
+- **En el celular:** descargue **clockin.it admin** en **Google Play** (Android) o en la **App Store** (iPhone). Los botones están en [Descargar la aplicación](#download).
 - **En la computadora:** abra el navegador y escriba **appadmin.clockin.it**. No hace falta descargar nada.
 
 Lo que cambia: la pestaña **Cámara**, que toma la foto del rostro en el momento, solo existe **en el celular**. En la computadora, usted usa una foto que ya está guardada en ella.
@@ -95,6 +95,8 @@ Después de entrar, la aplicación pregunta: **¿Desea acceder por biometría en
 - [Múltiple](#multiple): registra muchos rostros de una vez.
 - [Kiosk](#kiosk): crea y cuida los dispositivos que todos usan. El gestor no ve esta pestaña.
 - [Marcajes](#punching): muestra quién marcó.
+
+¿No sabe qué hacer primero? Vea el orden correcto en [Por dónde empezar](#where-to-start).
 
 ## ¿No puede entrar? Revise
 

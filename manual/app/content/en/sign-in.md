@@ -8,7 +8,7 @@
 
 Both! The account is the same, and the screens are almost the same.
 
-- **On the phone:** download **clockin.it** from **Google Play** (Android) or the **App Store** (iPhone).
+- **On the phone:** download **clockin.it** from **Google Play** (Android) or the **App Store** (iPhone). The buttons are in [Download the app](#download).
 - **On the computer:** open the browser and type **app.clockin.it**. You don't need to download anything.
 
 Your company chooses where you can punch: on the phone, on the computer or on both. See [Clocking in and out](#punching).
@@ -120,6 +120,8 @@ The rest of this screen is explained in [Home](#home).
 - [Notifications](#notifications): keeps the notices you got.
 
 Is **Schedule** or **Vacation** missing? Your company does not use that part. It is normal.
+
+You don't know what to do first? See the right order in [Where to start](#where-to-start).
 
 ## Can't sign in? Check
 

@@ -1,14 +1,26 @@
-// The tabs of the clockin.it App manual, in the order they appear: how to sign in,
-// the first screen, how to punch, then one for each button of the app's bar, then
+// The tabs of the clockin.it App manual, in the order they appear: how to download
+// it and sign in, the order to do everything, the first screen, how to punch, then one for each button of the app's bar, then
 // the menu. Labels are the ones the app itself shows in each language.
 //
 // To publish a tab: write content/<pt|en|es>/<id>.md and set `ready` to true.
 export const SECTIONS = [
   {
+    id: 'download',
+    ready: true,
+    label: { pt: 'Baixar o aplicativo', en: 'Download the app', es: 'Descargar la aplicación' },
+    icon: '<line x1="128" y1="144" x2="128" y2="32"/><polyline points="216 144 216 208 40 208 40 144"/><polyline points="168 104 128 144 88 104"/>',
+  },
+  {
     id: 'sign-in',
     ready: true,
     label: { pt: 'Entrar no aplicativo', en: 'Signing in', es: 'Entrar a la aplicación' },
     icon: '<polyline points="94 170 136 128 94 86"/><line x1="24" y1="128" x2="136" y2="128"/><path d="M136,40h56a8,8,0,0,1,8,8V208a8,8,0,0,1-8,8H136"/>',
+  },
+  {
+    id: 'where-to-start',
+    ready: true,
+    label: { pt: 'Por onde começar', en: 'Where to start', es: 'Por dónde empezar' },
+    icon: '<circle cx="56" cy="56" r="24"/><circle cx="200" cy="200" r="24"/><path d="M80,56h96a36,36,0,0,1,0,72H80a36,36,0,0,0,0,72h96"/>',
   },
   {
     id: 'home',
