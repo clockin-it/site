@@ -8,7 +8,7 @@ The **Admin App** is the app for those who **take care of other people's punches
 
 Both! The account is the same, and the screens are almost the same.
 
-- **On the phone:** download **clockin.it admin** from **Google Play** (Android) or the **App Store** (iPhone).
+- **On the phone:** download **clockin.it admin** from **Google Play** (Android) or the **App Store** (iPhone). The buttons are in [Download the app](#download).
 - **On the computer:** open the browser and type **appadmin.clockin.it**. You don't need to download anything.
 
 What changes: the **Camera** tab, which takes the picture of the face right there, only exists **on the phone**. On the computer, you use a picture that is already saved on it.

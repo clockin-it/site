@@ -103,8 +103,13 @@ export function startManual({ app: appId, sections: SECTIONS, title, base }) {
     source.innerHTML = DOMPurify.sanitize(marked.parse(markdown, { gfm: true }));
     for (const image of source.querySelectorAll('img')) {
       image.src = new URL(`images/${lang}/${image.getAttribute('src')}`, BASE).href;
-      const figure = element('figure', { className: 'shot' });
       const paragraph = image.closest('p');
+      if (image.closest('a')) {
+        // A picture with a link is a button (the app stores), and stays in the text.
+        paragraph.classList.add('stores');
+        continue;
+      }
+      const figure = element('figure', { className: 'shot' });
       if (image.src.endsWith('-wide.png')) {
         // Too small to read on a phone: a tap opens it full size.
         const link = element('a', { href: image.src, target: '_blank', rel: 'noopener' });

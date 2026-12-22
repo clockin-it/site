@@ -8,7 +8,7 @@ O **App Admin** é o aplicativo de quem **cuida do ponto** dos outros. Com ele v
 
 Nos dois! A conta é a mesma, e as telas são quase iguais.
 
-- **No celular:** baixe o **clockin.it admin** na **Google Play** (Android) ou na **App Store** (iPhone).
+- **No celular:** baixe o **clockin.it admin** na **Google Play** (Android) ou na **App Store** (iPhone). Os botões estão em [Baixar o aplicativo](#download).
 - **No computador:** abra o navegador e digite **appadmin.clockin.it**. Não precisa baixar nada.
 
 O que muda: a aba **Câmera**, que tira a foto do rosto na hora, só existe **no celular**. No computador, você usa uma foto que já está guardada nele.

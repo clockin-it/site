@@ -421,6 +421,24 @@ a.card:hover {
     justify-self: center;
 }
 
+/* The buttons of the app stores, side by side. */
+.doc .stores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.stores a {
+    border-radius: 10px;
+}
+
+.stores img {
+    display: block;
+    width: auto;
+    height: 60px;
+}
+
 /* Who wins: the first step is the strongest. */
 .doc .ladder {
     margin: 1.5rem 0;
