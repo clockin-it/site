@@ -2,8 +2,6 @@
 
 O **clockin.it** é o aplicativo em que **você marca o seu próprio ponto**.
 
-> Só consegue **entrar** quem o **RH** já cadastrou.
-
 ## No celular
 
 Toque no botão da loja do seu celular:

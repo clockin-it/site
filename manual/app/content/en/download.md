@@ -2,8 +2,6 @@
 
 **clockin.it** is the app where **you make your own punches**.
 
-> Only people that **HR** already registered can **sign in**.
-
 ## On the phone
 
 Tap the button of the store of your phone:

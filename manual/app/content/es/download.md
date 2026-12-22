@@ -2,8 +2,6 @@
 
 **clockin.it** es la aplicación en la que **usted hace sus propios marcajes**.
 
-> Solo puede **entrar** quien **RR. HH.** ya registró.
-
 ## En el celular
 
 Toque el botón de la tienda de su celular:
