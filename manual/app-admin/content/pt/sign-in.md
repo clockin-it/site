@@ -96,6 +96,8 @@ Pronto, você entrou! Veja o que tem na tela:
 - [Kiosk](#kiosk): cria e cuida dos aparelhos que todo mundo usa. O gestor não vê esta aba.
 - [Ponto](#punching): mostra quem marcou o ponto.
 
+Não sabe o que fazer primeiro? Veja a ordem certa em [Por onde começar](#where-to-start).
+
 ## Não consegue entrar? Confira
 
 - **Login ou senha inválidos:** escreva de novo, devagar. Se não der, use **Esqueceu a senha?**.

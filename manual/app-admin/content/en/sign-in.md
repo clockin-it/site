@@ -96,6 +96,8 @@ Done, you are in! See what is on the screen:
 - [Kiosk](#kiosk): creates and takes care of the devices everybody uses. The manager does not see this tab.
 - [Punches](#punching): shows who punched.
 
+You don't know what to do first? See the right order in [Where to start](#where-to-start).
+
 ## Can't sign in? Check
 
 - **Invalid login or password:** type it again, slowly. If it does not work, use **Forgot Password?**.

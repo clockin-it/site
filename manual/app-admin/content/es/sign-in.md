@@ -96,6 +96,8 @@ Después de entrar, la aplicación pregunta: **¿Desea acceder por biometría en
 - [Kiosk](#kiosk): crea y cuida los dispositivos que todos usan. El gestor no ve esta pestaña.
 - [Marcajes](#punching): muestra quién marcó.
 
+¿No sabe qué hacer primero? Vea el orden correcto en [Por dónde empezar](#where-to-start).
+
 ## ¿No puede entrar? Revise
 
 - **Usuario o contraseña inválidos:** escriba de nuevo, despacio. Si no funciona, use **¿Olvidaste tu contraseña?**.

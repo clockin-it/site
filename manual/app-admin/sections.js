@@ -17,6 +17,12 @@ export const SECTIONS = [
     icon: '<polyline points="94 170 136 128 94 86"/><line x1="24" y1="128" x2="136" y2="128"/><path d="M136,40h56a8,8,0,0,1,8,8V208a8,8,0,0,1-8,8H136"/>',
   },
   {
+    id: 'where-to-start',
+    ready: true,
+    label: { pt: 'Por onde começar', en: 'Where to start', es: 'Por dónde empezar' },
+    icon: '<circle cx="56" cy="56" r="24"/><circle cx="200" cy="200" r="24"/><path d="M80,56h96a36,36,0,0,1,0,72H80a36,36,0,0,0,0,72h96"/>',
+  },
+  {
     id: 'employees',
     ready: true,
     label: { pt: 'Colaboradores', en: 'Employees', es: 'Colaboradores' },

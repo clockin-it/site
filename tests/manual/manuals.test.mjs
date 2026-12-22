@@ -62,27 +62,27 @@ describe('the name of the manual on top of the page', () => {
   }
 });
 
-describe('links between the tabs of the admin manual', () => {
-  for (const lang of LANGS) for (const { id } of ADMIN) {
+for (const manual of ['admin', 'app-admin']) describe(`links between the tabs of the ${manual} manual`, () => {
+  for (const lang of LANGS) for (const { id } of MANUALS[manual]) {
     it(`${lang}/${id}: a link has the full name of the tab, as in the list`, () => {
-      const markdown = readFileSync(new URL(`../../manual/admin/content/${lang}/${id}.md`, import.meta.url), 'utf8');
+      const markdown = readFileSync(new URL(`../../manual/${manual}/content/${lang}/${id}.md`, import.meta.url), 'utf8');
       for (const [, text, to, htmlTo, htmlText] of markdown.matchAll(/\[([^\]]+)\]\(#([\w-]+)\)|<a href="#([\w-]+)">([^<]+)<\/a>/g)) {
-        const tab = ADMIN.find((section) => section.id === (to ?? htmlTo));
+        const tab = MANUALS[manual].find((section) => section.id === (to ?? htmlTo));
         assert.equal((text ?? htmlText).replace(/\.$/, ''), tab?.label[lang]);
       }
     });
   }
 });
 
-describe('the path of the admin manual', () => {
+for (const [manual, count] of [['admin', 12], ['app-admin', 10]]) describe(`the path of the ${manual} manual`, () => {
   it('has the same boxes, in the same order, in every language and integration', () => {
     const boxes = (lang, integration) => {
-      const markdown = readFileSync(new URL(`../../manual/admin/content/${lang}/where-to-start.md`, import.meta.url), 'utf8');
+      const markdown = readFileSync(new URL(`../../manual/${manual}/content/${lang}/where-to-start.md`, import.meta.url), 'utf8');
       const flow = markdownFor(markdown, integration).match(/<div class="flow">[\s\S]*?<\/div>/)[0];
       assert.doesNotMatch(flow, /\n\s*\n/, 'an empty line ends the drawing');
       return [...flow.matchAll(/<li\b[^>]*><a href="([^"]+)">/g)].map(([, href]) => href.replace(/lang=[\w-]+/, ''));
     };
-    assert.equal(boxes('pt', DEFAULT_INTEGRATION).length, 12);
+    assert.equal(boxes('pt', DEFAULT_INTEGRATION).length, count);
     for (const integration of Object.keys(INTEGRATIONS)) for (const lang of LANGS) assert.deepEqual(boxes(lang, integration), boxes('pt', DEFAULT_INTEGRATION), `${lang} ${integration}`);
   });
 });
