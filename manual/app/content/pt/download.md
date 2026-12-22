@@ -1,6 +1,6 @@
 # Baixar o aplicativo
 
-O **clockin.it** é o aplicativo em que **você marca o seu próprio ponto**. Ele é de graça.
+O **clockin.it** é o aplicativo em que **você marca o seu próprio ponto**.
 
 > Só consegue **entrar** quem o **RH** já cadastrou.
 

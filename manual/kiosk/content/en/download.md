@@ -1,8 +1,6 @@
 # Download the app
 
-The Kiosk is **one device that everyone uses** to clock in, like a tablet on the wall by the entrance. First, you download the app on it. In the store, its name is **clockin.it kiosk**. It is free.
-
-> This tab is for **the person who looks after the device**, like HR. Do you only want to clock in? You don't download anything: see [Clocking in and out](#punching).
+The Kiosk is **one device that everyone uses** to clock in, like a tablet on the wall by the entrance. First, you download the app on it. In the store, its name is **clockin.it kiosk**.
 
 ## On the tablet or phone
 

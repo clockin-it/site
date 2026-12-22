@@ -1,8 +1,6 @@
 # Descargar la aplicación
 
-El Kiosk es **un solo dispositivo que todos usan** para marcar, como una tableta en la pared de la entrada. Primero, usted descarga la aplicación en él. En la tienda, su nombre es **clockin.it kiosk**. Es gratis.
-
-> Esta pestaña es para **quien cuida el dispositivo**, como RR. HH. ¿Solo quiere marcar? Usted no descarga nada: vea [Marcar entrada y salida](#punching).
+El Kiosk es **un solo dispositivo que todos usan** para marcar, como una tableta en la pared de la entrada. Primero, usted descarga la aplicación en él. En la tienda, su nombre es **clockin.it kiosk**.
 
 ## En la tableta o en el celular
 

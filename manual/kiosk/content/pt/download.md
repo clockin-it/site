@@ -1,8 +1,6 @@
 # Baixar o aplicativo
 
-O Kiosk é **um aparelho só, que todo mundo usa** para marcar o ponto, como um tablet na parede da entrada. Primeiro, você baixa o aplicativo nele. Na loja, o nome é **clockin.it kiosk**. É de graça.
-
-> Esta aba é para **quem cuida do aparelho**, como o RH. Quer só marcar o ponto? Você não baixa nada: veja em [Marcar o ponto](#punching).
+O Kiosk é **um aparelho só, que todo mundo usa** para marcar o ponto, como um tablet na parede da entrada. Primeiro, você baixa o aplicativo nele. Na loja, o nome é **clockin.it kiosk**.
 
 ## No tablet ou no celular
 

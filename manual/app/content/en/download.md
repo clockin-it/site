@@ -1,6 +1,6 @@
 # Download the app
 
-**clockin.it** is the app where **you make your own punches**. It is free.
+**clockin.it** is the app where **you make your own punches**.
 
 > Only people that **HR** already registered can **sign in**.
 

@@ -1,6 +1,6 @@
 # Descargar la aplicación
 
-**clockin.it** es la aplicación en la que **usted hace sus propios marcajes**. Es gratis.
+**clockin.it** es la aplicación en la que **usted hace sus propios marcajes**.
 
 > Solo puede **entrar** quien **RR. HH.** ya registró.
 
