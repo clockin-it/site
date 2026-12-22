@@ -74,6 +74,19 @@ describe('links between the tabs of the admin manual', () => {
   }
 });
 
+describe('the path of the admin manual', () => {
+  it('has the same boxes, in the same order, in every language and integration', () => {
+    const boxes = (lang, integration) => {
+      const markdown = readFileSync(new URL(`../../manual/admin/content/${lang}/where-to-start.md`, import.meta.url), 'utf8');
+      const flow = markdownFor(markdown, integration).match(/<div class="flow">[\s\S]*?<\/div>/)[0];
+      assert.doesNotMatch(flow, /\n\s*\n/, 'an empty line ends the drawing');
+      return [...flow.matchAll(/<li\b[^>]*><a href="([^"]+)">/g)].map(([, href]) => href.replace(/lang=[\w-]+/, ''));
+    };
+    assert.equal(boxes('pt', DEFAULT_INTEGRATION).length, 12);
+    for (const integration of Object.keys(INTEGRATIONS)) for (const lang of LANGS) assert.deepEqual(boxes(lang, integration), boxes('pt', DEFAULT_INTEGRATION), `${lang} ${integration}`);
+  });
+});
+
 describe('integrations of the manual', () => {
   it('every holding is a valid slug and has a known integration; any other uses the standard manual', () => {
     for (const [holding, integration] of Object.entries(HOLDINGS)) {
