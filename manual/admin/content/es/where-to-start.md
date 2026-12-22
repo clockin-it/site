@@ -52,9 +52,9 @@ Su empresa usa **{provider}**, otro sistema. El camino es el mismo, pero las caj
 <!-- only: wfs successfactors -->
 <em>Viene de {provider}</em></li>
 <!-- end -->
-<!-- only: system -->
-<li><a href="#schedule">Escala</a> <span>Los días y las horas de trabajo.</span> <em class="flow-you">Usted la crea</em></li>
-<!-- only: wfs successfactors -->
+<!-- only: system successfactors -->
+<li class="flow-optional"><a href="#schedule">Escala</a> <span>Los días y las horas de trabajo.</span> <em>Si quiere</em></li>
+<!-- only: wfs -->
 <li><a href="#schedule">Escala</a> <span>Los días y las horas de trabajo.</span> <em>Viene de {provider} o usted la crea</em></li>
 <!-- end -->
 </ol>
@@ -123,7 +123,10 @@ Es como una caja dentro de otra. Por eso el orden importa: la Compañía necesit
 <!-- only: wfs successfactors -->
 
 6. [Colaborador](#employee): las personas llegan de {provider}. Revise que el **Registro de marcaje** esté **Habilitado** para quien marca.
+<!-- only: wfs -->
 7. [Escala](#schedule): ¿viene de {provider}? Entonces aquí usted **solo mira**: para cambiarla, cámbiela en {provider}. ¿No viene? **Usted la crea** aquí. Sin escala, la persona marca igual.
+<!-- only: successfactors -->
+7. [Escala](#schedule): hágala si quiere que la persona vea sus horarios en la aplicación. Sin escala, ella marca igual.
 
 <!-- end -->
 

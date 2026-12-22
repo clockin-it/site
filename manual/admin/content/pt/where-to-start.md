@@ -52,9 +52,9 @@ A sua empresa usa o **{provider}**, outro sistema. O caminho é o mesmo, mas as 
 <!-- only: wfs successfactors -->
 <em>Vem do {provider}</em></li>
 <!-- end -->
-<!-- only: system -->
-<li><a href="#schedule">Escala</a> <span>Os dias e as horas de trabalho.</span> <em class="flow-you">Você cria</em></li>
-<!-- only: wfs successfactors -->
+<!-- only: system successfactors -->
+<li class="flow-optional"><a href="#schedule">Escala</a> <span>Os dias e as horas de trabalho.</span> <em>Se quiser</em></li>
+<!-- only: wfs -->
 <li><a href="#schedule">Escala</a> <span>Os dias e as horas de trabalho.</span> <em>Vem do {provider} ou você cria</em></li>
 <!-- end -->
 </ol>
@@ -123,7 +123,10 @@ A sua empresa usa o **{provider}**, outro sistema. O caminho é o mesmo, mas as 
 <!-- only: wfs successfactors -->
 
 6. [Colaborador](#employee): as pessoas chegam do {provider}. Confira se o **Registro de ponto** está **Habilitado** para quem marca o ponto.
+<!-- only: wfs -->
 7. [Escala](#schedule): ela vem do {provider}? Então aqui você **só olha**: para mudar, mude no {provider}. Não vem? **Você cria** aqui. Sem escala, a pessoa marca o ponto do mesmo jeito.
+<!-- only: successfactors -->
+7. [Escala](#schedule): faça se você quer que a pessoa veja os horários dela no aplicativo. Sem escala, ela marca o ponto do mesmo jeito.
 
 <!-- end -->
 

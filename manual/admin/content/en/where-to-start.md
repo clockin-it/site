@@ -52,9 +52,9 @@ Your company uses **{provider}**, another system. The path is the same, but the 
 <!-- only: wfs successfactors -->
 <em>From {provider}</em></li>
 <!-- end -->
-<!-- only: system -->
-<li><a href="#schedule">Schedule</a> <span>The days and the hours of work.</span> <em class="flow-you">You create it</em></li>
-<!-- only: wfs successfactors -->
+<!-- only: system successfactors -->
+<li class="flow-optional"><a href="#schedule">Schedule</a> <span>The days and the hours of work.</span> <em>If you want</em></li>
+<!-- only: wfs -->
 <li><a href="#schedule">Schedule</a> <span>The days and the hours of work.</span> <em>From {provider} or you create it</em></li>
 <!-- end -->
 </ol>
@@ -123,7 +123,10 @@ It is like one box inside another. That is why the order matters: the Company ne
 <!-- only: wfs successfactors -->
 
 6. [Employee](#employee): the people arrive from {provider}. Check that **Punching** is **Enabled** for those who clock in.
+<!-- only: wfs -->
 7. [Schedule](#schedule): does it come from {provider}? Then here you **only look**: to change it, change it in {provider}. It doesn't? **You create it** here. Without a schedule, people clock in just the same.
+<!-- only: successfactors -->
+7. [Schedule](#schedule): make it if you want people to see their hours in the app. Without a schedule, they clock in just the same.
 
 <!-- end -->
 
