@@ -1,6 +1,6 @@
 # Baixar o aplicativo
 
-O **App Admin** é o aplicativo de quem **cuida do ponto** dos outros. Na loja do celular, o nome dele é **clockin.it admin**. É de graça.
+O **App Admin** é o aplicativo de quem **cuida do ponto** dos outros. Na loja do celular, o nome dele é **clockin.it admin**.
 
 > Só consegue **entrar** quem é **Admin. de RH**, **RH** ou **gestor**.
 
