@@ -652,7 +652,7 @@ a.card:hover {
     top: -2.1rem;
 }
 
-/* Two ways, and not one after the other: the word "or" instead of the arrow. */
+/* Not one after the other: a word ("or", "and") instead of the arrow. */
 .flow li[data-or]::before {
     content: attr(data-or);
     top: -2.1rem;

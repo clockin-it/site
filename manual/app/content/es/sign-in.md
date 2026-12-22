@@ -121,6 +121,8 @@ El resto de esta pantalla está explicado en [Inicio](#home).
 
 ¿Falta el **Horario** o faltan las **Vacaciones**? Su empresa no usa esa parte. Es normal.
 
+¿No sabe qué hacer primero? Vea el orden correcto en [Por dónde empezar](#where-to-start).
+
 ## ¿No puede entrar? Revise
 
 - **Usuario o contraseña inválidos:** escriba de nuevo, despacio. Si no funciona, use **¿Olvidaste tu contraseña?**.

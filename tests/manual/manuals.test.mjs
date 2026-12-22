@@ -74,7 +74,7 @@ for (const manual of ['admin', 'app-admin']) describe(`links between the tabs of
   }
 });
 
-for (const [manual, count] of [['admin', 12], ['app-admin', 10]]) describe(`the path of the ${manual} manual`, () => {
+for (const [manual, count] of [['admin', 12], ['app-admin', 10], ['app', 9]]) describe(`the path of the ${manual} manual`, () => {
   it('has the same boxes, in the same order, in every language and integration', () => {
     const boxes = (lang, integration) => {
       const markdown = readFileSync(new URL(`../../manual/${manual}/content/${lang}/where-to-start.md`, import.meta.url), 'utf8');

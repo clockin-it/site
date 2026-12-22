@@ -121,6 +121,8 @@ The rest of this screen is explained in [Home](#home).
 
 Is **Schedule** or **Vacation** missing? Your company does not use that part. It is normal.
 
+You don't know what to do first? See the right order in [Where to start](#where-to-start).
+
 ## Can't sign in? Check
 
 - **Invalid login or password:** type it again, slowly. If it does not work, use **Forgot Password?**.

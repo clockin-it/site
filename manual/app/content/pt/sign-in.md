@@ -121,6 +121,8 @@ O resto desta tela está explicado em [Home](#home).
 
 Falta a **Escala** ou as **Férias**? A sua empresa não usa essa parte. É normal.
 
+Não sabe o que fazer primeiro? Veja a ordem certa em [Por onde começar](#where-to-start).
+
 ## Não consegue entrar? Confira
 
 - **Login ou senha inválidos:** escreva de novo, devagar. Se não der, use **Esqueceu a senha?**.
