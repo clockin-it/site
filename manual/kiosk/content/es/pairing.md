@@ -11,6 +11,8 @@ Una **tableta** o un **celular** con cámara, enchufado y con internet.
 - **Android:** descargue **clockin.it kiosk** en **Google Play**.
 - **iPad o iPhone:** descargue **clockin.it kiosk** en la **App Store**.
 
+Los botones de las tiendas están en [Descargar la aplicación](#download).
+
 > **¡Cuidado!** El Kiosk también se abre en el navegador, en **kiosk.clockin.it**, pero ahí **nadie puede marcar**: el navegador no reconoce el rostro. Use la aplicación.
 
 ## ¿De pie o acostado?

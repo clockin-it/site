@@ -1,9 +1,15 @@
-// The tabs of the Kiosk manual, in the order they appear: connecting the device,
+// The tabs of the Kiosk manual, in the order they appear: downloading the app, connecting the device,
 // clocking in (the one for everyone), the waiting screen, then what only the person
 // who looks after the device uses: the code, the sync and the settings.
 //
 // To publish a tab: write content/<pt|en|es>/<id>.md and set `ready` to true.
 export const SECTIONS = [
+  {
+    id: 'download',
+    ready: true,
+    label: { pt: 'Baixar o aplicativo', en: 'Download the app', es: 'Descargar la aplicación' },
+    icon: '<line x1="128" y1="144" x2="128" y2="32"/><polyline points="216 144 216 208 40 208 40 144"/><polyline points="168 104 128 144 88 104"/>',
+  },
   {
     id: 'pairing',
     ready: true,

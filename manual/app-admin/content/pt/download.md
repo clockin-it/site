@@ -34,8 +34,8 @@ Só a aba [Câmera](#camera) não existe no computador.
 O clockin.it tem três aplicativos, e os nomes são parecidos:
 
 - **clockin.it admin:** é este. Você cuida do ponto dos outros.
-- **clockin.it:** cada pessoa marca o próprio ponto. Veja no manual do [App clockin.it](../app/?lang=pt-BR#sign-in).
-- **clockin.it kiosk:** fica no aparelho que todo mundo usa. Veja no manual do [Kiosk](../kiosk/?lang=pt-BR#pairing).
+- **clockin.it:** cada pessoa marca o próprio ponto. Veja no manual do [App clockin.it](../app/?lang=pt-BR#download).
+- **clockin.it kiosk:** fica no aparelho que todo mundo usa. Veja no manual do [Kiosk](../kiosk/?lang=pt-BR#download).
 
 ## Não consegue baixar? Confira
 

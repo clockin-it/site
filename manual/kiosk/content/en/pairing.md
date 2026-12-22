@@ -11,6 +11,8 @@ A **tablet** or a **phone** with a camera, plugged in and connected to the inter
 - **Android:** download **clockin.it kiosk** from **Google Play**.
 - **iPad or iPhone:** download **clockin.it kiosk** from the **App Store**.
 
+The buttons of the stores are in [Download the app](#download).
+
 > **Be careful!** The Kiosk also opens in the browser, at **kiosk.clockin.it**, but **nobody can clock in there**: the browser does not recognize faces. Use the app.
 
 ## Standing up or lying down?

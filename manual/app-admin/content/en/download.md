@@ -34,8 +34,8 @@ Only the [Camera](#camera) tab does not exist on the computer.
 clockin.it has three apps, and their names are alike:
 
 - **clockin.it admin:** it is this one. You take care of other people's punches.
-- **clockin.it:** each person clocks in and out by themselves. See the manual of the [clockin.it App](../app/?lang=en#sign-in).
-- **clockin.it kiosk:** it stays on the device everyone uses. See the manual of the [Kiosk](../kiosk/?lang=en#pairing).
+- **clockin.it:** each person clocks in and out by themselves. See the manual of the [clockin.it App](../app/?lang=en#download).
+- **clockin.it kiosk:** it stays on the device everyone uses. See the manual of the [Kiosk](../kiosk/?lang=en#download).
 
 ## Can't download it? Check
 

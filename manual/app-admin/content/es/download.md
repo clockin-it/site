@@ -34,8 +34,8 @@ Solo la pestaña [Cámara](#camera) no existe en la computadora.
 clockin.it tiene tres aplicaciones, y los nombres se parecen:
 
 - **clockin.it admin:** es esta. Usted cuida los marcajes de los demás.
-- **clockin.it:** cada persona marca su entrada y su salida. Vea el manual de la [App clockin.it](../app/?lang=es#sign-in).
-- **clockin.it kiosk:** está en el dispositivo que todos usan. Vea el manual del [Kiosk](../kiosk/?lang=es#pairing).
+- **clockin.it:** cada persona marca su entrada y su salida. Vea el manual de la [App clockin.it](../app/?lang=es#download).
+- **clockin.it kiosk:** está en el dispositivo que todos usan. Vea el manual del [Kiosk](../kiosk/?lang=es#download).
 
 ## ¿No puede descargarla? Revise
 
