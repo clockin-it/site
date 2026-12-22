@@ -2,7 +2,7 @@
 
 Esta página mostra **a ordem certa** para usar o App Admin, até as pessoas marcarem o ponto. A parte mais importante é cadastrar o **rosto** delas.
 
-> Quem é **Admin. de RH** ou **RH** faz o caminho todo. O **gestor** pula os passos **1**, **8** e **9**: eles são do RH.
+> Quem é **Admin. de RH** faz o caminho todo. Quem é **RH** pula o passo **1**. O **gestor** pula os passos **1**, **8** e **9**.
 
 ## O caminho
 
@@ -12,7 +12,7 @@ Comece em cima e siga as setas. Clique em uma caixa para abrir a explicação de
 <section class="flow-part">
 <h3>Antes: no Admin Web</h3>
 <ol>
-<li><a href="../admin/?lang=pt-BR#where-to-start">Admin Web</a> <span>As pessoas e a regra do ponto ficam prontas lá.</span> <em>O RH faz</em></li>
+<li><a href="../admin/?lang=pt-BR#where-to-start">Admin Web</a> <span>As pessoas e a regra do ponto ficam prontas lá.</span> <em>O Admin. de RH faz</em></li>
 </ol>
 </section>
 <section class="flow-part">
@@ -62,13 +62,15 @@ Comece em cima e siga as setas. Clique em uma caixa para abrir a explicação de
 
 ## Quem está sem rosto?
 
-4. [Colaboradores](#employees): olhe a **bolinha** ao lado de cada nome. Ela diz se a pessoa já pode marcar o ponto no Kiosk:
+4. [Colaboradores](#employees): olhe o **número** ao lado de cada pessoa. **0** quer dizer que ela está sem rosto: vá para o passo 5, 6 ou 7.
 
-- **Verde:** está tudo certo.
-- **Amarela:** só falta o rosto. Vá para o passo 5.
-- **Vermelha:** falta outra coisa, como a regra do ponto. O RH arruma no Admin Web.
+Vai usar o Kiosk? Olhe também a **bolinha**:
 
-![A lista de pessoas no celular, com bolinhas verdes, amarelas e vermelhas](where-to-start-list.png)
+- **Verde:** a pessoa já pode marcar o ponto nele.
+- **Amarela:** só falta o rosto.
+- **Vermelha:** falta outra coisa, como a regra do ponto. O Admin. de RH arruma no Admin Web.
+
+![A lista de pessoas no celular, com o número de rostos e as bolinhas verdes, amarelas e vermelhas](where-to-start-list.png)
 
 ## Cadastrar o rosto
 
@@ -87,7 +89,7 @@ Escolha **um** jeito. O resultado é o mesmo:
 Cada pessoa marca só no próprio celular ou computador? Então pule esta parte.
 
 8. [Kiosk](#kiosk): crie o Kiosk e escolha o **grupo** de quem vai usar. Aparece um **código**.
-9. [Ligar o aparelho](../kiosk/?lang=pt-BR#pairing): no tablet ou no celular da entrada, digite o código. Ele vale por **1 hora**.
+9. [Ligar o aparelho](../kiosk/?lang=pt-BR#pairing): no tablet ou no celular da entrada, digite a **Empresa** e o código. O código vale por **1 hora**.
 
 ## Deu certo?
 
@@ -95,7 +97,7 @@ Cada pessoa marca só no próprio celular ou computador? Então pule esta parte.
 
 ## Chegou algo novo? Não comece de novo
 
-- **Uma pessoa nova:** o RH cadastra no Admin Web. Depois, você cadastra o rosto dela: passo 5, 6 ou 7.
+- **Uma pessoa nova:** primeiro, ela precisa estar no Admin Web. Depois, cadastre o rosto dela: passo 5, 6 ou 7.
 - **Mais um aparelho:** faça só os passos 8 e 9.
 - **O aparelho já está ligado, mas não conhece a pessoa nova?** Nele, toque no **logo** e em **Sincronizar**.
 

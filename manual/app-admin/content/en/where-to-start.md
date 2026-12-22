@@ -2,7 +2,7 @@
 
 This page shows **the right order** to use the Admin App, until people clock in. The most important part is to register their **faces**.
 
-> An **HR Admin** or someone in **HR** does the whole path. The **manager** skips steps **1**, **8** and **9**: they belong to HR.
+> An **HR Admin** does the whole path. Someone in **HR** skips step **1**. The **manager** skips steps **1**, **8** and **9**.
 
 ## The path
 
@@ -12,7 +12,7 @@ Start at the top and follow the arrows. Click a box to open its explanation.
 <section class="flow-part">
 <h3>Before: in the Web Admin</h3>
 <ol>
-<li><a href="../admin/?lang=en#where-to-start">Web Admin</a> <span>People and the punching rule are made ready there.</span> <em>HR does it</em></li>
+<li><a href="../admin/?lang=en#where-to-start">Web Admin</a> <span>People and the punching rule are made ready there.</span> <em>The HR Admin does it</em></li>
 </ol>
 </section>
 <section class="flow-part">
@@ -62,13 +62,15 @@ Start at the top and follow the arrows. Click a box to open its explanation.
 
 ## Who has no face yet?
 
-4. [Employees](#employees): look at the **dot** next to each name. It says if the person can already punch at the Kiosk:
+4. [Employees](#employees): look at the **number** next to each person. **0** means they have no face yet: go to step 5, 6 or 7.
 
-- **Green:** everything is fine.
-- **Yellow:** only the face is missing. Go to step 5.
-- **Red:** something else is missing, like the punching rule. HR fixes it in the Web Admin.
+Are you going to use the Kiosk? Look at the **dot** too:
 
-![The list of people on the phone, with green, yellow and red dots](where-to-start-list.png)
+- **Green:** the person can already punch at it.
+- **Yellow:** only the face is missing.
+- **Red:** something else is missing, like the punching rule. The HR Admin fixes it in the Web Admin.
+
+![The list of people on the phone, with the number of faces and the green, yellow and red dots](where-to-start-list.png)
 
 ## Register the face
 
@@ -87,7 +89,7 @@ Choose **one** way. The result is the same:
 Does each person clock in only on their own phone or computer? Then skip this part.
 
 8. [Kiosk](#kiosk): create the Kiosk and choose the **group** of those who will use it. A **code** appears.
-9. [Connecting the device](../kiosk/?lang=en#pairing): on the tablet or phone by the entrance, type the code. It works for **1 hour**.
+9. [Connecting the device](../kiosk/?lang=en#pairing): on the tablet or phone by the entrance, type the **Company** and the code. The code works for **1 hour**.
 
 ## Did it work?
 
@@ -95,7 +97,7 @@ Does each person clock in only on their own phone or computer? Then skip this pa
 
 ## Something new? Don't start over
 
-- **A new person:** HR registers them in the Web Admin. Then you register their face: step 5, 6 or 7.
+- **A new person:** first, they must be in the Web Admin. Then register their face: step 5, 6 or 7.
 - **One more device:** do only steps 8 and 9.
 - **Is the device already connected, but it does not know the new person?** On it, tap the **logo** and **Sync**.
 

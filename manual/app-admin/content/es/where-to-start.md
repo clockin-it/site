@@ -2,7 +2,7 @@
 
 Esta página muestra **el orden correcto** para usar el App Admin, hasta que las personas marquen. La parte más importante es registrar su **rostro**.
 
-> Quien es **Admin. RR. HH.** o **RR. HH.** hace todo el camino. El **gestor** se salta los pasos **1**, **8** y **9**: son de RR. HH.
+> Quien es **Admin. RR. HH.** hace todo el camino. Quien es **RR. HH.** se salta el paso **1**. El **gestor** se salta los pasos **1**, **8** y **9**.
 
 ## El camino
 
@@ -12,7 +12,7 @@ Empiece arriba y siga las flechas. Haga clic en una caja para abrir su explicaci
 <section class="flow-part">
 <h3>Antes: en el Admin Web</h3>
 <ol>
-<li><a href="../admin/?lang=es#where-to-start">Admin Web</a> <span>Las personas y la regla de marcaje quedan listas allí.</span> <em>RR. HH. lo hace</em></li>
+<li><a href="../admin/?lang=es#where-to-start">Admin Web</a> <span>Las personas y la regla de marcaje quedan listas allí.</span> <em>El Admin. RR. HH. lo hace</em></li>
 </ol>
 </section>
 <section class="flow-part">
@@ -62,13 +62,15 @@ Empiece arriba y siga las flechas. Haga clic en una caja para abrir su explicaci
 
 ## ¿Quién está sin rostro?
 
-4. [Colaboradores](#employees): mire la **bolita** al lado de cada nombre. Dice si la persona ya puede marcar en el Kiosk:
+4. [Colaboradores](#employees): mire el **número** al lado de cada persona. **0** quiere decir que está sin rostro: vaya al paso 5, 6 o 7.
 
-- **Verde:** todo está bien.
-- **Amarilla:** solo falta el rostro. Vaya al paso 5.
-- **Roja:** falta otra cosa, como la regla de marcaje. RR. HH. lo corrige en el Admin Web.
+¿Va a usar el Kiosk? Mire también la **bolita**:
 
-![La lista de personas en el celular, con bolitas verdes, amarillas y rojas](where-to-start-list.png)
+- **Verde:** la persona ya puede marcar en él.
+- **Amarilla:** solo falta el rostro.
+- **Roja:** falta otra cosa, como la regla de marcaje. El Admin. RR. HH. lo corrige en el Admin Web.
+
+![La lista de personas en el celular, con el número de rostros y las bolitas verdes, amarillas y rojas](where-to-start-list.png)
 
 ## Registrar el rostro
 
@@ -87,7 +89,7 @@ Elija **una** forma. El resultado es el mismo:
 ¿Cada persona marca solo en su propio celular o computadora? Entonces sáltese esta parte.
 
 8. [Kiosk](#kiosk): cree el Kiosk y elija el **grupo** de quien lo va a usar. Aparece un **código**.
-9. [Conectar el dispositivo](../kiosk/?lang=es#pairing): en la tablet o en el celular de la entrada, escriba el código. Vale por **1 hora**.
+9. [Conectar el dispositivo](../kiosk/?lang=es#pairing): en la tablet o en el celular de la entrada, escriba la **Empresa** y el código. El código vale por **1 hora**.
 
 ## ¿Funcionó?
 
@@ -95,7 +97,7 @@ Elija **una** forma. El resultado es el mismo:
 
 ## ¿Llegó algo nuevo? No empiece de nuevo
 
-- **Una persona nueva:** RR. HH. la registra en el Admin Web. Después, usted registra su rostro: paso 5, 6 o 7.
+- **Una persona nueva:** primero, tiene que estar en el Admin Web. Después, registre su rostro: paso 5, 6 o 7.
 - **Un dispositivo más:** haga solo los pasos 8 y 9.
 - **¿El dispositivo ya está conectado, pero no conoce a la persona nueva?** En él, toque el **logo** y **Sincronizar**.
 
