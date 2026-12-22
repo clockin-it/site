@@ -2,8 +2,6 @@
 
 El **App Admin** es la aplicación de quien **cuida los marcajes** de los demás. En la tienda del celular, su nombre es **clockin.it admin**.
 
-> Solo puede **entrar** quien es **Admin. RR. HH.**, **RR. HH.** o **gestor**.
-
 ## En el celular
 
 Toque el botón de la tienda de su celular:

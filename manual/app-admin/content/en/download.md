@@ -2,8 +2,6 @@
 
 The **Admin App** is the app for those who **take care of other people's punches**. In the store of the phone, its name is **clockin.it admin**.
 
-> Only an **HR Admin**, someone in **HR** or a **manager** can **sign in**.
-
 ## On the phone
 
 Tap the button of the store of your phone:

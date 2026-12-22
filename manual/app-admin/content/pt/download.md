@@ -2,8 +2,6 @@
 
 O **App Admin** é o aplicativo de quem **cuida do ponto** dos outros. Na loja do celular, o nome dele é **clockin.it admin**.
 
-> Só consegue **entrar** quem é **Admin. de RH**, **RH** ou **gestor**.
-
 ## No celular
 
 Toque no botão da loja do seu celular:
