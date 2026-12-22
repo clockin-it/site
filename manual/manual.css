@@ -483,6 +483,200 @@ a.card:hover {
     line-height: 2rem;
 }
 
+/* The path: which screen comes first. The boxes go down on a phone and to the right when there is room. */
+.doc .flow {
+    display: grid;
+    gap: 2.75rem;
+    margin: 1.5rem 0 0;
+    counter-reset: box;
+}
+
+/* Not on .flow itself: a container keeps its own counters, and the numbers would start again in each part. */
+.block:has(> .flow) {
+    container-type: inline-size;
+}
+
+.flow-part {
+    position: relative;
+    padding: 1rem 1.25rem 1.25rem;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: var(--surface);
+}
+
+.flow h3 {
+    margin: 0 0 0.75rem;
+    font-size: 1.125rem;
+    line-height: 1.3;
+}
+
+.doc .flow ol {
+    display: grid;
+    gap: 2.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.doc .flow li {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+    margin: 0;
+    padding: 0.875rem;
+    border: 2px solid var(--link);
+    border-radius: 14px;
+    background: #fff;
+    font-size: 1rem;
+    line-height: 1.4;
+    counter-increment: box;
+}
+
+.doc .flow li:hover {
+    background: var(--selected);
+}
+
+.doc .flow .flow-optional {
+    border-color: var(--muted);
+    border-style: dashed;
+}
+
+/* The number, on the corner of the box. */
+.flow li::after {
+    content: counter(box);
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    width: 1.75rem;
+    border-radius: 50%;
+    background: var(--link);
+    color: #fff;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    line-height: 1.75rem;
+    text-align: center;
+}
+
+.flow a {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding-right: 2.25rem;
+    font-size: 1.0625rem;
+    font-weight: 700;
+    line-height: 1.25;
+    text-decoration: none;
+}
+
+.flow a svg {
+    flex: none;
+    width: 28px;
+    height: 28px;
+}
+
+/* The whole box opens the tab. */
+.flow a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: 12px;
+}
+
+.flow a:focus-visible {
+    outline: none;
+}
+
+.flow a:focus-visible::after {
+    outline: 3px solid var(--brand);
+    outline-offset: 3px;
+}
+
+/* Who does it. */
+.flow em {
+    margin-top: auto;
+    padding: 0.15rem 0.65rem;
+    border: 1px solid #b9c6bd;
+    border-radius: 999px;
+    background: #fff;
+    font-size: 0.875rem;
+    font-style: normal;
+    text-wrap: balance;
+    font-weight: 700;
+}
+
+.flow .flow-you {
+    border-color: var(--link);
+    background: var(--link);
+    color: #fff;
+}
+
+.flow .flow-optional em {
+    border-style: dashed;
+}
+
+/* The arrows: from one part to the next, and from one box to the next. */
+.flow-part + .flow-part::before,
+.flow li + li::before {
+    content: "";
+    position: absolute;
+    top: -2rem;
+    left: calc(50% - 0.75rem);
+    width: 1.5rem;
+    height: 1.25rem;
+    background: var(--brand);
+    clip-path: polygon(33% 0, 67% 0, 67% 45%, 100% 45%, 50% 100%, 0 45%, 33% 45%);
+}
+
+.flow-part + .flow-part::before {
+    top: -2.1rem;
+}
+
+/* Two ways, and not one after the other: the word "or" instead of the arrow. */
+.flow li[data-or]::before {
+    content: attr(data-or);
+    top: -2.1rem;
+    left: 0;
+    width: 100%;
+    height: auto;
+    background: none;
+    color: var(--link);
+    font-weight: 700;
+    line-height: 1.6rem;
+    text-align: center;
+    clip-path: none;
+}
+
+@container (min-width: 42rem) {
+    .doc .flow ol {
+        grid-auto-columns: minmax(0, 1fr);
+        grid-auto-flow: column;
+        gap: 2.25rem;
+    }
+
+    .flow a {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.4rem;
+        padding-right: 0;
+    }
+
+    .flow li + li::before {
+        top: calc(50% - 0.625rem);
+        left: calc(-1.125rem - 0.75rem - 2px);
+        transform: rotate(-90deg);
+    }
+
+    .flow li[data-or]::before {
+        top: calc(50% - 0.8rem);
+        left: calc(-2.25rem - 2px);
+        width: 2.25rem;
+        transform: none;
+    }
+}
+
 .table {
     margin: 1rem 0;
     overflow-x: auto;

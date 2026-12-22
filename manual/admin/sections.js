@@ -1,5 +1,6 @@
 // The tabs of the admin manual, in the order they appear. Labels are the ones the
-// admin itself shows in each language, and icons are the admin's own.
+// admin itself shows in each language, and icons are the admin's own. The first two are
+// not items of its menu: how to sign in, and the order to register everything.
 //
 // To publish a tab: write content/<pt|en|es>/<id>.md and set `ready` to true.
 export const SECTIONS = [
@@ -8,6 +9,12 @@ export const SECTIONS = [
     ready: true,
     label: { pt: 'Entrar no sistema', en: 'Signing in', es: 'Entrar al sistema' },
     icon: '<polyline points="94 170 136 128 94 86"/><line x1="24" y1="128" x2="136" y2="128"/><path d="M136,40h56a8,8,0,0,1,8,8V208a8,8,0,0,1-8,8H136"/>',
+  },
+  {
+    id: 'where-to-start',
+    ready: true,
+    label: { pt: 'Por onde começar', en: 'Where to start', es: 'Por dónde empezar' },
+    icon: '<circle cx="56" cy="56" r="24"/><circle cx="200" cy="200" r="24"/><path d="M80,56h96a36,36,0,0,1,0,72H80a36,36,0,0,0,0,72h96"/>',
   },
   {
     id: 'user-menu',

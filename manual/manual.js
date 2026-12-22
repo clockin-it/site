@@ -71,11 +71,13 @@ export function startManual({ app: appId, sections: SECTIONS, title, base }) {
     toggle.setAttribute('aria-expanded', String(open));
   }
 
+  const tabIcon = ({ icon }) => `<svg viewBox="0 0 256 256" width="22" height="22" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icon}</svg>`;
+
   function drawTabs(current) {
     $('#tabs-list').replaceChildren(...SECTIONS.map((section) => {
       const link = element('a', { className: 'tab', href: `#${section.id}` });
       if (section === current) link.setAttribute('aria-current', 'page');
-      link.innerHTML = `<svg viewBox="0 0 256 256" width="22" height="22" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${section.icon}</svg><span class="tab-name"></span>`;
+      link.innerHTML = `${tabIcon(section)}<span class="tab-name"></span>`;
       link.querySelector('.tab-name').textContent = section.label[lang];
       if (!section.ready) link.append(element('span', { className: 'tab-soon', textContent: TEXTS[lang].soon }));
       link.addEventListener('click', () => setTabsOpen(false));
@@ -115,6 +117,13 @@ export function startManual({ app: appId, sections: SECTIONS, title, base }) {
     }
     // The apps open in another tab, so the person keeps the steps at hand.
     for (const link of source.querySelectorAll('a[href^="https://"]')) Object.assign(link, { target: '_blank', rel: 'noopener' });
+    // Each box of a path (`.flow`) gets the drawing of the tab, or of the app, that it opens.
+    for (const link of source.querySelectorAll('.flow a')) {
+      const href = link.getAttribute('href');
+      const tab = SECTIONS.find(({ id }) => href === `#${id}`);
+      const other = APPS.find((one) => href.startsWith(`../${one.href}`));
+      if (tab || other) link.insertAdjacentHTML('afterbegin', tab ? tabIcon(tab) : appIcon(other, 22, ''));
+    }
     for (const table of source.querySelectorAll('table')) {
       const wrapper = element('div', { className: 'table' });
       table.replaceWith(wrapper);

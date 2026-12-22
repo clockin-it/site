@@ -90,6 +90,8 @@ Pronto, você entrou! Veja o que tem na tela:
 1. **Cadastro:** clique aqui para ver os botões de todas as telas, como [Colaborador](#employee) e [Kiosk](#kiosk).
 2. **O seu nome:** abre a sua conta, o idioma, as cores e o botão de sair. Veja em [Menu do usuário](#user-menu).
 
+Vai cadastrar a sua empresa agora? Veja a ordem certa em [Por onde começar](#where-to-start).
+
 ![A primeira tela, com os números 1 e 2](sign-in-home-wide.png)
 
 ## Não consegue entrar? Confira

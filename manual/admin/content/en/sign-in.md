@@ -90,6 +90,8 @@ Done, you are in! See what is on the screen:
 1. **Register:** click here to see the buttons of all the screens, like [Employee](#employee) and [Kiosk](#kiosk).
 2. **Your name:** opens your account, the language, the colors and the button to leave. See [User menu](#user-menu).
 
+Are you going to register your company now? See the right order in [Where to start](#where-to-start).
+
 ![The first screen, with the numbers 1 and 2](sign-in-home-wide.png)
 
 ## Can't sign in? Check

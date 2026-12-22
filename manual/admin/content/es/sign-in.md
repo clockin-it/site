@@ -90,6 +90,8 @@ El código vale por **30 minutos**. ¿El correo no llegó? Mire también en la c
 1. **Registro:** haga clic aquí para ver los botones de todas las pantallas, como [Colaborador](#employee) y [Kiosk](#kiosk).
 2. **Su nombre:** abre su cuenta, el idioma, los colores y el botón de salir. Vea en [Menú del usuario](#user-menu).
 
+¿Va a registrar su empresa ahora? Vea el orden correcto en [Por dónde empezar](#where-to-start).
+
 ![La primera pantalla, con los números 1 y 2](sign-in-home-wide.png)
 
 ## ¿No puede entrar? Revise
